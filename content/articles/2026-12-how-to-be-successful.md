@@ -1,5 +1,5 @@
 ---
-title: "How To Be Successful（如何取得大成功）"
+title: "How To Be Successful"
 date: 2026-12-10
 source: "Sam Altman"
 url: "https://blog.samaltman.com/how-to-be-successful"

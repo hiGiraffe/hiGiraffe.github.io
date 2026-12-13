@@ -38,7 +38,7 @@ content/
 - **核心原则**：AI 负责帮用户拆解原文脉络、提炼框架与整理摘抄，但**「感受最深的内容」「自己的理解与转述」「三句话总结」必须先和用户确认，或基于用户口述的真实想法润色**，避免空洞套话。
 - 新建文件位置与规范参考 `content/_templates/`：
   - 文章：`content/articles/YYYY-MM-slug.md`
-    - Frontmatter：`title`、`date`、`source`、`url`、`aiSummary`（AI 极简总结，1~2 句，首页、列表页与详情页顶部卡片共用这一段）、`tags`、`draft: false`
+    - Frontmatter：`title`（**保留原文标题，不要翻译或附加中文括号**）、`date`、`source`、`url`、`aiSummary`（AI 极简总结，1~2 句，首页、列表页与详情页顶部卡片共用这一段）、`tags`、`draft: false`
     - 推荐 3 分区正文结构：
       1. **顶部卡片**：由 Frontmatter `aiSummary` 渲染暖纸卡片总结
       2. **紧接其下的可展开脉络**：在 `.md` 末尾写 `## AI 陪读脉络整理`（全文框架表格、关键细节、延伸追问）——方便本地编辑时不碍事，网站构建时会自动将其折叠并置顶到 `AI 总结` 卡片下方，点击即可直接在纸面上完整展开
