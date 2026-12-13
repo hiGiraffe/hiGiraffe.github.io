@@ -3,6 +3,10 @@
 > 刷到想看的内容直接发给 AI 帮你往这里加一行；读完后把 `[ ]` 改成 `[x]`，沉淀成正式笔记放到 `articles/`、`books/` 或 `podcasts/`。
 
 ## 待读文章
+- [ ] [Lessons from 12 Evals: Where They Break and What to Measure Instead](https://eugeneyan.com/writing/public-evals) — Eugene Yan | #Evals #AI工程 | 重点精读：拆解 12 个公开基准的缺陷、漏洞与真正该衡量的指标
+- [ ] [AI Evals: Everything You Need to Know](https://hamel.dev/blog/posts/evals-faq/) — Hamel Husain | #Evals #AI工程 | 今晚重点：Hamel 的 AI 评测体系完整实战指南与高频问题总览
+- [ ] [How To Use Decision Models for Evals](https://hamel.dev/blog/posts/decision-model-evals/) — Hamel Husain | #Evals #AI工程 | 今晚重点：Hamel 首页最新文章，如何用决策模型把 Evals 落到业务闭环
+- [ ] [The Case for AI Systems Engineering](https://latent.space/p/aisys/) — Latent Space | #AI系统工程 #架构 | 用系统思维重新定义 AI 工程栈与生产级系统边界
 - [ ] [Migrating our Messages API to Rust](https://www.anthropic.com/engineering/migrating-api-to-rust) — Anthropic Engineering | #AI工程 #Anthropic | 用 Claude Code 做三环软件工厂大迁移的工程复盘
 - [ ] [Scaling Managed Agents: Decoupling the brain from the hands](https://www.anthropic.com/engineering/managed-agents) — Anthropic Engineering | #Agent #架构 | 重点看 Session / Harness / Sandbox 脑手分离设计
 - [ ] [Harness Engineering for Self-Improvement](https://lilianweng.github.io/posts/2026-07-04-harness/) — Lilian Weng | #RSI #Agent | 结合 Anthropic 体系一起精读，梳理递归外围改进
