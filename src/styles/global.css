@@ -205,9 +205,14 @@
   line-height: 1.6;
 }
 
-/* 分区 3：底部可展开的 AI 陪读脉络整理（展开后直接呈现在纸面上，不套嵌套灰框） */
+/* 置顶于 AI 总结卡片下方的可展开 AI 陪读脉络整理（展开后直接呈现在纸面上，不套嵌套灰框） */
 .prose-paper details.ai-companion {
-  margin-top: 2rem;
+  margin: -0.35rem 0 1.65rem 0;
+}
+
+.prose-paper details.ai-companion[open] {
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid var(--border-hairline);
 }
 
 .prose-paper details.ai-companion > summary {
@@ -217,11 +222,11 @@
   align-items: baseline;
   gap: 0.45rem;
   font-family: "Songti SC", "Noto Serif SC", "STSong", Georgia, serif;
-  font-size: 1.18rem;
+  font-size: 1.05rem;
   font-weight: 600;
   color: var(--ink-primary);
   letter-spacing: -0.01em;
-  padding-bottom: 0.35rem;
+  padding: 0.25rem 0 0.45rem 0;
   border-bottom: 1px solid var(--border-hairline);
   user-select: none;
   transition: color 0.15s ease;

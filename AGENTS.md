@@ -40,9 +40,9 @@ content/
   - 文章：`content/articles/YYYY-MM-slug.md`
     - Frontmatter：`title`、`date`、`source`、`url`、`aiSummary`（AI 极简总结，1~2 句，首页、列表页与详情页顶部卡片共用这一段）、`tags`、`draft: false`
     - 推荐 3 分区正文结构：
-      1. **分区 1（顶部卡片）**：由 Frontmatter `aiSummary` 渲染暖纸卡片总结
-      2. **分区 2（正文主体）**：上半部分留给用户自由写自己的 Markdown 文字（可写段落或分点，不加刻板标题）；下半部分放用户提供的原文摘抄（`>` 引用），AI 先紧跟写 1~2 句简短解读，方便用户继续在正文中修改打磨
-      3. **分区 3（底部可展开脉络）**：文章末尾放 `## AI 陪读脉络整理`（全文框架表格、关键细节、延伸追问），网站默认折叠，点击即可直接在纸面上完整展开
+      1. **顶部卡片**：由 Frontmatter `aiSummary` 渲染暖纸卡片总结
+      2. **紧接其下的可展开脉络**：在 `.md` 末尾写 `## AI 陪读脉络整理`（全文框架表格、关键细节、延伸追问）——方便本地编辑时不碍事，网站构建时会自动将其折叠并置顶到 `AI 总结` 卡片下方，点击即可直接在纸面上完整展开
+      3. **正文主体**：上半部分留给用户自由写自己的 Markdown 文字（可写段落或分点，不加刻板标题）；下半部分放用户提供的原文摘抄（`>` 引用），AI 先紧跟写 1~2 句简短解读，方便用户继续在正文中修改打磨
   - 书籍：`content/books/slug.md`
     - Frontmatter：`title`、`author`、`date`、`rating`（1~5）、`threeSentences`（3 条字符串数组）、`tags`、`draft: false`
   - 播客：`content/podcasts/YYYY-MM-slug.md`
