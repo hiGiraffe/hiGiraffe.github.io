@@ -1,26 +1,6 @@
 {
-  "syncedAt": "2026-12-13T09:42:23.936Z",
+  "syncedAt": "2026-12-13T09:47:29.334Z",
   "statuses": {
-    "katelyn-lesse": {
-      "status": "ok",
-      "count": 4
-    },
-    "dario-amodei": {
-      "status": "ok",
-      "count": 5
-    },
-    "openai-blog": {
-      "status": "ok",
-      "count": 8
-    },
-    "will-larson": {
-      "status": "ok",
-      "count": 8
-    },
-    "anthropic-research": {
-      "status": "ok",
-      "count": 8
-    },
     "eugene-yan": {
       "status": "ok",
       "count": 8
@@ -29,15 +9,27 @@
       "status": "ok",
       "count": 8
     },
+    "dario-amodei": {
+      "status": "ok",
+      "count": 5
+    },
+    "katelyn-lesse": {
+      "status": "ok",
+      "count": 4
+    },
+    "openai-blog": {
+      "status": "ok",
+      "count": 8
+    },
     "anthropic-engineering": {
       "status": "ok",
       "count": 8
     },
-    "pragmatic-engineer": {
+    "will-larson": {
       "status": "ok",
       "count": 8
     },
-    "sam-altman": {
+    "paul-graham": {
       "status": "ok",
       "count": 8
     },
@@ -45,7 +37,19 @@
       "status": "ok",
       "count": 8
     },
+    "sam-altman": {
+      "status": "ok",
+      "count": 8
+    },
+    "anthropic-research": {
+      "status": "ok",
+      "count": 8
+    },
     "hamel-husain": {
+      "status": "ok",
+      "count": 8
+    },
+    "pragmatic-engineer": {
       "status": "ok",
       "count": 8
     },
@@ -55,33 +59,119 @@
     }
   },
   "bySlug": {
-    "katelyn-lesse": [
+    "eugene-yan": [
       {
-        "title": "The new set of problems for engineers to solve",
-        "url": "https://www.katelynlesse.com/blog/new-problems-for-engineers-to-solve",
-        "date": "2026-10-25",
-        "summary": "AI just isn't going to be able to create the incredible outcomes it's capable of creating unless software engineers solve problems to make i",
+        "title": "Lessons from 12 Evals: Where They Break and What to Measure Instead",
+        "url": "https://eugeneyan.com/writing/public-evals",
+        "date": "2026-11-22",
+        "summary": "How benchmarks are built, the bugs they have, and hot takes on what should change.",
         "isNew": false
       },
       {
-        "title": "Secure agents: architecture and sandboxing",
-        "url": "https://www.katelynlesse.com/blog/secure-agents-architecture-and-sandboxing",
-        "date": "2026-09-13",
-        "summary": "Building secure agents is simpler than you might think. It mostly comes down to one major architecture decision and a couple important sandb",
+        "title": "AI Engineer 2026 - Using LLMs to Secure Source Code",
+        "url": "https://eugeneyan.com/speaking/aie-2026",
+        "date": "2026-06-30",
+        "summary": "Sharing what we learned from Project Glasswing.",
         "isNew": false
       },
       {
-        "title": "What the CPU shortage means for software teams",
-        "url": "https://www.katelynlesse.com/blog/cpu-shortage-software-teams",
-        "date": "2026-09-07",
-        "summary": "The tech industry now has a CPU shortage on our hands, and we've all got a shift to make as a result.",
+        "title": "Patterns for Building Cybersecurity Evals",
+        "url": "https://eugeneyan.com/writing/cybersecurity-evals",
+        "date": "2026-06-21",
+        "summary": "A sandboxed target, inputs that influence task difficulty, tools, and a grader.",
         "isNew": false
       },
       {
-        "title": "You can't avoid the hard part",
-        "url": "https://www.katelynlesse.com/blog/you-cant-avoid-the-hard-part",
-        "date": "2026-07-05",
-        "summary": "Can you avoid the hard part and still succeed? If the answer is no, the safe path is just delaying failure. You have to take the big swing.",
+        "title": "Using LLMs to Secure Source Code",
+        "url": "https://eugeneyan.com/writing/secure-source-code",
+        "date": "2026-05-27",
+        "summary": "Build a threat model, discover vulnerabilities, verify, triage, and patch.",
+        "isNew": false
+      },
+      {
+        "title": "How to Work and Compound with AI",
+        "url": "https://eugeneyan.com/writing/working-with-ai",
+        "date": "2026-05-03",
+        "summary": "Context as infra, taste as config, verify for autonomy, scale via delegation, close the loop.",
+        "isNew": false
+      },
+      {
+        "title": "2025 Year in Review",
+        "url": "https://eugeneyan.com/writing/2025-review",
+        "date": "2025-12-14",
+        "summary": "An eventful year of progress in health and career, while making time for travel and reflection.",
+        "isNew": false
+      },
+      {
+        "title": "Product Evals in Three Simple Steps",
+        "url": "https://eugeneyan.com/writing/product-evals",
+        "date": "2025-11-23",
+        "summary": "Label some data, align LLM-evaluators, and run the eval harness with each change.",
+        "isNew": false
+      },
+      {
+        "title": "Advice for New Principal Tech ICs (i.e., Notes to Myself)",
+        "url": "https://eugeneyan.com/writing/principal",
+        "date": "2025-10-19",
+        "summary": "Based on what I've learned from role models and mentors in Amazon",
+        "isNew": false
+      }
+    ],
+    "lilian-weng": [
+      {
+        "title": "Harness Engineering for Self-Improvement",
+        "url": "https://lilianweng.github.io/posts/2026-07-04-harness/",
+        "date": "2026-07-04",
+        "summary": "The concept of recursive self-improvement (RSI) dates back to I. J. Good (1965) , where he defined an &ldquo;ultraintelligent machine&rdquo;",
+        "isNew": false
+      },
+      {
+        "title": "Scaling Laws, Carefully",
+        "url": "https://lilianweng.github.io/posts/2026-06-24-scaling-laws/",
+        "date": "2026-06-24",
+        "summary": "Scaling laws are one of the most critical empirical findings in deep learning. The observation is simple in form: the training loss $L$ decr",
+        "isNew": false
+      },
+      {
+        "title": "Why We Think",
+        "url": "https://lilianweng.github.io/posts/2025-05-01-thinking/",
+        "date": "2025-05-01",
+        "summary": "Special thanks to John Schulman for a lot of super valuable feedback and direct edits on this post. Test time compute ( Graves et al. 2016 ,",
+        "isNew": false
+      },
+      {
+        "title": "Reward Hacking in Reinforcement Learning",
+        "url": "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
+        "date": "2024-11-28",
+        "summary": "Reward hacking occurs when a reinforcement learning (RL) agent exploits flaws or ambiguities in the reward function to achieve high rewards,",
+        "isNew": false
+      },
+      {
+        "title": "Extrinsic Hallucinations in LLMs",
+        "url": "https://lilianweng.github.io/posts/2024-07-07-hallucination/",
+        "date": "2024-07-07",
+        "summary": "Hallucination in large language models usually refers to the model generating unfaithful, fabricated, inconsistent, or nonsensical content. ",
+        "isNew": false
+      },
+      {
+        "title": "Diffusion Models for Video Generation",
+        "url": "https://lilianweng.github.io/posts/2024-04-12-diffusion-video/",
+        "date": "2024-04-12",
+        "summary": "Diffusion models have demonstrated strong results on image synthesis in past years. Now the research community has started working on a hard",
+        "isNew": false
+      },
+      {
+        "title": "Thinking about High-Quality Human Data",
+        "url": "https://lilianweng.github.io/posts/2024-02-05-human-data-quality/",
+        "date": "2024-02-05",
+        "summary": "[Special thank you to Ian Kivlichan for many useful pointers (E.g. the 100+ year old Nature paper &ldquo;Vox populi&rdquo;) and nice feedbac",
+        "isNew": false
+      },
+      {
+        "title": "Adversarial Attacks on LLMs",
+        "url": "https://lilianweng.github.io/posts/2023-10-25-adv-attack-llm/",
+        "date": "2023-10-25",
+        "summary": "The use of large language models in the real world has strongly accelerated by the launch of ChatGPT. We (including my team at OpenAI, shout",
         "isNew": false
       }
     ],
@@ -119,6 +209,36 @@
         "url": "https://darioamodei.com/post/on-deepseek-and-export-controls",
         "date": null,
         "summary": "",
+        "isNew": false
+      }
+    ],
+    "katelyn-lesse": [
+      {
+        "title": "The new set of problems for engineers to solve",
+        "url": "https://www.katelynlesse.com/blog/new-problems-for-engineers-to-solve",
+        "date": "2026-10-25",
+        "summary": "AI just isn't going to be able to create the incredible outcomes it's capable of creating unless software engineers solve problems to make i",
+        "isNew": false
+      },
+      {
+        "title": "Secure agents: architecture and sandboxing",
+        "url": "https://www.katelynlesse.com/blog/secure-agents-architecture-and-sandboxing",
+        "date": "2026-09-13",
+        "summary": "Building secure agents is simpler than you might think. It mostly comes down to one major architecture decision and a couple important sandb",
+        "isNew": false
+      },
+      {
+        "title": "What the CPU shortage means for software teams",
+        "url": "https://www.katelynlesse.com/blog/cpu-shortage-software-teams",
+        "date": "2026-09-07",
+        "summary": "The tech industry now has a CPU shortage on our hands, and we've all got a shift to make as a result.",
+        "isNew": false
+      },
+      {
+        "title": "You can't avoid the hard part",
+        "url": "https://www.katelynlesse.com/blog/you-cant-avoid-the-hard-part",
+        "date": "2026-07-05",
+        "summary": "Can you avoid the hard part and still succeed? If the answer is no, the safe path is just delaying failure. You have to take the big swing.",
         "isNew": false
       }
     ],
@@ -180,238 +300,6 @@
         "isNew": true
       }
     ],
-    "will-larson": [
-      {
-        "title": "Everything that hasn't changed",
-        "url": "https://lethain.com/everything-that-hasnt-changed/",
-        "date": "2026-12-12",
-        "summary": "Each time I log into Twitter X, I am bombarded by the idea that the world has changed. When I post on LinkedIn, the majority of replies give",
-        "isNew": true
-      },
-      {
-        "title": "Approaching security as risks accelerate.",
-        "url": "https://lethain.com/security-strategy/",
-        "date": "2026-12-06",
-        "summary": "As is often the case recently, it&rsquo;s been an interesting week on security with the NSA&rsquo;s advisory , rampant speculation on Twitte",
-        "isNew": true
-      },
-      {
-        "title": "Shaping the industry through independent reproduction of results within our companies",
-        "url": "https://lethain.com/independent-reproduction-of-results/",
-        "date": "2026-11-27",
-        "summary": "A friend who angel invests shared that some of his pre-seed investments are considering shutting down before even trying to raise their next",
-        "isNew": true
-      },
-      {
-        "title": "Shipping 100+ PRs to production in a week",
-        "url": "https://lethain.com/passing-100-prs-in-a-week/",
-        "date": "2026-11-22",
-        "summary": "After pushing towards the goal for some time, I finally shipped 100+ pull requests to production in a week, reaching 115 the week of Novembe",
-        "isNew": true
-      },
-      {
-        "title": "The Explorer Pattern for product invention and development.",
-        "url": "https://lethain.com/explorer-pattern/",
-        "date": "2026-11-21",
-        "summary": "tl;dr: the Explorer Pattern is one individual or team building a functional implementation that minimizes cross-team and cross-functional im",
-        "isNew": true
-      },
-      {
-        "title": "Self-reinforcing quality / adopting verification pattern",
-        "url": "https://lethain.com/adopting-verification-pattern/",
-        "date": "2026-10-30",
-        "summary": "After implementing the small-change pattern, Imprint Engineering&rsquo;s next focus in improving our development loop has been implementing ",
-        "isNew": true
-      },
-      {
-        "title": "Speeding up code review with `small-change`",
-        "url": "https://lethain.com/small-changes/",
-        "date": "2026-10-17",
-        "summary": "Imprint&rsquo;s average engineer is merging 4x more PRs than 2 years ago. Yay. Aggregated behind the average is something even more interest",
-        "isNew": true
-      },
-      {
-        "title": "Trying the Software Factory pattern.",
-        "url": "https://lethain.com/software-factory-experiment/",
-        "date": "2026-09-20",
-        "summary": "One of the interesting challenges of the AI ecosystem in 2026 is that new, effective patterns emerge faster than I can adopt them. I&rsquo;l",
-        "isNew": true
-      }
-    ],
-    "anthropic-research": [
-      {
-        "title": "The political economy of multi-agent governance",
-        "url": "https://www.anthropic.com/research/multi-agent-governance",
-        "date": "2026-12-09",
-        "summary": "",
-        "isNew": true
-      },
-      {
-        "title": "A new dwarf planet, hidden in public data",
-        "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
-        "date": "2026-12-08",
-        "summary": "",
-        "isNew": true
-      },
-      {
-        "title": "Wellbeing and AI use: A study of 2,000 Claude users",
-        "url": "https://www.anthropic.com/research/wellbeing-ai-use",
-        "date": "2026-12-02",
-        "summary": "",
-        "isNew": true
-      },
-      {
-        "title": "Finding and fixing an 18-year-old vulnerability in server firmware",
-        "url": "https://www.anthropic.com/research/server-firmware-vulnerability",
-        "date": "2026-11-30",
-        "summary": "",
-        "isNew": true
-      },
-      {
-        "title": "Working with AI",
-        "url": "https://www.anthropic.com/research/working-with-ai",
-        "date": "2026-11-23",
-        "summary": "",
-        "isNew": false
-      },
-      {
-        "title": "Claude solves two open problems in the physics of black holes",
-        "url": "https://www.anthropic.com/research/claude-black-hole-physics",
-        "date": "2026-11-17",
-        "summary": "",
-        "isNew": false
-      },
-      {
-        "title": "Updating our coordinated vulnerability disclosure policy timelines",
-        "url": "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines",
-        "date": "2026-11-16",
-        "summary": "",
-        "isNew": false
-      },
-      {
-        "title": "Teaching AI to build scientific models",
-        "url": "https://www.anthropic.com/research/teaching-ai-to-build-scientific-models",
-        "date": "2026-11-06",
-        "summary": "",
-        "isNew": false
-      }
-    ],
-    "eugene-yan": [
-      {
-        "title": "Lessons from 12 Evals: Where They Break and What to Measure Instead",
-        "url": "https://eugeneyan.com/writing/public-evals",
-        "date": "2026-11-22",
-        "summary": "How benchmarks are built, the bugs they have, and hot takes on what should change.",
-        "isNew": true
-      },
-      {
-        "title": "AI Engineer 2026 - Using LLMs to Secure Source Code",
-        "url": "https://eugeneyan.com/speaking/aie-2026",
-        "date": "2026-06-30",
-        "summary": "Sharing what we learned from Project Glasswing.",
-        "isNew": true
-      },
-      {
-        "title": "Patterns for Building Cybersecurity Evals",
-        "url": "https://eugeneyan.com/writing/cybersecurity-evals",
-        "date": "2026-06-21",
-        "summary": "A sandboxed target, inputs that influence task difficulty, tools, and a grader.",
-        "isNew": true
-      },
-      {
-        "title": "Using LLMs to Secure Source Code",
-        "url": "https://eugeneyan.com/writing/secure-source-code",
-        "date": "2026-05-27",
-        "summary": "Build a threat model, discover vulnerabilities, verify, triage, and patch.",
-        "isNew": true
-      },
-      {
-        "title": "How to Work and Compound with AI",
-        "url": "https://eugeneyan.com/writing/working-with-ai",
-        "date": "2026-05-03",
-        "summary": "Context as infra, taste as config, verify for autonomy, scale via delegation, close the loop.",
-        "isNew": true
-      },
-      {
-        "title": "2025 Year in Review",
-        "url": "https://eugeneyan.com/writing/2025-review",
-        "date": "2025-12-14",
-        "summary": "An eventful year of progress in health and career, while making time for travel and reflection.",
-        "isNew": true
-      },
-      {
-        "title": "Product Evals in Three Simple Steps",
-        "url": "https://eugeneyan.com/writing/product-evals",
-        "date": "2025-11-23",
-        "summary": "Label some data, align LLM-evaluators, and run the eval harness with each change.",
-        "isNew": true
-      },
-      {
-        "title": "Advice for New Principal Tech ICs (i.e., Notes to Myself)",
-        "url": "https://eugeneyan.com/writing/principal",
-        "date": "2025-10-19",
-        "summary": "Based on what I've learned from role models and mentors in Amazon",
-        "isNew": true
-      }
-    ],
-    "lilian-weng": [
-      {
-        "title": "Harness Engineering for Self-Improvement",
-        "url": "https://lilianweng.github.io/posts/2026-07-04-harness/",
-        "date": "2026-07-04",
-        "summary": "The concept of recursive self-improvement (RSI) dates back to I. J. Good (1965) , where he defined an &ldquo;ultraintelligent machine&rdquo;",
-        "isNew": false
-      },
-      {
-        "title": "Scaling Laws, Carefully",
-        "url": "https://lilianweng.github.io/posts/2026-06-24-scaling-laws/",
-        "date": "2026-06-24",
-        "summary": "Scaling laws are one of the most critical empirical findings in deep learning. The observation is simple in form: the training loss $L$ decr",
-        "isNew": false
-      },
-      {
-        "title": "Why We Think",
-        "url": "https://lilianweng.github.io/posts/2025-05-01-thinking/",
-        "date": "2025-05-01",
-        "summary": "Special thanks to John Schulman for a lot of super valuable feedback and direct edits on this post. Test time compute ( Graves et al. 2016 ,",
-        "isNew": false
-      },
-      {
-        "title": "Reward Hacking in Reinforcement Learning",
-        "url": "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
-        "date": "2024-11-28",
-        "summary": "Reward hacking occurs when a reinforcement learning (RL) agent exploits flaws or ambiguities in the reward function to achieve high rewards,",
-        "isNew": false
-      },
-      {
-        "title": "Extrinsic Hallucinations in LLMs",
-        "url": "https://lilianweng.github.io/posts/2024-07-07-hallucination/",
-        "date": "2024-07-07",
-        "summary": "Hallucination in large language models usually refers to the model generating unfaithful, fabricated, inconsistent, or nonsensical content. ",
-        "isNew": false
-      },
-      {
-        "title": "Diffusion Models for Video Generation",
-        "url": "https://lilianweng.github.io/posts/2024-04-12-diffusion-video/",
-        "date": "2024-04-12",
-        "summary": "Diffusion models have demonstrated strong results on image synthesis in past years. Now the research community has started working on a hard",
-        "isNew": false
-      },
-      {
-        "title": "Thinking about High-Quality Human Data",
-        "url": "https://lilianweng.github.io/posts/2024-02-05-human-data-quality/",
-        "date": "2024-02-05",
-        "summary": "[Special thank you to Ian Kivlichan for many useful pointers (E.g. the 100+ year old Nature paper &ldquo;Vox populi&rdquo;) and nice feedbac",
-        "isNew": false
-      },
-      {
-        "title": "Adversarial Attacks on LLMs",
-        "url": "https://lilianweng.github.io/posts/2023-10-25-adv-attack-llm/",
-        "date": "2023-10-25",
-        "summary": "The use of large language models in the real world has strongly accelerated by the launch of ChatGPT. We (including my team at OpenAI, shout",
-        "isNew": false
-      }
-    ],
     "anthropic-engineering": [
       {
         "title": "Migrating our Messages API to Rust",
@@ -470,61 +358,177 @@
         "isNew": false
       }
     ],
-    "pragmatic-engineer": [
+    "will-larson": [
       {
-        "title": "The Pulse: Anthropic & Microsoft teaming up to stop capable open models?",
-        "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft",
+        "title": "Everything that hasn't changed",
+        "url": "https://lethain.com/everything-that-hasnt-changed/",
+        "date": "2026-12-12",
+        "summary": "Each time I log into Twitter X, I am bombarded by the idea that the world has changed. When I post on LinkedIn, the majority of replies give",
+        "isNew": true
+      },
+      {
+        "title": "Approaching security as risks accelerate.",
+        "url": "https://lethain.com/security-strategy/",
+        "date": "2026-12-06",
+        "summary": "As is often the case recently, it&rsquo;s been an interesting week on security with the NSA&rsquo;s advisory , rampant speculation on Twitte",
+        "isNew": true
+      },
+      {
+        "title": "Shaping the industry through independent reproduction of results within our companies",
+        "url": "https://lethain.com/independent-reproduction-of-results/",
+        "date": "2026-11-27",
+        "summary": "A friend who angel invests shared that some of his pre-seed investments are considering shutting down before even trying to raise their next",
+        "isNew": false
+      },
+      {
+        "title": "Shipping 100+ PRs to production in a week",
+        "url": "https://lethain.com/passing-100-prs-in-a-week/",
+        "date": "2026-11-22",
+        "summary": "After pushing towards the goal for some time, I finally shipped 100+ pull requests to production in a week, reaching 115 the week of Novembe",
+        "isNew": false
+      },
+      {
+        "title": "The Explorer Pattern for product invention and development.",
+        "url": "https://lethain.com/explorer-pattern/",
+        "date": "2026-11-21",
+        "summary": "tl;dr: the Explorer Pattern is one individual or team building a functional implementation that minimizes cross-team and cross-functional im",
+        "isNew": false
+      },
+      {
+        "title": "Self-reinforcing quality / adopting verification pattern",
+        "url": "https://lethain.com/adopting-verification-pattern/",
+        "date": "2026-10-30",
+        "summary": "After implementing the small-change pattern, Imprint Engineering&rsquo;s next focus in improving our development loop has been implementing ",
+        "isNew": false
+      },
+      {
+        "title": "Speeding up code review with `small-change`",
+        "url": "https://lethain.com/small-changes/",
+        "date": "2026-10-17",
+        "summary": "Imprint&rsquo;s average engineer is merging 4x more PRs than 2 years ago. Yay. Aggregated behind the average is something even more interest",
+        "isNew": false
+      },
+      {
+        "title": "Trying the Software Factory pattern.",
+        "url": "https://lethain.com/software-factory-experiment/",
+        "date": "2026-09-20",
+        "summary": "One of the interesting challenges of the AI ecosystem in 2026 is that new, effective patterns emerge faster than I can adopt them. I&rsquo;l",
+        "isNew": false
+      }
+    ],
+    "paul-graham": [
+      {
+        "title": "Making Startups Powerful",
+        "url": "https://paulgraham.com/powerful.html",
+        "date": null,
+        "summary": "",
+        "isNew": true
+      },
+      {
+        "title": "How Universities Should Prepare Founders",
+        "url": "https://paulgraham.com/prepare.html",
+        "date": null,
+        "summary": "",
+        "isNew": true
+      },
+      {
+        "title": "How to Earn a Billion Dollars",
+        "url": "https://paulgraham.com/earn.html",
+        "date": null,
+        "summary": "",
+        "isNew": true
+      },
+      {
+        "title": "How to Convert Between Wealth and Income Tax",
+        "url": "https://paulgraham.com/winc.html",
+        "date": null,
+        "summary": "",
+        "isNew": true
+      },
+      {
+        "title": "The Brand Age",
+        "url": "https://paulgraham.com/brandage.html",
+        "date": null,
+        "summary": "",
+        "isNew": true
+      },
+      {
+        "title": "The Shape of the Essay Field",
+        "url": "https://paulgraham.com/field.html",
+        "date": null,
+        "summary": "",
+        "isNew": true
+      },
+      {
+        "title": "Good Writing",
+        "url": "https://paulgraham.com/goodwriting.html",
+        "date": null,
+        "summary": "",
+        "isNew": true
+      },
+      {
+        "title": "What to Do",
+        "url": "https://paulgraham.com/do.html",
+        "date": null,
+        "summary": "",
+        "isNew": true
+      }
+    ],
+    "a16z": [
+      {
+        "title": "Charts of the Week: Agents Pay In Cache",
+        "url": "https://www.a16z.news/p/charts-of-the-week-agents-take-cache",
+        "date": "2026-12-11",
+        "summary": "SMBs On AI Rocketfuel; Another Theory of Junior Hiring Malaise; Tepid hiring with rock-bottom unemployment…what does it mean?",
+        "isNew": true
+      },
+      {
+        "title": "Uncovering Hidden Giants in the Industrial Stack",
+        "url": "https://www.a16z.news/p/uncovering-hidden-giants-in-the-industrial",
         "date": "2026-12-10",
-        "summary": "Open models pose a threat to the business models of leading closed AI companies, which are now lobbying for tough regulation. Also: software",
+        "summary": "AI for Continuous Manufacturing",
         "isNew": true
       },
       {
-        "title": "Building a bare-metal cloud provider with 48 people: Railway",
-        "url": "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider",
+        "title": "Daisy Wolf",
+        "url": "https://www.a16z.news/p/daisy-wolf",
+        "date": "2026-12-10",
+        "summary": "Daisy Wolf promoted to a16z General Partner",
+        "isNew": true
+      },
+      {
+        "title": "Investing in Tacit Labs",
+        "url": "https://www.a16z.news/p/investing-in-tacit-labs",
+        "date": "2026-12-10",
+        "summary": "This newsletter is provided for informational purposes only, and should not be relied upon as legal, business, investment, or tax advice.",
+        "isNew": true
+      },
+      {
+        "title": "A Historic Victory for American Reindustrialization",
+        "url": "https://www.a16z.news/p/a-historic-victory-for-american-reindustrializat",
         "date": "2026-12-09",
-        "summary": "Railway founder Jake Cooper explains how a team of fewer than 50 built a bare-metal cloud, runs it remotely, and gives engineers room to wor",
+        "summary": "What a New Law Means for America’s Builders",
         "isNew": true
       },
       {
-        "title": "What’s a “software factory” anyway?",
-        "url": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory",
-        "date": "2026-12-08",
-        "summary": "The term “software factory” is getting very popular – even though nobody’s building fully autonomous “factories”. Software factories were tr",
+        "title": "Investing in World Mechanics",
+        "url": "https://www.a16z.news/p/investing-in-world-mechanics",
+        "date": "2026-12-09",
+        "summary": "a16z leads World Mechanics’ Pre-Seed",
         "isNew": true
       },
       {
-        "title": "The Pulse: new gig offers devs $150-$250p/h to train AI models",
-        "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150",
-        "date": "2026-12-03",
-        "summary": "Also: is it the end of the IDE as a mainstream dev tool? Google bans the account of a dev who just wanted to use Antigravity, and more",
+        "title": "Whose Revenue Is It? Tokens, Credits and Revenue Recognition in the Age of AI",
+        "url": "https://www.a16z.news/p/whose-revenue-is-it-tokens-credits",
+        "date": "2026-12-09",
+        "summary": "The right answer can be a difference between $10M and $100M of annual revenue",
         "isNew": true
       },
       {
-        "title": "How Ramp builds with AI",
-        "url": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
-        "date": "2026-12-02",
-        "summary": "Ramp’s CTO and Head of Applied AI explain how the fintech built its own coding agent, automated code review, and turned internal AI tools in",
-        "isNew": true
-      },
-      {
-        "title": "Inside Ramp's AI Transformation",
-        "url": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
-        "date": "2026-12-01",
-        "summary": "Overview of seven key decisions that turned a finance company “AI-native” within two years. Could it be a blueprint for success in the AI er",
-        "isNew": true
-      },
-      {
-        "title": "How Anthropic builds software in 2026 with Katelyn Lesse",
-        "url": "https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in",
-        "date": "2026-11-25",
-        "summary": "Katelyn Lesse explains how Anthropic rewrote Claude’s API in Rust and how AI agents are changing engineering at the company.",
-        "isNew": true
-      },
-      {
-        "title": "The Pragmatic Engineer Essay Challenge: Category Winners (Part 1)",
-        "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-essay-challenge",
-        "date": "2026-11-24",
-        "summary": "How is AI changing the way we build software? Excerpts from three category winners of our recent essay contest, with links to 40 more by sof",
+        "title": "Investing in Valkai",
+        "url": "https://www.a16z.news/p/investing-in-valkai",
+        "date": "2026-12-09",
+        "summary": "a16z leads Valkai’s Series C",
         "isNew": true
       }
     ],
@@ -586,62 +590,62 @@
         "isNew": false
       }
     ],
-    "a16z": [
+    "anthropic-research": [
       {
-        "title": "Charts of the Week: Agents Pay In Cache",
-        "url": "https://www.a16z.news/p/charts-of-the-week-agents-take-cache",
-        "date": "2026-12-11",
-        "summary": "SMBs On AI Rocketfuel; Another Theory of Junior Hiring Malaise; Tepid hiring with rock-bottom unemployment…what does it mean?",
-        "isNew": true
-      },
-      {
-        "title": "Uncovering Hidden Giants in the Industrial Stack",
-        "url": "https://www.a16z.news/p/uncovering-hidden-giants-in-the-industrial",
-        "date": "2026-12-10",
-        "summary": "AI for Continuous Manufacturing",
-        "isNew": true
-      },
-      {
-        "title": "Daisy Wolf",
-        "url": "https://www.a16z.news/p/daisy-wolf",
-        "date": "2026-12-10",
-        "summary": "Daisy Wolf promoted to a16z General Partner",
-        "isNew": true
-      },
-      {
-        "title": "Investing in Tacit Labs",
-        "url": "https://www.a16z.news/p/investing-in-tacit-labs",
-        "date": "2026-12-10",
-        "summary": "This newsletter is provided for informational purposes only, and should not be relied upon as legal, business, investment, or tax advice.",
-        "isNew": true
-      },
-      {
-        "title": "A Historic Victory for American Reindustrialization",
-        "url": "https://www.a16z.news/p/a-historic-victory-for-american-reindustrializat",
+        "title": "The political economy of multi-agent governance",
+        "url": "https://www.anthropic.com/research/multi-agent-governance",
         "date": "2026-12-09",
-        "summary": "What a New Law Means for America’s Builders",
+        "summary": "",
         "isNew": true
       },
       {
-        "title": "Investing in World Mechanics",
-        "url": "https://www.a16z.news/p/investing-in-world-mechanics",
-        "date": "2026-12-09",
-        "summary": "a16z leads World Mechanics’ Pre-Seed",
+        "title": "A new dwarf planet, hidden in public data",
+        "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+        "date": "2026-12-08",
+        "summary": "",
         "isNew": true
       },
       {
-        "title": "Whose Revenue Is It? Tokens, Credits and Revenue Recognition in the Age of AI",
-        "url": "https://www.a16z.news/p/whose-revenue-is-it-tokens-credits",
-        "date": "2026-12-09",
-        "summary": "The right answer can be a difference between $10M and $100M of annual revenue",
+        "title": "Wellbeing and AI use: A study of 2,000 Claude users",
+        "url": "https://www.anthropic.com/research/wellbeing-ai-use",
+        "date": "2026-12-02",
+        "summary": "",
         "isNew": true
       },
       {
-        "title": "Investing in Valkai",
-        "url": "https://www.a16z.news/p/investing-in-valkai",
-        "date": "2026-12-09",
-        "summary": "a16z leads Valkai’s Series C",
+        "title": "Finding and fixing an 18-year-old vulnerability in server firmware",
+        "url": "https://www.anthropic.com/research/server-firmware-vulnerability",
+        "date": "2026-11-30",
+        "summary": "",
         "isNew": true
+      },
+      {
+        "title": "Working with AI",
+        "url": "https://www.anthropic.com/research/working-with-ai",
+        "date": "2026-11-23",
+        "summary": "",
+        "isNew": false
+      },
+      {
+        "title": "Claude solves two open problems in the physics of black holes",
+        "url": "https://www.anthropic.com/research/claude-black-hole-physics",
+        "date": "2026-11-17",
+        "summary": "",
+        "isNew": false
+      },
+      {
+        "title": "Updating our coordinated vulnerability disclosure policy timelines",
+        "url": "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines",
+        "date": "2026-11-16",
+        "summary": "",
+        "isNew": false
+      },
+      {
+        "title": "Teaching AI to build scientific models",
+        "url": "https://www.anthropic.com/research/teaching-ai-to-build-scientific-models",
+        "date": "2026-11-06",
+        "summary": "",
+        "isNew": false
       }
     ],
     "hamel-husain": [
@@ -650,56 +654,114 @@
         "url": "https://hamel.dev/blog/posts/decision-model-evals/",
         "date": "2026-10-20",
         "summary": "main.content table { display:block; width:100%; max-width:100%; overflow-x:auto; } #evaluation-prompt pre { background:var(--bs-body-bg); co",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "Claude’s new auto eval tool",
         "url": "https://hamel.dev/blog/posts/claude-auto-evals/",
         "date": "2026-09-30",
         "summary": "Anthropic released new eval tooling for Claude Code . Their claude-api plugin now includes a new build_eval and hill-climb command that help",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "AI Evals: Everything You Need to Know",
         "url": "https://hamel.dev/blog/posts/evals-faq/",
         "date": "2026-09-18",
         "summary": "This document curates the most common questions Shreya and I received while teaching 5,000+ engineers and PMs AI Evals. Warning: These are s",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "AI Product Engineering Notes",
         "url": "https://hamel.dev/",
         "date": "2026-08-12",
         "summary": "Notes from 13 sessions on evals, context, and systems. 9.5 hours of talks distilled into about 20 minutes of reading.",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "Do Automated Evals Work?",
         "url": "https://hamel.dev/",
         "date": "2026-07-11",
         "summary": "We compared 100 human annotated traces against automated eval systems. Here's what we found.",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "“It’s Hard to Eval” Is a Product Smell",
         "url": "https://hamel.dev/blog/posts/eval-smell/",
         "date": "2026-06-29",
         "summary": ".da-fig { max-width: 600px; margin: 1.6rem auto; font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "The Revenge of the Data Scientist",
         "url": "https://hamel.dev/blog/posts/revenge/",
         "date": "2026-03-26",
         "summary": "img.img-fluid { border: 1px solid rgba(255, 255, 255, 0.25); border-radius: 4px; } Is the heyday of the data scientist over? The Harvard Bus",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "Evals Skills for Coding Agents",
         "url": "https://hamel.dev/blog/posts/evals-skills/",
         "date": "2026-03-02",
         "summary": "Today, Shreya Shankar and I are publishing evals skills , a set of skills for AI product evals 1 . Eval tools often get in the way. They nud",
+        "isNew": false
+      }
+    ],
+    "pragmatic-engineer": [
+      {
+        "title": "The Pulse: Anthropic & Microsoft teaming up to stop capable open models?",
+        "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft",
+        "date": "2026-12-10",
+        "summary": "Open models pose a threat to the business models of leading closed AI companies, which are now lobbying for tough regulation. Also: software",
         "isNew": true
+      },
+      {
+        "title": "Building a bare-metal cloud provider with 48 people: Railway",
+        "url": "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider",
+        "date": "2026-12-09",
+        "summary": "Railway founder Jake Cooper explains how a team of fewer than 50 built a bare-metal cloud, runs it remotely, and gives engineers room to wor",
+        "isNew": true
+      },
+      {
+        "title": "What’s a “software factory” anyway?",
+        "url": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory",
+        "date": "2026-12-08",
+        "summary": "The term “software factory” is getting very popular – even though nobody’s building fully autonomous “factories”. Software factories were tr",
+        "isNew": true
+      },
+      {
+        "title": "The Pulse: new gig offers devs $150-$250p/h to train AI models",
+        "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150",
+        "date": "2026-12-03",
+        "summary": "Also: is it the end of the IDE as a mainstream dev tool? Google bans the account of a dev who just wanted to use Antigravity, and more",
+        "isNew": true
+      },
+      {
+        "title": "How Ramp builds with AI",
+        "url": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
+        "date": "2026-12-02",
+        "summary": "Ramp’s CTO and Head of Applied AI explain how the fintech built its own coding agent, automated code review, and turned internal AI tools in",
+        "isNew": true
+      },
+      {
+        "title": "Inside Ramp's AI Transformation",
+        "url": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+        "date": "2026-12-01",
+        "summary": "Overview of seven key decisions that turned a finance company “AI-native” within two years. Could it be a blueprint for success in the AI er",
+        "isNew": true
+      },
+      {
+        "title": "How Anthropic builds software in 2026 with Katelyn Lesse",
+        "url": "https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in",
+        "date": "2026-11-25",
+        "summary": "Katelyn Lesse explains how Anthropic rewrote Claude’s API in Rust and how AI agents are changing engineering at the company.",
+        "isNew": false
+      },
+      {
+        "title": "The Pragmatic Engineer Essay Challenge: Category Winners (Part 1)",
+        "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-essay-challenge",
+        "date": "2026-11-24",
+        "summary": "How is AI changing the way we build software? Excerpts from three category winners of our recent essay contest, with links to 40 more by sof",
+        "isNew": false
       }
     ],
     "latent-space": [
