@@ -1,0 +1,94 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import TagFilter from '../../components/TagFilter.astro';
+import { collectTags, extractDomain, formatDate, sortByDateDesc } from '../../utils/format';
+
+const podcasts = sortByDateDesc(await getCollection('podcasts'));
+const tags = collectTags(podcasts);
+---
+
+<BaseLayout title="播客笔记" description="听过的深度播客总结、核心要点与原话摘录">
+  <header class="mb-5">
+    <h1 class="font-serif-editorial text-[1.45rem] font-semibold tracking-tight text-[#1C1B18]">
+      播客笔记
+    </h1>
+    <p class="mt-1 text-[0.88rem] text-[#57534E]">
+      听完深度科技与人物访谈后，自己提炼的核心观点、原话金句与思考。
+    </p>
+  </header>
+
+  <TagFilter tags={tags} placeholder="搜索播客、节目名或嘉宾..." />
+
+  <div class="divide-y divide-[#EAE6DD]">
+    {
+      podcasts.map((podcast) => {
+        const domain = extractDomain(podcast.data.url);
+        const searchIndex = [
+          podcast.data.title,
+          podcast.data.show,
+          podcast.data.guest ?? '',
+          podcast.data.summary,
+          ...podcast.data.tags,
+        ].join(' ');
+
+        return (
+          <article
+            data-filter-item
+            data-tags={podcast.data.tags.join(',')}
+            data-search={searchIndex}
+            class="group py-4.5 first:pt-0.5"
+          >
+            <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-0.5">
+              <div class="flex flex-wrap items-baseline gap-x-2">
+                <a
+                  href={`/podcasts/${podcast.id}`}
+                  class="font-serif-editorial text-[1.06rem] font-medium text-[#1C1B18] transition-colors group-hover:text-[#8C3B2B]"
+                >
+                  {podcast.data.title}
+                </a>
+                <span class="text-[0.8rem] font-medium text-[#6E6A63]">{podcast.data.show}</span>
+                {podcast.data.guest && (
+                  <span class="text-[0.78rem] text-[#8A857D]">· {podcast.data.guest}</span>
+                )}
+                {podcast.data.url && domain && (
+                  <a
+                    href={podcast.data.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="font-mono-meta text-[0.74rem] text-[#9A948A] underline decoration-[#D5CFC4] underline-offset-2 transition-colors hover:text-[#1C1B18]"
+                  >
+                    {domain} ↗
+                  </a>
+                )}
+              </div>
+              <time class="font-mono-meta shrink-0 text-[0.76rem] text-[#8A857D]">
+                {formatDate(podcast.data.date)}
+              </time>
+            </div>
+
+            <p class="mt-1.5 text-[0.89rem] leading-[1.68] text-[#4A4640]">
+              {podcast.data.summary}
+            </p>
+
+            <div class="mt-2 flex flex-wrap items-center justify-between gap-2 text-[0.78rem]">
+              <a
+                href={`/podcasts/${podcast.id}`}
+                class="text-[#78736B] transition-colors hover:text-[#1C1B18]"
+              >
+                查看完整笔记与金句摘录 →
+              </a>
+              {podcast.data.tags.length > 0 && (
+                <span class="space-x-2 text-[#8A857D]">
+                  {podcast.data.tags.map((tag) => (
+                    <span>#{tag}</span>
+                  ))}
+                </span>
+              )}
+            </div>
+          </article>
+        );
+      })
+    }
+  </div>
+</BaseLayout>

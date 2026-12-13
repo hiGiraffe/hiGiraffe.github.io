@@ -1,0 +1,95 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import TagFilter from '../../components/TagFilter.astro';
+import { collectTags, formatDate, sortByDateDesc } from '../../utils/format';
+
+const books = sortByDateDesc(await getCollection('books'));
+const tags = collectTags(books);
+---
+
+<BaseLayout title="书籍阅读" description="三句话读懂一本书，以及原文摘抄与个人批注">
+  <header class="mb-5">
+    <h1 class="font-serif-editorial text-[1.45rem] font-semibold tracking-tight text-[#1C1B18]">
+      书籍阅读
+    </h1>
+    <p class="mt-1 text-[0.88rem] text-[#57534E]">
+      列表直接露出每本书的三句话精华，点进去阅读完整摘抄与个人眉批。
+    </p>
+  </header>
+
+  <TagFilter tags={tags} placeholder="搜索书名、作者或总结..." />
+
+  <div class="divide-y divide-[#EAE6DD]">
+    {
+      books.map((book) => {
+        const searchIndex = [
+          book.data.title,
+          book.data.author,
+          ...book.data.threeSentences,
+          ...book.data.tags,
+        ].join(' ');
+
+        return (
+          <article
+            data-filter-item
+            data-tags={book.data.tags.join(',')}
+            data-search={searchIndex}
+            class="group py-5 first:pt-0.5"
+          >
+            <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-0.5">
+              <div class="flex flex-wrap items-baseline gap-x-2">
+                <a
+                  href={`/books/${book.id}`}
+                  class="font-serif-editorial text-[1.1rem] font-semibold text-[#1C1B18] transition-colors group-hover:text-[#8C3B2B]"
+                >
+                  《{book.data.title}》
+                </a>
+                <span class="text-[0.83rem] text-[#78736B]">{book.data.author}</span>
+                {book.data.tags.length > 0 && (
+                  <span class="space-x-1.5 text-[0.76rem] text-[#8A857D]">
+                    {book.data.tags.map((tag) => (
+                      <span>#{tag}</span>
+                    ))}
+                  </span>
+                )}
+              </div>
+
+              <div class="flex items-center gap-2.5 font-mono-meta text-[0.76rem] text-[#8A857D]">
+                {book.data.rating && (
+                  <span title={`推荐度 ${book.data.rating}/5`}>
+                    {'★'.repeat(book.data.rating)}
+                    {'☆'.repeat(5 - book.data.rating)}
+                  </span>
+                )}
+                <time>{formatDate(book.data.date)}</time>
+              </div>
+            </div>
+
+            <div class="mt-2.5 rounded-[4px] border border-[#E7E3DA] bg-[#F3F0EA]/85 px-4 py-3">
+              <ol class="space-y-1 text-[0.89rem] leading-[1.68] text-[#2F2D29]">
+                {book.data.threeSentences.map((sentence, index) => (
+                  <li class="flex gap-2">
+                    <span class="font-mono-meta shrink-0 text-[0.78rem] text-[#8C3B2B]">
+                      0{index + 1}.
+                    </span>
+                    <span>{sentence}</span>
+                  </li>
+                ))}
+              </ol>
+            </div>
+
+            <div class="mt-2">
+              <a
+                href={`/books/${book.id}`}
+                class="text-[0.8rem] text-[#78736B] transition-colors hover:text-[#1C1B18]"
+              >
+                阅读摘抄与批注 →
+              </a>
+            </div>
+          </article>
+        );
+      })
+    }
+  </div>
+</BaseLayout>

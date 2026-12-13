@@ -1,0 +1,127 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { loadToReadList } from '../utils/toRead';
+import { extractDomain } from '../utils/format';
+
+const { sections, pendingCount, doneCount } = loadToReadList();
+---
+
+<BaseLayout title="待读清单" description="精选待读文章、书籍与播客队列">
+  <header class="mb-5 flex flex-wrap items-baseline justify-between gap-2 border-b border-[#E6E2D8] pb-3.5">
+    <div>
+      <h1 class="font-serif-editorial text-[1.45rem] font-semibold tracking-tight text-[#1C1B18]">
+        🔖 待读清单
+      </h1>
+      <p class="mt-1 text-[0.86rem] text-[#6E6A63]">
+        只收真正想精读或 AI 筛出的精选内容，维护在
+        <code class="font-mono-meta text-[0.78rem] text-[#3F3C37]">content/to-read.md</code>。
+      </p>
+    </div>
+
+    <div class="flex items-center gap-4 text-[0.8rem] text-[#8A857D]">
+      <span>待读 <strong class="font-mono-meta text-[#1C1B18]">{pendingCount}</strong></span>
+      {doneCount > 0 && (
+        <label class="inline-flex cursor-pointer items-center gap-1.5 select-none">
+          <input type="checkbox" data-toggle-done class="accent-[#8C3B2B]" />
+          <span>显示已读 ({doneCount})</span>
+        </label>
+      )}
+    </div>
+  </header>
+
+  <div class="space-y-6">
+    {
+      sections.map((section) => {
+        const allDone = section.items.every((i) => i.done);
+        return (
+          <section data-toread-section class:list={[allDone && 'hidden']}>
+            <h2 class="mb-2 flex items-center justify-between border-b border-[#EAE6DD] pb-1 text-[0.84rem] font-semibold tracking-wide text-[#57534E]">
+              <span>{section.name}</span>
+              <span class="font-mono-meta text-[0.75rem] font-normal text-[#8A857D]">
+                {section.items.length}
+              </span>
+            </h2>
+
+            <ul class="divide-y divide-[#EFECE4]">
+              {section.items.map((item) => {
+                const domain = extractDomain(item.url);
+                return (
+                  <li
+                    data-done={item.done ? 'true' : 'false'}
+                    class:list={[
+                      'flex items-start gap-2.5 py-2.5 text-[0.9rem] leading-[1.6]',
+                      item.done && 'hidden opacity-55',
+                    ]}
+                  >
+                    <span
+                      class:list={[
+                        'mt-0.5 shrink-0 font-mono-meta text-[0.8rem]',
+                        item.done ? 'text-[#8A857D]' : 'text-[#8C3B2B]',
+                      ]}
+                      aria-hidden="true"
+                    >
+                      {item.done ? '☑' : '☐'}
+                    </span>
+
+                    <div class="min-w-0 flex-1">
+                      <div class="flex flex-wrap items-baseline gap-x-2 gap-y-0.5">
+                        {item.url ? (
+                          <a
+                            href={item.url}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class:list={[
+                              'font-medium text-[#1C1B18] underline decoration-[#D6D0C4] underline-offset-[3px] transition-colors hover:text-[#8C3B2B] hover:decoration-[#8C3B2B]',
+                              item.done && 'line-through',
+                            ]}
+                          >
+                            {item.title}
+                          </a>
+                        ) : (
+                          <span class:list={['font-medium text-[#1C1B18]', item.done && 'line-through']}>
+                            {item.title}
+                          </span>
+                        )}
+
+                        {item.source && (
+                          <span class="text-[0.8rem] text-[#78736B]">— {item.source}</span>
+                        )}
+                        {domain && (
+                          <span class="font-mono-meta text-[0.73rem] text-[#A09A90]">({domain})</span>
+                        )}
+                        {item.tags.map((tag) => (
+                          <span class="text-[0.75rem] text-[#8A857D]">#{tag}</span>
+                        ))}
+                      </div>
+
+                      {item.note && (
+                        <p class="mt-0.5 text-[0.83rem] text-[#66625B]">{item.note}</p>
+                      )}
+                    </div>
+                  </li>
+                );
+              })}
+            </ul>
+          </section>
+        );
+      })
+    }
+  </div>
+</BaseLayout>
+
+<script>
+  const toggleDone = document.querySelector<HTMLInputElement>('[data-toggle-done]');
+  const doneItems = Array.from(document.querySelectorAll<HTMLElement>('[data-done="true"]'));
+  const sections = Array.from(document.querySelectorAll<HTMLElement>('[data-toread-section]'));
+
+  toggleDone?.addEventListener('change', () => {
+    const show = toggleDone.checked;
+    for (const el of doneItems) {
+      el.classList.toggle('hidden', !show);
+    }
+    for (const sec of sections) {
+      const visibleItems = sec.querySelectorAll('li:not(.hidden)').length;
+      sec.classList.toggle('hidden', visibleItems === 0);
+    }
+  });
+</script>

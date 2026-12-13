@@ -1,0 +1,36 @@
+---
+interface Heading {
+  depth: number;
+  slug: string;
+  text: string;
+}
+
+interface Props {
+  headings: Heading[];
+}
+
+const { headings } = Astro.props;
+const tocItems = headings.filter((h) => h.depth === 2);
+---
+
+{
+  tocItems.length >= 2 && (
+    <nav
+      aria-label="本文结构"
+      class="mb-6 flex flex-wrap items-center gap-x-3 gap-y-1 border-y border-[#ECE8DF] py-2 text-[0.8rem] text-[#78736B]"
+    >
+      <span class="font-medium text-[#57534E]">目录：</span>
+      {tocItems.map((h, i) => (
+        <>
+          {i > 0 && <span class="text-[#CCC6BA]">·</span>}
+          <a
+            href={`#${h.slug}`}
+            class="transition-colors hover:text-[#8C3B2B] hover:underline hover:underline-offset-2"
+          >
+            {h.text}
+          </a>
+        </>
+      ))}
+    </nav>
+  )
+}

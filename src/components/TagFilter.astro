@@ -1,0 +1,100 @@
+---
+interface Props {
+  tags: string[];
+  placeholder?: string;
+}
+
+const { tags, placeholder = '按关键词筛选...' } = Astro.props;
+---
+
+<div class="mb-5 space-y-2" data-filter-bar>
+  <div class="flex flex-wrap items-center justify-between gap-3">
+    {
+      tags.length > 0 ? (
+        <div class="flex flex-wrap items-center gap-x-3 gap-y-1.5 text-[0.84rem]" role="group" aria-label="标签筛选">
+          <button
+            type="button"
+            data-tag-btn="__all__"
+            class="cursor-pointer font-medium text-[#1C1B18] underline decoration-[#8C3B2B] underline-offset-4 transition-colors"
+          >
+            全部
+          </button>
+          {tags.map((tag) => (
+            <button
+              type="button"
+              data-tag-btn={tag}
+              class="cursor-pointer text-[#8A857D] transition-colors hover:text-[#1C1B18]"
+            >
+              #{tag}
+            </button>
+          ))}
+        </div>
+      ) : (
+        <div />
+      )
+    }
+
+    <input
+      type="search"
+      data-search-input
+      placeholder={placeholder}
+      aria-label={placeholder}
+      class="w-full border-b border-[#DDD8CD] bg-transparent py-1 text-[0.85rem] text-[#1C1B18] placeholder-[#A49E94] focus:border-[#1C1B18] focus:outline-none sm:w-44"
+    />
+  </div>
+
+  <p data-empty-state class="hidden py-8 text-center text-[0.9rem] text-[#8A857D]">
+    没有匹配当前筛选条件的笔记。
+  </p>
+</div>
+
+<script>
+  const filterBar = document.querySelector('[data-filter-bar]');
+  if (filterBar) {
+    const tagButtons = Array.from(filterBar.querySelectorAll<HTMLButtonElement>('[data-tag-btn]'));
+    const searchInput = filterBar.querySelector<HTMLInputElement>('[data-search-input]');
+    const emptyState = filterBar.querySelector<HTMLElement>('[data-empty-state]');
+    const items = Array.from(document.querySelectorAll<HTMLElement>('[data-filter-item]'));
+
+    let activeTag = '__all__';
+
+    const updateButtons = () => {
+      for (const btn of tagButtons) {
+        const isSelected = btn.dataset.tagBtn === activeTag;
+        btn.classList.toggle('font-medium', isSelected);
+        btn.classList.toggle('text-[#1C1B18]', isSelected);
+        btn.classList.toggle('underline', isSelected);
+        btn.classList.toggle('decoration-[#8C3B2B]', isSelected);
+        btn.classList.toggle('underline-offset-4', isSelected);
+        btn.classList.toggle('text-[#8A857D]', !isSelected);
+      }
+    };
+
+    const applyFilter = () => {
+      const query = (searchInput?.value ?? '').trim().toLowerCase();
+      let visibleCount = 0;
+
+      for (const item of items) {
+        const itemTags = (item.dataset.tags ?? '').split(',').filter(Boolean);
+        const searchText = (item.dataset.search ?? '').toLowerCase();
+        const tagMatch = activeTag === '__all__' || itemTags.includes(activeTag);
+        const queryMatch = !query || searchText.includes(query);
+        const show = tagMatch && queryMatch;
+        item.classList.toggle('hidden', !show);
+        if (show) visibleCount += 1;
+      }
+
+      emptyState?.classList.toggle('hidden', visibleCount > 0);
+    };
+
+    for (const btn of tagButtons) {
+      btn.addEventListener('click', () => {
+        activeTag = btn.dataset.tagBtn ?? '__all__';
+        updateButtons();
+        applyFilter();
+      });
+    }
+
+    searchInput?.addEventListener('input', applyFilter);
+  }
+</script>

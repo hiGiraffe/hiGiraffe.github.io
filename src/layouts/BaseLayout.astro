@@ -1,0 +1,148 @@
+---
+import '../styles/global.css';
+import { SITE } from '../site.config';
+import { hasRecentFeedUpdates } from '../utils/feeds';
+
+interface Props {
+  title?: string;
+  description?: string;
+  currentPath?: string;
+}
+
+const { title, description = SITE.tagline, currentPath = Astro.url.pathname } = Astro.props;
+const pageTitle = title ? `${title} · ${SITE.title}` : SITE.title;
+
+const navItems = [
+  { href: '/', label: '首页' },
+  { href: '/articles', label: '文章' },
+  { href: '/books', label: '书籍' },
+  { href: '/podcasts', label: '播客' },
+];
+
+const hasNewFeed = hasRecentFeedUpdates();
+
+function isActive(href: string) {
+  if (href === '/') return currentPath === '/';
+  return currentPath === href || currentPath.startsWith(`${href}/`);
+}
+
+const readingListActive = isActive('/reading-list');
+const sourcesActive = isActive('/sources');
+---
+
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content={description} />
+    <title>{pageTitle}</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  </head>
+  <body class="bg-[#FAF9F6] text-[#1C1B18] antialiased">
+    <div class="mx-auto flex min-h-screen max-w-[740px] flex-col px-5 sm:px-6">
+      <header class="flex items-center justify-between border-b border-[#E6E2D8] py-4.5">
+        <a
+          href="/"
+          class="font-serif-editorial text-[1.1rem] font-semibold tracking-tight text-[#1C1B18] transition-colors hover:text-[#8C3B2B]"
+        >
+          {SITE.title}
+        </a>
+
+        <nav aria-label="主导航" class="flex items-center gap-4 text-[0.9rem]">
+          {
+            navItems.map((item) => {
+              const active = isActive(item.href);
+              return (
+                <a
+                  href={item.href}
+                  aria-current={active ? 'page' : undefined}
+                  class:list={[
+                    'transition-colors',
+                    active
+                      ? 'font-medium text-[#1C1B18] underline decoration-[#8C3B2B] decoration-[1.5px] underline-offset-[5px]'
+                      : 'text-[#78736B] hover:text-[#1C1B18]',
+                  ]}
+                >
+                  {item.label}
+                </a>
+              );
+            })
+          }
+
+          <!-- 右侧两个极简 emoji 入口：🔖 待读清单 · 📡 关注主页索引 -->
+          <span class="mx-0.5 h-3.5 w-px bg-[#E2DDD3]" aria-hidden="true" />
+
+          <a
+            href="/reading-list"
+            aria-label="待读清单"
+            title="待读清单"
+            aria-current={readingListActive ? 'page' : undefined}
+            class:list={[
+              'inline-flex items-center text-[0.94rem] leading-none transition-opacity',
+              readingListActive ? 'opacity-100' : 'opacity-60 hover:opacity-100',
+            ]}
+          >
+            <span aria-hidden="true">🔖</span>
+          </a>
+
+          <a
+            href="/sources"
+            aria-label="关注主页索引"
+            title="关注主页索引"
+            aria-current={sourcesActive ? 'page' : undefined}
+            class:list={[
+              'relative inline-flex items-center text-[0.94rem] leading-none transition-opacity',
+              sourcesActive ? 'opacity-100' : 'opacity-60 hover:opacity-100',
+            ]}
+          >
+            <span aria-hidden="true">📡</span>
+            {hasNewFeed && (
+              <span
+                class="absolute -top-0.5 -right-1 h-1.5 w-1.5 rounded-full bg-[#8C3B2B]"
+                title="关注主页近期有更新"
+              />
+            )}
+          </a>
+        </nav>
+      </header>
+
+      <main class="flex-1 py-7 sm:py-8">
+        <slot />
+      </main>
+
+      <footer class="mt-6 border-t border-[#E6E2D8] py-5 text-[0.8rem] text-[#8A857D]">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <span>{SITE.author} · {SITE.title}</span>
+          <div class="flex items-center gap-4">
+            <a href="/reading-list" class="transition-colors hover:text-[#1C1B18]">
+              待读清单
+            </a>
+            <a href="/sources" class="transition-colors hover:text-[#1C1B18]">
+              关注索引
+            </a>
+            {SITE.github && (
+              <a
+                href={SITE.github}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="transition-colors hover:text-[#1C1B18]"
+              >
+                GitHub
+              </a>
+            )}
+            {SITE.email && (
+              <a
+                href={`mailto:${SITE.email}`}
+                class="transition-colors hover:text-[#1C1B18]"
+              >
+                Email
+              </a>
+            )}
+            <span>Markdown 驱动</span>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>

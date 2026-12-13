@@ -1,0 +1,93 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import TagFilter from '../../components/TagFilter.astro';
+import { collectTags, extractDomain, formatDate, sortByDateDesc } from '../../utils/format';
+
+const articles = sortByDateDesc(await getCollection('articles'));
+const tags = collectTags(articles);
+---
+
+<BaseLayout title="文章阅读" description="文章链接笔记与感受最深的收获汇总">
+  <header class="mb-5">
+    <h1 class="font-serif-editorial text-[1.45rem] font-semibold tracking-tight text-[#1C1B18]">
+      文章阅读
+    </h1>
+    <p class="mt-1 text-[0.88rem] text-[#57534E]">
+      用 AI 陪读后沉淀下来的原文链接、自己的转述与感受最深的内容。
+    </p>
+  </header>
+
+  <TagFilter tags={tags} placeholder="搜索文章标题或收获..." />
+
+  <div class="divide-y divide-[#EAE6DD]">
+    {
+      articles.map((article) => {
+        const domain = extractDomain(article.data.url);
+        const searchIndex = [
+          article.data.title,
+          article.data.source ?? '',
+          article.data.takeaway,
+          ...article.data.tags,
+        ].join(' ');
+
+        return (
+          <article
+            data-filter-item
+            data-tags={article.data.tags.join(',')}
+            data-search={searchIndex}
+            class="group py-4.5 first:pt-0.5"
+          >
+            <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-0.5">
+              <div class="flex flex-wrap items-baseline gap-x-2">
+                <a
+                  href={`/articles/${article.id}`}
+                  class="font-serif-editorial text-[1.06rem] font-medium text-[#1C1B18] transition-colors group-hover:text-[#8C3B2B]"
+                >
+                  {article.data.title}
+                </a>
+                {article.data.source && (
+                  <span class="text-[0.8rem] text-[#78736B]">{article.data.source}</span>
+                )}
+                {article.data.url && domain && (
+                  <a
+                    href={article.data.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="font-mono-meta text-[0.75rem] text-[#9A948A] underline decoration-[#D5CFC4] underline-offset-2 transition-colors hover:text-[#1C1B18]"
+                  >
+                    {domain} ↗
+                  </a>
+                )}
+              </div>
+              <time class="font-mono-meta shrink-0 text-[0.76rem] text-[#8A857D]">
+                {formatDate(article.data.date)}
+              </time>
+            </div>
+
+            <p class="mt-2 border-l-2 border-[#DDD7CB] pl-3 text-[0.89rem] leading-[1.68] text-[#433F3A]">
+              <span class="mr-1 text-[0.78rem] font-medium text-[#8C3B2B]">感受最深：</span>
+              {article.data.takeaway}
+            </p>
+
+            <div class="mt-2 flex flex-wrap items-center justify-between gap-2 text-[0.78rem]">
+              <a
+                href={`/articles/${article.id}`}
+                class="text-[#78736B] transition-colors hover:text-[#1C1B18]"
+              >
+                展开完整转述与摘抄 →
+              </a>
+              {article.data.tags.length > 0 && (
+                <span class="space-x-2 text-[#8A857D]">
+                  {article.data.tags.map((tag) => (
+                    <span>#{tag}</span>
+                  ))}
+                </span>
+              )}
+            </div>
+          </article>
+        );
+      })
+    }
+  </div>
+</BaseLayout>

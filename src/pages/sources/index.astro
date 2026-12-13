@@ -1,0 +1,114 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { loadFeedStore } from '../../utils/feeds';
+import { extractDomain } from '../../utils/format';
+
+const sources = (await getCollection('sources')).sort(
+  (a, b) => a.data.order - b.data.order || a.data.name.localeCompare(b.data.name),
+);
+const feedStore = loadFeedStore();
+
+const syncedLabel = feedStore.syncedAt
+  ? new Date(feedStore.syncedAt).toLocaleString('zh-CN', {
+      month: '2-digit',
+      day: '2-digit',
+      hour: '2-digit',
+      minute: '2-digit',
+      hour12: false,
+    })
+  : '未同步';
+---
+
+<BaseLayout title="关注主页索引" description="长期关注的重点博客与 AI 工程主页索引">
+  <header class="mb-6 flex flex-wrap items-baseline justify-between gap-2 border-b border-[#E6E2D8] pb-3.5">
+    <div>
+      <h1 class="font-serif-editorial text-[1.45rem] font-semibold tracking-tight text-[#1C1B18]">
+        📡 关注主页索引
+      </h1>
+      <p class="mt-1 text-[0.86rem] text-[#6E6A63]">
+        维护在 <code class="font-mono-meta text-[0.78rem] text-[#3F3C37]">content/sources/</code>，每个主页仅露出最新 2 篇，点进去看详细介绍与近期列表。
+      </p>
+    </div>
+
+    <div class="font-mono-meta text-[0.76rem] text-[#8A857D]">
+      {sources.length} 个主页 · 同步于 {syncedLabel}
+    </div>
+  </header>
+
+  <div class="divide-y divide-[#EAE6DD]">
+    {
+      sources.map((source) => {
+        const items = feedStore.bySlug[source.id] ?? [];
+        const previewItems = items.slice(0, 2);
+        const hasNew = items.some((i) => i.isNew);
+        const domain = extractDomain(source.data.siteUrl);
+
+        return (
+          <article class="group py-4.5 first:pt-0.5">
+            <div class="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
+              <div class="flex flex-wrap items-baseline gap-x-2">
+                <a
+                  href={`/sources/${source.id}`}
+                  class="font-serif-editorial text-[1.08rem] font-semibold text-[#1C1B18] transition-colors group-hover:text-[#8C3B2B]"
+                >
+                  {source.data.name}
+                </a>
+                <span class="rounded-[3px] bg-[#EFECE4] px-1.5 py-0.5 text-[0.72rem] text-[#6E6A63]">
+                  {source.data.category}
+                </span>
+                {hasNew && (
+                  <span class="rounded-[3px] bg-[#8C3B2B]/12 px-1.5 py-0.5 font-mono-meta text-[0.68rem] font-medium text-[#8C3B2B]">
+                    近期更新
+                  </span>
+                )}
+              </div>
+
+              <a
+                href={source.data.siteUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="font-mono-meta text-[0.75rem] text-[#8A857D] underline decoration-[#D5CFC4] underline-offset-2 transition-colors hover:text-[#1C1B18]"
+              >
+                {domain} ↗
+              </a>
+            </div>
+
+            <p class="mt-1.5 text-[0.87rem] leading-[1.62] text-[#57534E]">
+              {source.data.tagline}
+            </p>
+
+            {previewItems.length > 0 && (
+              <ul class="mt-2.5 space-y-1 border-l-2 border-[#E4DFD4] pl-3 text-[0.84rem]">
+                {previewItems.map((item) => (
+                  <li class="flex items-baseline justify-between gap-3">
+                    <a
+                      href={item.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="truncate text-[#2F2D29] transition-colors hover:text-[#8C3B2B]"
+                    >
+                      {item.title}
+                    </a>
+                    <time class="font-mono-meta shrink-0 text-[0.74rem] text-[#9A948A]">
+                      {item.date ? item.date.replaceAll('-', '.') : '—'}
+                    </time>
+                  </li>
+                ))}
+              </ul>
+            )}
+
+            <div class="mt-2">
+              <a
+                href={`/sources/${source.id}`}
+                class="text-[0.8rem] text-[#78736B] transition-colors hover:text-[#1C1B18]"
+              >
+                主页介绍与近期 {items.length} 篇 →
+              </a>
+            </div>
+          </article>
+        );
+      })
+    }
+  </div>
+</BaseLayout>

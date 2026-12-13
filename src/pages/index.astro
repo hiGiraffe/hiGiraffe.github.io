@@ -1,0 +1,194 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../site.config';
+import { extractDomain, formatDate, sortByDateDesc } from '../utils/format';
+import { loadToReadList } from '../utils/toRead';
+
+const allArticles = sortByDateDesc(await getCollection('articles'));
+const allBooks = sortByDateDesc(await getCollection('books'));
+const allPodcasts = sortByDateDesc(await getCollection('podcasts'));
+const allSources = await getCollection('sources');
+const { pendingCount } = loadToReadList();
+
+const articles = allArticles.slice(0, SITE.homeLimits.articles);
+const books = allBooks.slice(0, SITE.homeLimits.books);
+const podcasts = allPodcasts.slice(0, SITE.homeLimits.podcasts);
+---
+
+<BaseLayout>
+  <!-- 顶部高密度简介 -->
+  <section class="mb-9">
+    <div class="flex flex-wrap items-baseline justify-between gap-2">
+      <h1 class="font-serif-editorial text-[1.5rem] font-semibold tracking-tight text-[#1C1B18]">
+        {SITE.author} 的阅读与笔记
+      </h1>
+      <div class="flex flex-wrap gap-x-3.5 font-mono-meta text-[0.76rem] text-[#8A857D]">
+        <span>文章 {allArticles.length}</span>
+        <span>书籍 {allBooks.length}</span>
+        <span>播客 {allPodcasts.length}</span>
+        <a href="/reading-list" class="transition-colors hover:text-[#8C3B2B]">
+          待读 {pendingCount}
+        </a>
+        <a href="/sources" class="transition-colors hover:text-[#8C3B2B]">
+          关注 {allSources.length}
+        </a>
+      </div>
+    </div>
+    <p class="mt-2 text-[0.9rem] leading-[1.68] text-[#57534E]">
+      {SITE.tagline}
+    </p>
+  </section>
+
+  <!-- 板块一：文章阅读 -->
+  <section class="mb-10">
+    <div class="mb-3.5 flex items-baseline justify-between border-b border-[#E6E2D8] pb-1.5">
+      <h2 class="font-serif-editorial text-[1.06rem] font-semibold text-[#1C1B18]">
+        文章阅读
+      </h2>
+      <a
+        href="/articles"
+        class="text-[0.8rem] text-[#78736B] transition-colors hover:text-[#8C3B2B]"
+      >
+        全部 {allArticles.length} 篇 →
+      </a>
+    </div>
+
+    <div class="divide-y divide-[#EFECE4]">
+      {
+        articles.map((article) => {
+          const domain = extractDomain(article.data.url);
+          return (
+            <article class="group py-3.5 first:pt-0.5">
+              <div class="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-0.5">
+                <div class="flex flex-wrap items-baseline gap-x-2">
+                  <a
+                    href={`/articles/${article.id}`}
+                    class="font-serif-editorial text-[1.02rem] font-medium text-[#1C1B18] transition-colors group-hover:text-[#8C3B2B]"
+                  >
+                    {article.data.title}
+                  </a>
+                  {article.data.source && (
+                    <span class="text-[0.78rem] text-[#8A857D]">{article.data.source}</span>
+                  )}
+                  {article.data.url && domain && (
+                    <a
+                      href={article.data.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="font-mono-meta text-[0.74rem] text-[#9A948A] underline decoration-[#D8D2C7] underline-offset-2 transition-colors hover:text-[#1C1B18]"
+                    >
+                      {domain} ↗
+                    </a>
+                  )}
+                </div>
+                <time class="font-mono-meta shrink-0 text-[0.76rem] text-[#8A857D]">
+                  {formatDate(article.data.date)}
+                </time>
+              </div>
+
+              <p class="mt-1.5 border-l-2 border-[#DDD7CB] pl-3 text-[0.88rem] leading-[1.65] text-[#4A4640]">
+                <span class="mr-1 text-[0.78rem] font-medium text-[#8C3B2B]">感受最深：</span>
+                {article.data.takeaway}
+              </p>
+            </article>
+          );
+        })
+      }
+    </div>
+  </section>
+
+  <!-- 板块二：书籍阅读（直接露出完整三句话总结） -->
+  <section class="mb-10">
+    <div class="mb-3.5 flex items-baseline justify-between border-b border-[#E6E2D8] pb-1.5">
+      <h2 class="font-serif-editorial text-[1.06rem] font-semibold text-[#1C1B18]">
+        书籍阅读
+      </h2>
+      <a
+        href="/books"
+        class="text-[0.8rem] text-[#78736B] transition-colors hover:text-[#8C3B2B]"
+      >
+        全部 {allBooks.length} 本 →
+      </a>
+    </div>
+
+    <div class="divide-y divide-[#EFECE4]">
+      {
+        books.map((book) => (
+          <article class="group py-4 first:pt-0.5">
+            <div class="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-0.5">
+              <div>
+                <a
+                  href={`/books/${book.id}`}
+                  class="font-serif-editorial text-[1.04rem] font-semibold text-[#1C1B18] transition-colors group-hover:text-[#8C3B2B]"
+                >
+                  《{book.data.title}》
+                </a>
+                <span class="ml-1.5 text-[0.82rem] text-[#78736B]">{book.data.author}</span>
+              </div>
+              <time class="font-mono-meta shrink-0 text-[0.76rem] text-[#8A857D]">
+                {formatDate(book.data.date)}
+              </time>
+            </div>
+
+            <ol class="mt-2 space-y-1 rounded-[4px] bg-[#F3F0EA]/85 px-3.5 py-2.5 text-[0.87rem] leading-[1.65] text-[#3B3833]">
+              {book.data.threeSentences.map((sentence, index) => (
+                <li class="flex gap-2">
+                  <span class="font-mono-meta shrink-0 text-[0.76rem] text-[#8C3B2B]">
+                    0{index + 1}.
+                  </span>
+                  <span>{sentence}</span>
+                </li>
+              ))}
+            </ol>
+          </article>
+        ))
+      }
+    </div>
+  </section>
+
+  <!-- 板块三：播客笔记 -->
+  <section>
+    <div class="mb-3.5 flex items-baseline justify-between border-b border-[#E6E2D8] pb-1.5">
+      <h2 class="font-serif-editorial text-[1.06rem] font-semibold text-[#1C1B18]">
+        播客笔记
+      </h2>
+      <a
+        href="/podcasts"
+        class="text-[0.8rem] text-[#78736B] transition-colors hover:text-[#8C3B2B]"
+      >
+        全部 {allPodcasts.length} 期 →
+      </a>
+    </div>
+
+    <div class="divide-y divide-[#EFECE4]">
+      {
+        podcasts.map((podcast) => (
+          <article class="group py-3.5 first:pt-0.5">
+            <div class="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-0.5">
+              <div class="flex flex-wrap items-baseline gap-x-2">
+                <a
+                  href={`/podcasts/${podcast.id}`}
+                  class="font-serif-editorial text-[1rem] font-medium text-[#1C1B18] transition-colors group-hover:text-[#8C3B2B]"
+                >
+                  {podcast.data.title}
+                </a>
+                <span class="text-[0.78rem] text-[#8A857D]">
+                  {podcast.data.show}
+                  {podcast.data.guest ? ` · ${podcast.data.guest}` : ''}
+                </span>
+              </div>
+              <time class="font-mono-meta shrink-0 text-[0.76rem] text-[#8A857D]">
+                {formatDate(podcast.data.date)}
+              </time>
+            </div>
+
+            <p class="mt-1 text-[0.87rem] leading-[1.65] text-[#57534E]">
+              {podcast.data.summary}
+            </p>
+          </article>
+        ))
+      }
+    </div>
+  </section>
+</BaseLayout>

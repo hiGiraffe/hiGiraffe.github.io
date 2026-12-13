@@ -1,0 +1,79 @@
+---
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import TableOfContents from '../../components/TableOfContents.astro';
+import { extractDomain, formatDate } from '../../utils/format';
+
+export async function getStaticPaths() {
+  const articles = await getCollection('articles', ({ data }) => !data.draft);
+  return articles.map((article) => ({
+    params: { slug: article.id },
+    props: { article },
+  }));
+}
+
+const { article } = Astro.props;
+const { Content, headings } = await render(article);
+const domain = extractDomain(article.data.url);
+---
+
+<BaseLayout title={article.data.title} description={article.data.takeaway}>
+  <article>
+    <header class="mb-5">
+      <div class="mb-2 flex items-center justify-between text-[0.8rem] text-[#8A857D]">
+        <a href="/articles" class="transition-colors hover:text-[#1C1B18]">
+          ← 文章阅读
+        </a>
+        <time class="font-mono-meta">{formatDate(article.data.date)}</time>
+      </div>
+
+      <h1 class="font-serif-editorial text-[1.55rem] font-semibold leading-[1.3] tracking-tight text-[#1C1B18] sm:text-[1.7rem]">
+        {article.data.title}
+      </h1>
+
+      <div class="mt-2.5 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[0.82rem] text-[#78736B]">
+        {article.data.source && <span class="font-medium text-[#57534E]">{article.data.source}</span>}
+        {article.data.url && (
+          <>
+            {article.data.source && <span class="text-[#CCC6BA]">·</span>}
+            <a
+              href={article.data.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-1 rounded-[3px] border border-[#DDD8CD] bg-[#F5F2EC] px-2 py-0.5 font-mono-meta text-[0.76rem] text-[#292724] transition-colors hover:border-[#1C1B18] hover:text-[#8C3B2B]"
+            >
+              <span>原文{domain ? ` · ${domain}` : ''}</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </>
+        )}
+        {article.data.tags.length > 0 && (
+          <>
+            <span class="text-[#CCC6BA]">·</span>
+            <span class="space-x-2 text-[#8A857D]">
+              {article.data.tags.map((tag) => (
+                <span>#{tag}</span>
+              ))}
+            </span>
+          </>
+        )}
+      </div>
+    </header>
+
+    <!-- 置顶高亮：感受最深的内容 -->
+    <section class="mb-5 rounded-[4px] border border-[#E5E0D6] bg-[#F3F0EA] px-4 py-3.5">
+      <div class="text-[0.75rem] font-semibold tracking-wider text-[#8C3B2B]">
+        感受最深的内容
+      </div>
+      <p class="mt-1.5 text-[0.94rem] leading-[1.7] text-[#1C1B18]">
+        {article.data.takeaway}
+      </p>
+    </section>
+
+    <TableOfContents headings={headings} />
+
+    <div class="prose-paper">
+      <Content />
+    </div>
+  </article>
+</BaseLayout>

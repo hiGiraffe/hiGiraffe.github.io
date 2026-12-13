@@ -1,0 +1,83 @@
+---
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import TableOfContents from '../../components/TableOfContents.astro';
+import { formatDate } from '../../utils/format';
+
+export async function getStaticPaths() {
+  const books = await getCollection('books', ({ data }) => !data.draft);
+  return books.map((book) => ({
+    params: { slug: book.id },
+    props: { book },
+  }));
+}
+
+const { book } = Astro.props;
+const { Content, headings } = await render(book);
+---
+
+<BaseLayout
+  title={`《${book.data.title}》`}
+  description={book.data.threeSentences.join(' ')}
+>
+  <article>
+    <header class="mb-5">
+      <div class="mb-2 flex items-center justify-between text-[0.8rem] text-[#8A857D]">
+        <a href="/books" class="transition-colors hover:text-[#1C1B18]">
+          ← 书籍阅读
+        </a>
+        <time class="font-mono-meta">{formatDate(book.data.date)}</time>
+      </div>
+
+      <h1 class="font-serif-editorial text-[1.6rem] font-semibold leading-[1.3] tracking-tight text-[#1C1B18] sm:text-[1.75rem]">
+        《{book.data.title}》
+      </h1>
+
+      <div class="mt-2 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[0.82rem] text-[#78736B]">
+        <span>作者：{book.data.author}</span>
+        {book.data.rating && (
+          <>
+            <span class="text-[#CCC6BA]">·</span>
+            <span class="font-mono-meta text-[#8C3B2B]" title={`推荐度 ${book.data.rating}/5`}>
+              {'★'.repeat(book.data.rating)}
+              {'☆'.repeat(5 - book.data.rating)}
+            </span>
+          </>
+        )}
+        {book.data.tags.length > 0 && (
+          <>
+            <span class="text-[#CCC6BA]">·</span>
+            <span class="space-x-2 text-[#8A857D]">
+              {book.data.tags.map((tag) => (
+                <span>#{tag}</span>
+              ))}
+            </span>
+          </>
+        )}
+      </div>
+    </header>
+
+    <!-- 置顶卡片：三句话读懂这本书 -->
+    <section class="mb-5 rounded-[4px] border border-[#E5E0D6] bg-[#F3F0EA] px-4 py-3.5">
+      <div class="text-[0.76rem] font-semibold tracking-wider text-[#8C3B2B]">
+        三句话读懂这本书
+      </div>
+      <ol class="mt-2 space-y-1.5 text-[0.93rem] leading-[1.7] text-[#1C1B18]">
+        {book.data.threeSentences.map((sentence, index) => (
+          <li class="flex gap-2.5">
+            <span class="font-mono-meta shrink-0 pt-0.5 text-[0.8rem] text-[#8C3B2B]">
+              0{index + 1}.
+            </span>
+            <span>{sentence}</span>
+          </li>
+        ))}
+      </ol>
+    </section>
+
+    <TableOfContents headings={headings} />
+
+    <div class="prose-paper">
+      <Content />
+    </div>
+  </article>
+</BaseLayout>
