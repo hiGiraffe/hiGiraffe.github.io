@@ -205,22 +205,24 @@
   line-height: 1.6;
 }
 
-/* 底部自动折叠的 AI 陪读脉络抽屉 */
+/* 分区 3：底部可展开的 AI 陪读脉络整理（展开后直接呈现在纸面上，不套嵌套灰框） */
 .prose-paper details.ai-companion {
   margin-top: 2rem;
-  border-top: 1px solid var(--border-hairline);
-  padding-top: 0.9rem;
 }
 
 .prose-paper details.ai-companion > summary {
   cursor: pointer;
   list-style: none;
-  display: inline-flex;
-  align-items: center;
+  display: flex;
+  align-items: baseline;
   gap: 0.45rem;
-  font-size: 0.85rem;
-  font-weight: 500;
-  color: var(--ink-secondary);
+  font-family: "Songti SC", "Noto Serif SC", "STSong", Georgia, serif;
+  font-size: 1.18rem;
+  font-weight: 600;
+  color: var(--ink-primary);
+  letter-spacing: -0.01em;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--border-hairline);
   user-select: none;
   transition: color 0.15s ease;
 }
@@ -231,9 +233,9 @@
 
 .prose-paper details.ai-companion > summary::before {
   content: "▸";
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
   color: var(--accent-editorial);
   font-size: 0.9rem;
-  transition: transform 0.15s ease;
 }
 
 .prose-paper details.ai-companion[open] > summary::before {
@@ -241,29 +243,24 @@
 }
 
 .prose-paper details.ai-companion > summary::after {
-  content: "（点击展开原文框架与背景）";
+  content: "点击展开";
+  margin-left: auto;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
   font-size: 0.76rem;
   font-weight: 400;
   color: var(--ink-muted);
 }
 
 .prose-paper details.ai-companion[open] > summary::after {
-  content: "";
+  content: "收起";
 }
 
 .prose-paper details.ai-companion > summary:hover {
-  color: var(--ink-primary);
+  color: var(--accent-editorial);
 }
 
 .prose-paper .ai-companion-body {
-  margin-top: 0.85rem;
-  padding: 1rem 1.15rem;
-  border-radius: 5px;
-  border: 1px solid #EAE6DC;
-  background-color: #F5F2EC;
-  font-size: 0.88rem;
-  line-height: 1.7;
-  color: #3F3B36;
+  margin-top: 0.9rem;
 }
 
 .prose-paper .ai-companion-body > :first-child {
@@ -272,19 +269,4 @@
 
 .prose-paper .ai-companion-body > :last-child {
   margin-bottom: 0;
-}
-
-.prose-paper .ai-companion-body h3 {
-  font-size: 0.92rem;
-  margin-top: 1rem;
-  margin-bottom: 0.4rem;
-}
-
-.prose-paper .ai-companion-body table {
-  margin: 0.75rem 0 0.9rem 0;
-  font-size: 0.83rem;
-}
-
-.prose-paper .ai-companion-body th {
-  background-color: #ECE8DF;
 }

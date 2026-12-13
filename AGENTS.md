@@ -38,12 +38,11 @@ content/
 - **核心原则**：AI 负责帮用户拆解原文脉络、提炼框架与整理摘抄，但**「感受最深的内容」「自己的理解与转述」「三句话总结」必须先和用户确认，或基于用户口述的真实想法润色**，避免空洞套话。
 - 新建文件位置与规范参考 `content/_templates/`：
   - 文章：`content/articles/YYYY-MM-slug.md`
-    - Frontmatter：`title`、`date`、`source`、`url`、`aiSummary`（AI 极简总结，1~2 句，首页、列表页与详情页顶部共用这一段）、`tags`、`draft: false`
-    - 推荐正文结构（避免模板味与臃肿）：
-      1. 顶部由 Frontmatter 渲染 `aiSummary`
-      2. 正文开头留给用户**自由发挥**（可写段落、可列 Markdown 分点，也可以不写直接进入摘抄，不加“我的转述 / 随手分点”等刻板小标题）
-      3. 接着放用户的**原文摘抄与眉批**（`>` 引用紧跟 1~2 句批注）
-      4. 文章末尾放 `## AI 陪读脉络整理`（全文框架、表格、以及 `### 延伸问题 / 待追问`），网站构建时会自动将其折叠收起在底部抽屉中
+    - Frontmatter：`title`、`date`、`source`、`url`、`aiSummary`（AI 极简总结，1~2 句，首页、列表页与详情页顶部卡片共用这一段）、`tags`、`draft: false`
+    - 推荐 3 分区正文结构：
+      1. **分区 1（顶部卡片）**：由 Frontmatter `aiSummary` 渲染暖纸卡片总结
+      2. **分区 2（正文主体）**：上半部分留给用户自由写自己的 Markdown 文字（可写段落或分点，不加刻板标题）；下半部分放用户提供的原文摘抄（`>` 引用），AI 先紧跟写 1~2 句简短解读，方便用户继续在正文中修改打磨
+      3. **分区 3（底部可展开脉络）**：文章末尾放 `## AI 陪读脉络整理`（全文框架表格、关键细节、延伸追问），网站默认折叠，点击即可直接在纸面上完整展开
   - 书籍：`content/books/slug.md`
     - Frontmatter：`title`、`author`、`date`、`rating`（1~5）、`threeSentences`（3 条字符串数组）、`tags`、`draft: false`
   - 播客：`content/podcasts/YYYY-MM-slug.md`

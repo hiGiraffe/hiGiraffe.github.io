@@ -66,17 +66,15 @@ const mainHeadings = headings.filter(
       </div>
     </header>
 
-    <!-- 1. 顶部 AI 总结（与列表页外部预览完全一致） -->
+    <!-- 分区 1：顶部 AI 总结卡片（与列表页外部预览完全一致） -->
     {aiSummary && (
-      <section class="mb-7 border-y border-[#EAE6DC] py-3.5">
-        <div class="border-l-2 border-[#CEC7BA] pl-3.5">
-          <div class="text-[0.72rem] font-medium tracking-wider text-[#8A857D]">
-            AI 总结
-          </div>
-          <p class="mt-1 text-[0.91rem] leading-[1.72] text-[#4A4640]">
-            {aiSummary}
-          </p>
+      <section class="mb-6 rounded-[4px] border border-[#E5E0D6] bg-[#F3F0EA] px-4 py-3.5">
+        <div class="text-[0.75rem] font-semibold tracking-wider text-[#8C3B2B]">
+          AI 总结
         </div>
+        <p class="mt-1.5 text-[0.94rem] leading-[1.7] text-[#1C1B18]">
+          {aiSummary}
+        </p>
       </section>
     )}
 
