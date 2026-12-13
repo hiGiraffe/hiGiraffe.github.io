@@ -2,7 +2,7 @@
 import { getCollection, render } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import TableOfContents from '../../components/TableOfContents.astro';
-import { extractDomain, formatDate, resolveArticleSummaries } from '../../utils/format';
+import { extractDomain, formatDate, resolveArticleSummary } from '../../utils/format';
 
 export async function getStaticPaths() {
   const articles = await getCollection('articles', ({ data }) => !data.draft);
@@ -15,7 +15,7 @@ export async function getStaticPaths() {
 const { article } = Astro.props;
 const { Content, headings } = await render(article);
 const domain = extractDomain(article.data.url);
-const { aiSummary, myTake, preview } = resolveArticleSummaries(article.data);
+const aiSummary = resolveArticleSummary(article.data);
 
 // 仅在正文主干本身非常长（至少 4 个非折叠二级标题）时显示目录，短笔记不打断阅读节奏
 const mainHeadings = headings.filter(
@@ -23,7 +23,7 @@ const mainHeadings = headings.filter(
 );
 ---
 
-<BaseLayout title={article.data.title} description={preview}>
+<BaseLayout title={article.data.title} description={aiSummary}>
   <article>
     <header class="mb-6">
       <div class="mb-2 flex items-center justify-between text-[0.8rem] text-[#8A857D]">
@@ -66,36 +66,23 @@ const mainHeadings = headings.filter(
       </div>
     </header>
 
-    <!-- 1. 顶部核心区：AI 极简总结 + 可选的「我的转述」 -->
-    {(aiSummary || myTake) && (
-      <section class="mb-7 space-y-4 border-y border-[#EAE6DC] py-4">
-        {aiSummary && (
-          <div class="border-l-2 border-[#CEC7BA] pl-3.5">
-            <div class="text-[0.72rem] font-medium tracking-wider text-[#8A857D]">
-              AI 极简总结
-            </div>
-            <p class="mt-1 text-[0.9rem] leading-[1.7] text-[#4A4640]">
-              {aiSummary}
-            </p>
+    <!-- 1. 顶部 AI 总结（与列表页外部预览完全一致） -->
+    {aiSummary && (
+      <section class="mb-7 border-y border-[#EAE6DC] py-3.5">
+        <div class="border-l-2 border-[#CEC7BA] pl-3.5">
+          <div class="text-[0.72rem] font-medium tracking-wider text-[#8A857D]">
+            AI 总结
           </div>
-        )}
-
-        {myTake && (
-          <div class="border-l-[2.5px] border-[#8C3B2B] pl-3.5">
-            <div class="text-[0.72rem] font-semibold tracking-wider text-[#8C3B2B]">
-              我的转述
-            </div>
-            <p class="mt-1 text-[0.95rem] leading-[1.75] text-[#1C1B18]">
-              {myTake}
-            </p>
-          </div>
-        )}
+          <p class="mt-1 text-[0.91rem] leading-[1.72] text-[#4A4640]">
+            {aiSummary}
+          </p>
+        </div>
       </section>
     )}
 
     {mainHeadings.length >= 4 && <TableOfContents headings={mainHeadings} />}
 
-    <!-- 2. 正文主体：我的摘抄与 MD 分点 + 底部自动折叠的 AI 陪读脉络 -->
+    <!-- 2. 正文自由空间：个人发挥 + 原文摘抄与眉批 + 底部自动折叠的 AI 陪读脉络 -->
     <div class="prose-paper">
       <Content />
     </div>

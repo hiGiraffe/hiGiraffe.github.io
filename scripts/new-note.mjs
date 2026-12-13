@@ -44,17 +44,16 @@ date: ${date}
 source: "${escapeYaml(meta.source)}"
 url: "${escapeYaml(meta.url)}"
 aiSummary: "AI 用 1~2 句话极简概括原文最核心的论点与价值。"
-myTake: ""
 tags:
   - 阅读
 draft: false
 ---
 
+这里是你自由发挥的空间（可以直接写想法、列分点，或留空直接贴摘抄）。
+
 > 把触动你的原文放进引用块里。
 
 紧跟在下面写下你的感想、联想或反驳。
-
-- 也可以直接用 Markdown 分点记录收获
 
 ## AI 陪读脉络整理
 

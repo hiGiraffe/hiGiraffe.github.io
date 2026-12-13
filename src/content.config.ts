@@ -9,7 +9,6 @@ const articles = defineCollection({
     url: z.string().url().optional(),
     source: z.string().optional(),
     aiSummary: z.string().optional(),
-    myTake: z.string().optional(),
     takeaway: z.string().optional(),
     tags: z.array(z.string()).default([]),
     draft: z.boolean().default(false),

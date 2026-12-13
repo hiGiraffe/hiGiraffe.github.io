@@ -33,14 +33,9 @@ export function collectTags<T extends { data: { tags: string[] } }>(items: T[]):
     .map(([tag]) => tag);
 }
 
-export function resolveArticleSummaries(data: {
+export function resolveArticleSummary(data: {
   aiSummary?: string;
-  myTake?: string;
   takeaway?: string;
-}) {
-  const aiSummary = data.aiSummary?.trim() || '';
-  const myTake = data.myTake?.trim() || data.takeaway?.trim() || '';
-  const preview = myTake || aiSummary;
-  const previewKind: 'mine' | 'ai' | null = myTake ? 'mine' : aiSummary ? 'ai' : null;
-  return { aiSummary, myTake, preview, previewKind };
+}): string {
+  return data.aiSummary?.trim() || data.takeaway?.trim() || '';
 }

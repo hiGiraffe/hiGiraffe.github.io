@@ -2,7 +2,7 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { SITE } from '../site.config';
-import { extractDomain, formatDate, resolveArticleSummaries, sortByDateDesc } from '../utils/format';
+import { extractDomain, formatDate, resolveArticleSummary, sortByDateDesc } from '../utils/format';
 import { loadToReadList } from '../utils/toRead';
 
 const allArticles = sortByDateDesc(await getCollection('articles'));
@@ -58,7 +58,7 @@ const podcasts = allPodcasts.slice(0, SITE.homeLimits.podcasts);
       {
         articles.map((article) => {
           const domain = extractDomain(article.data.url);
-          const { preview, previewKind } = resolveArticleSummaries(article.data);
+          const aiSummary = resolveArticleSummary(article.data);
           return (
             <article class="group py-3.5 first:pt-0.5">
               <div class="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-0.5">
@@ -88,17 +88,10 @@ const podcasts = allPodcasts.slice(0, SITE.homeLimits.podcasts);
                 </time>
               </div>
 
-              {preview && (
+              {aiSummary && (
                 <p class="mt-1.5 border-l-2 border-[#DDD7CB] pl-3 text-[0.88rem] leading-[1.65] text-[#4A4640]">
-                  <span
-                    class:list={[
-                      'mr-1 text-[0.76rem] font-medium',
-                      previewKind === 'mine' ? 'text-[#8C3B2B]' : 'text-[#8A857D]',
-                    ]}
-                  >
-                    {previewKind === 'mine' ? '我的转述：' : 'AI 总结：'}
-                  </span>
-                  {preview}
+                  <span class="mr-1 text-[0.76rem] font-medium text-[#8A857D]">AI 总结：</span>
+                  {aiSummary}
                 </p>
               )}
             </article>

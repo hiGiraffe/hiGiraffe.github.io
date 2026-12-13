@@ -4,13 +4,17 @@ date: 2026-12-10
 source: "Sam Altman"
 url: "https://blog.samaltman.com/how-to-be-successful"
 aiSummary: "Sam Altman 用 13 条原则拆解了如何突破线性努力：寻找指数级复利曲线、保持独立思考与有根据的自信、聚焦难而有壁垒的事，并通过清晰的愿景与高质量人际网络放大杠杆。"
-myTake: "本质上只讲了一件事：跳出“线性忙碌陷阱”，把自己的判断力、公开作品和人际网络都当成复利资产来经营，而不是靠高强度忙碌替代杠杆。"
 tags:
   - 成长
   - 复利
   - 经典长文
 draft: false
 ---
+
+本质上只讲了一件事：跳出“线性忙碌陷阱”，把自己的判断力、公开作品和人际网络都当成复利资产来经营，而不是靠高强度忙碌替代杠杆。
+
+- 年轻或试错成本低时，最大的风险不是失败一次，而是过早锁死在没有指数空间的“安全路径”里。
+- 靠外部掌声驱动很快就会变形，只有真正关心问题本身的人才能熬过无反馈的深水区。
 
 > Compounding is magic. Look for it everywhere. Exponential curves are the key to wealth generation.
 
@@ -23,10 +27,6 @@ draft: false
 > Self-belief must be balanced with self-awareness. I used to hate criticism of any sort and actively avoided it. Now I try to always listen to it with the assumption that it's true, and then decide if I want to act on it or not.
 
 “默认批评是真的，先听进去，再决定采不采纳”——平衡自信与自知最克制的句式。
-
-### 随手分点
-- **风险与阶段匹配**：年轻或试错成本低时，最大的风险不是失败一次，而是过早锁死在没有指数空间的“安全路径”里。
-- **内部驱动决定上限**：靠外部掌声驱动很快就会变形，只有真正关心问题本身的人才能熬过无反馈的深水区。
 
 ## AI 陪读脉络整理
 
