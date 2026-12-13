@@ -83,19 +83,18 @@
   color: #292724;
 }
 
-/* 摘抄引用块：紧凑竖线 + 柔和底纹，紧接下方个人眉批 */
+/* 摘抄引用块：轻量细竖线，去掉沉重灰块，紧接下方个人眉批 */
 .prose-paper blockquote {
-  margin: 1.15rem 0 0.55rem 0;
-  padding: 0.65rem 1rem;
-  border-left: 2.5px solid #B5AEA1;
-  background-color: #F4F1EB;
-  border-radius: 0 4px 4px 0;
-  color: #4A4640;
+  margin: 1.25rem 0 0.45rem 0;
+  padding: 0.1rem 0 0.1rem 0.9rem;
+  border-left: 2px solid #D3CCC0;
+  color: #635E56;
   font-style: normal;
 }
 
 .prose-paper blockquote p {
-  color: #4A4640;
+  font-family: Georgia, "Songti SC", "Noto Serif SC", serif;
+  color: #635E56;
   margin-bottom: 0.35rem;
   font-size: 0.92rem;
   line-height: 1.7;
@@ -106,9 +105,16 @@
 }
 
 .prose-paper blockquote + p {
-  margin-top: 0.45rem;
-  padding-left: 0.2rem;
+  margin-top: 0.4rem;
+  margin-bottom: 1.15rem;
+  padding-left: 0.95rem;
   color: var(--ink-primary);
+}
+
+.prose-paper blockquote + p::before {
+  content: "↳ ";
+  color: var(--accent-editorial);
+  font-weight: 600;
 }
 
 .prose-paper ul,
@@ -197,4 +203,88 @@
   margin: 1rem 0;
   font-size: 0.84rem;
   line-height: 1.6;
+}
+
+/* 底部自动折叠的 AI 陪读脉络抽屉 */
+.prose-paper details.ai-companion {
+  margin-top: 2rem;
+  border-top: 1px solid var(--border-hairline);
+  padding-top: 0.9rem;
+}
+
+.prose-paper details.ai-companion > summary {
+  cursor: pointer;
+  list-style: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--ink-secondary);
+  user-select: none;
+  transition: color 0.15s ease;
+}
+
+.prose-paper details.ai-companion > summary::-webkit-details-marker {
+  display: none;
+}
+
+.prose-paper details.ai-companion > summary::before {
+  content: "▸";
+  color: var(--accent-editorial);
+  font-size: 0.9rem;
+  transition: transform 0.15s ease;
+}
+
+.prose-paper details.ai-companion[open] > summary::before {
+  content: "▾";
+}
+
+.prose-paper details.ai-companion > summary::after {
+  content: "（点击展开原文框架与背景）";
+  font-size: 0.76rem;
+  font-weight: 400;
+  color: var(--ink-muted);
+}
+
+.prose-paper details.ai-companion[open] > summary::after {
+  content: "";
+}
+
+.prose-paper details.ai-companion > summary:hover {
+  color: var(--ink-primary);
+}
+
+.prose-paper .ai-companion-body {
+  margin-top: 0.85rem;
+  padding: 1rem 1.15rem;
+  border-radius: 5px;
+  border: 1px solid #EAE6DC;
+  background-color: #F5F2EC;
+  font-size: 0.88rem;
+  line-height: 1.7;
+  color: #3F3B36;
+}
+
+.prose-paper .ai-companion-body > :first-child {
+  margin-top: 0;
+}
+
+.prose-paper .ai-companion-body > :last-child {
+  margin-bottom: 0;
+}
+
+.prose-paper .ai-companion-body h3 {
+  font-size: 0.92rem;
+  margin-top: 1rem;
+  margin-bottom: 0.4rem;
+}
+
+.prose-paper .ai-companion-body table {
+  margin: 0.75rem 0 0.9rem 0;
+  font-size: 0.83rem;
+}
+
+.prose-paper .ai-companion-body th {
+  background-color: #ECE8DF;
 }

@@ -32,3 +32,15 @@ export function collectTags<T extends { data: { tags: string[] } }>(items: T[]):
     .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'zh-CN'))
     .map(([tag]) => tag);
 }
+
+export function resolveArticleSummaries(data: {
+  aiSummary?: string;
+  myTake?: string;
+  takeaway?: string;
+}) {
+  const aiSummary = data.aiSummary?.trim() || '';
+  const myTake = data.myTake?.trim() || data.takeaway?.trim() || '';
+  const preview = myTake || aiSummary;
+  const previewKind: 'mine' | 'ai' | null = myTake ? 'mine' : aiSummary ? 'ai' : null;
+  return { aiSummary, myTake, preview, previewKind };
+}

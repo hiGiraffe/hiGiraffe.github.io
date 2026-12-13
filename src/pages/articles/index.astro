@@ -2,7 +2,13 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import TagFilter from '../../components/TagFilter.astro';
-import { collectTags, extractDomain, formatDate, sortByDateDesc } from '../../utils/format';
+import {
+  collectTags,
+  extractDomain,
+  formatDate,
+  resolveArticleSummaries,
+  sortByDateDesc,
+} from '../../utils/format';
 
 const articles = sortByDateDesc(await getCollection('articles'));
 const tags = collectTags(articles);
@@ -24,10 +30,12 @@ const tags = collectTags(articles);
     {
       articles.map((article) => {
         const domain = extractDomain(article.data.url);
+        const { aiSummary, myTake, preview, previewKind } = resolveArticleSummaries(article.data);
         const searchIndex = [
           article.data.title,
           article.data.source ?? '',
-          article.data.takeaway,
+          aiSummary,
+          myTake,
           ...article.data.tags,
         ].join(' ');
 
@@ -65,17 +73,26 @@ const tags = collectTags(articles);
               </time>
             </div>
 
-            <p class="mt-2 border-l-2 border-[#DDD7CB] pl-3 text-[0.89rem] leading-[1.68] text-[#433F3A]">
-              <span class="mr-1 text-[0.78rem] font-medium text-[#8C3B2B]">感受最深：</span>
-              {article.data.takeaway}
-            </p>
+            {preview && (
+              <p class="mt-2 border-l-2 border-[#DDD7CB] pl-3 text-[0.89rem] leading-[1.68] text-[#433F3A]">
+                <span
+                  class:list={[
+                    'mr-1 text-[0.76rem] font-medium',
+                    previewKind === 'mine' ? 'text-[#8C3B2B]' : 'text-[#8A857D]',
+                  ]}
+                >
+                  {previewKind === 'mine' ? '我的转述：' : 'AI 总结：'}
+                </span>
+                {preview}
+              </p>
+            )}
 
             <div class="mt-2 flex flex-wrap items-center justify-between gap-2 text-[0.78rem]">
               <a
                 href={`/articles/${article.id}`}
                 class="text-[#78736B] transition-colors hover:text-[#1C1B18]"
               >
-                展开完整转述与摘抄 →
+                展开摘抄与笔记 →
               </a>
               {article.data.tags.length > 0 && (
                 <span class="space-x-2 text-[#8A857D]">

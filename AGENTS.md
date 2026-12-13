@@ -38,8 +38,11 @@ content/
 - **核心原则**：AI 负责帮用户拆解原文脉络、提炼框架与整理摘抄，但**「感受最深的内容」「自己的理解与转述」「三句话总结」必须先和用户确认，或基于用户口述的真实想法润色**，避免空洞套话。
 - 新建文件位置与规范参考 `content/_templates/`：
   - 文章：`content/articles/YYYY-MM-slug.md`
-    - Frontmatter：`title`、`date`、`source`、`url`、`takeaway`（感受最深的内容）、`tags`、`draft: false`
-    - 推荐正文结构：`## 我自己的理解与转述` → `## AI 陪读脉络整理` → `## 原文摘抄与眉批`（原文用 `>` 引用，紧跟用户批注段落）→ `## 延伸问题 / 待追问`
+    - Frontmatter：`title`、`date`、`source`、`url`、`aiSummary`（AI 极简总结，1~2 句）、`myTake`（我的转述，**可选**，用户没写则留空 `""`，页面自动隐藏）、`tags`、`draft: false`
+    - 推荐正文结构（4 层节奏，避免臃肿与重复）：
+      1. 顶部由 Frontmatter 渲染 `aiSummary` +（可选）`myTake`
+      2. 正文主体直接写用户的**原文摘抄与眉批**（`>` 引用紧跟 1~2 句批注）或自由 **Markdown 分点**，不硬塞模板式固定大标题
+      3. 文章末尾放 `## AI 陪读脉络整理`（全文框架、表格、以及 `### 延伸问题 / 待追问`），网站构建时会自动将其折叠收起在底部抽屉中
   - 书籍：`content/books/slug.md`
     - Frontmatter：`title`、`author`、`date`、`rating`（1~5）、`threeSentences`（3 条字符串数组）、`tags`、`draft: false`
   - 播客：`content/podcasts/YYYY-MM-slug.md`

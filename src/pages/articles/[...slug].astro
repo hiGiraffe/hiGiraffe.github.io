@@ -2,7 +2,7 @@
 import { getCollection, render } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import TableOfContents from '../../components/TableOfContents.astro';
-import { extractDomain, formatDate } from '../../utils/format';
+import { extractDomain, formatDate, resolveArticleSummaries } from '../../utils/format';
 
 export async function getStaticPaths() {
   const articles = await getCollection('articles', ({ data }) => !data.draft);
@@ -15,11 +15,17 @@ export async function getStaticPaths() {
 const { article } = Astro.props;
 const { Content, headings } = await render(article);
 const domain = extractDomain(article.data.url);
+const { aiSummary, myTake, preview } = resolveArticleSummaries(article.data);
+
+// 仅在正文主干本身非常长（至少 4 个非折叠二级标题）时显示目录，短笔记不打断阅读节奏
+const mainHeadings = headings.filter(
+  (h) => h.depth === 2 && !/^AI\s*陪读/.test(h.text.trim()),
+);
 ---
 
-<BaseLayout title={article.data.title} description={article.data.takeaway}>
+<BaseLayout title={article.data.title} description={preview}>
   <article>
-    <header class="mb-5">
+    <header class="mb-6">
       <div class="mb-2 flex items-center justify-between text-[0.8rem] text-[#8A857D]">
         <a href="/articles" class="transition-colors hover:text-[#1C1B18]">
           ← 文章阅读
@@ -27,7 +33,7 @@ const domain = extractDomain(article.data.url);
         <time class="font-mono-meta">{formatDate(article.data.date)}</time>
       </div>
 
-      <h1 class="font-serif-editorial text-[1.55rem] font-semibold leading-[1.3] tracking-tight text-[#1C1B18] sm:text-[1.7rem]">
+      <h1 class="font-serif-editorial text-[1.55rem] font-semibold leading-[1.3] tracking-tight text-[#1C1B18] sm:text-[1.72rem]">
         {article.data.title}
       </h1>
 
@@ -60,18 +66,36 @@ const domain = extractDomain(article.data.url);
       </div>
     </header>
 
-    <!-- 置顶高亮：感受最深的内容 -->
-    <section class="mb-5 rounded-[4px] border border-[#E5E0D6] bg-[#F3F0EA] px-4 py-3.5">
-      <div class="text-[0.75rem] font-semibold tracking-wider text-[#8C3B2B]">
-        感受最深的内容
-      </div>
-      <p class="mt-1.5 text-[0.94rem] leading-[1.7] text-[#1C1B18]">
-        {article.data.takeaway}
-      </p>
-    </section>
+    <!-- 1. 顶部核心区：AI 极简总结 + 可选的「我的转述」 -->
+    {(aiSummary || myTake) && (
+      <section class="mb-7 space-y-4 border-y border-[#EAE6DC] py-4">
+        {aiSummary && (
+          <div class="border-l-2 border-[#CEC7BA] pl-3.5">
+            <div class="text-[0.72rem] font-medium tracking-wider text-[#8A857D]">
+              AI 极简总结
+            </div>
+            <p class="mt-1 text-[0.9rem] leading-[1.7] text-[#4A4640]">
+              {aiSummary}
+            </p>
+          </div>
+        )}
 
-    <TableOfContents headings={headings} />
+        {myTake && (
+          <div class="border-l-[2.5px] border-[#8C3B2B] pl-3.5">
+            <div class="text-[0.72rem] font-semibold tracking-wider text-[#8C3B2B]">
+              我的转述
+            </div>
+            <p class="mt-1 text-[0.95rem] leading-[1.75] text-[#1C1B18]">
+              {myTake}
+            </p>
+          </div>
+        )}
+      </section>
+    )}
 
+    {mainHeadings.length >= 4 && <TableOfContents headings={mainHeadings} />}
+
+    <!-- 2. 正文主体：我的摘抄与 MD 分点 + 底部自动折叠的 AI 陪读脉络 -->
     <div class="prose-paper">
       <Content />
     </div>
