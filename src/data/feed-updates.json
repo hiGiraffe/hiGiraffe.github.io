@@ -1,9 +1,9 @@
 {
-  "syncedAt": "2026-12-15T20:01:20.055Z",
+  "syncedAt": "2026-12-16T12:06:01.899Z",
   "statuses": {
-    "dario-amodei": {
+    "openai-blog": {
       "status": "ok",
-      "count": 5
+      "count": 8
     },
     "lilian-weng": {
       "status": "ok",
@@ -13,11 +13,15 @@
       "status": "ok",
       "count": 4
     },
-    "openai-blog": {
+    "anthropic-research": {
       "status": "ok",
       "count": 8
     },
-    "will-larson": {
+    "dario-amodei": {
+      "status": "ok",
+      "count": 5
+    },
+    "anthropic-engineering": {
       "status": "ok",
       "count": 8
     },
@@ -25,11 +29,7 @@
       "status": "ok",
       "count": 8
     },
-    "anthropic-research": {
-      "status": "ok",
-      "count": 8
-    },
-    "anthropic-engineering": {
+    "will-larson": {
       "status": "ok",
       "count": 8
     },
@@ -41,59 +41,80 @@
       "status": "ok",
       "count": 8
     },
-    "hamel-husain": {
-      "status": "ok",
-      "count": 8
-    },
     "latent-space": {
-      "status": "ok",
-      "count": 8
-    },
-    "paul-graham": {
       "status": "ok",
       "count": 8
     },
     "sam-altman": {
       "status": "ok",
       "count": 8
+    },
+    "hamel-husain": {
+      "status": "ok",
+      "count": 8
+    },
+    "paul-graham": {
+      "status": "ok",
+      "count": 8
     }
   },
   "bySlug": {
-    "dario-amodei": [
+    "openai-blog": [
       {
-        "title": "We Must Pace the Frontier, Part 2",
-        "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-        "date": null,
-        "summary": "",
-        "isNew": false
+        "title": "How Deutsche Telekom turns conversation into connection",
+        "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+        "date": "2026-12-16",
+        "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers an",
+        "isNew": true
       },
       {
-        "title": "We Must Pace the Frontier",
-        "url": "https://darioamodei.com/post/we-must-pace-the-frontier",
-        "date": null,
-        "summary": "",
-        "isNew": false
+        "title": "Dynamic Weird Machine Programming",
+        "url": "https://openai.com/index/dynamic-weird-machine-programming",
+        "date": "2026-12-15",
+        "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably explo",
+        "isNew": true
       },
       {
-        "title": "Policy on the AI Exponential",
-        "url": "https://darioamodei.com/post/policy-on-the-ai-exponential",
-        "date": null,
-        "summary": "",
-        "isNew": false
+        "title": "The judgement bubble",
+        "url": "https://openai.com/index/the-judgement-bubble",
+        "date": "2026-12-15",
+        "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+        "isNew": true
       },
       {
-        "title": "The Urgency of Interpretability",
-        "url": "https://darioamodei.com/post/the-urgency-of-interpretability",
-        "date": null,
-        "summary": "",
-        "isNew": false
+        "title": "AI use is accelerating. So is the gap between companies.",
+        "url": "https://openai.com/index/enterprise-ai-in-2027",
+        "date": "2026-12-15",
+        "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for",
+        "isNew": true
       },
       {
-        "title": "On DeepSeek and Export Controls",
-        "url": "https://darioamodei.com/post/on-deepseek-and-export-controls",
-        "date": null,
-        "summary": "",
-        "isNew": false
+        "title": "How Meesho lets AI clear low-risk pull requests",
+        "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+        "date": "2026-12-15",
+        "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+        "isNew": true
+      },
+      {
+        "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+        "url": "https://openai.com/index/norad-tracks-santa-2026",
+        "date": "2026-12-14",
+        "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin o",
+        "isNew": true
+      },
+      {
+        "title": "Meet Skydive",
+        "url": "https://openai.com/index/meet-skydive",
+        "date": "2026-12-14",
+        "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+        "isNew": true
+      },
+      {
+        "title": "Preserving human understanding in the age of superintelligence",
+        "url": "https://openai.com/index/preserving-human-understanding",
+        "date": "2026-12-14",
+        "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+        "isNew": true
       }
     ],
     "lilian-weng": [
@@ -184,180 +205,6 @@
         "isNew": false
       }
     ],
-    "openai-blog": [
-      {
-        "title": "The judgement bubble",
-        "url": "https://openai.com/index/the-judgement-bubble",
-        "date": "2026-12-15",
-        "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-        "isNew": true
-      },
-      {
-        "title": "Dynamic Weird Machine Programming",
-        "url": "https://openai.com/index/dynamic-weird-machine-programming",
-        "date": "2026-12-15",
-        "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably explo",
-        "isNew": true
-      },
-      {
-        "title": "AI use is accelerating. So is the gap between companies.",
-        "url": "https://openai.com/index/enterprise-ai-in-2027",
-        "date": "2026-12-15",
-        "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for",
-        "isNew": true
-      },
-      {
-        "title": "How Meesho lets AI clear low-risk pull requests",
-        "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-        "date": "2026-12-15",
-        "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-        "isNew": true
-      },
-      {
-        "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-        "url": "https://openai.com/index/norad-tracks-santa-2026",
-        "date": "2026-12-14",
-        "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin o",
-        "isNew": true
-      },
-      {
-        "title": "Meet Skydive",
-        "url": "https://openai.com/index/meet-skydive",
-        "date": "2026-12-14",
-        "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-        "isNew": true
-      },
-      {
-        "title": "Preserving human understanding in the age of superintelligence",
-        "url": "https://openai.com/index/preserving-human-understanding",
-        "date": "2026-12-14",
-        "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-        "isNew": true
-      },
-      {
-        "title": "Is insurance the answer?",
-        "url": "https://openai.com/index/is-insurance-the-answer",
-        "date": "2026-12-14",
-        "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research ",
-        "isNew": true
-      }
-    ],
-    "will-larson": [
-      {
-        "title": "Everything that hasn't changed",
-        "url": "https://lethain.com/everything-that-hasnt-changed/",
-        "date": "2026-12-12",
-        "summary": "Each time I log into Twitter X, I am bombarded by the idea that the world has changed. When I post on LinkedIn, the majority of replies give",
-        "isNew": true
-      },
-      {
-        "title": "Approaching security as risks accelerate.",
-        "url": "https://lethain.com/security-strategy/",
-        "date": "2026-12-06",
-        "summary": "As is often the case recently, it&rsquo;s been an interesting week on security with the NSA&rsquo;s advisory , rampant speculation on Twitte",
-        "isNew": true
-      },
-      {
-        "title": "Shaping the industry through independent reproduction of results within our companies",
-        "url": "https://lethain.com/independent-reproduction-of-results/",
-        "date": "2026-11-27",
-        "summary": "A friend who angel invests shared that some of his pre-seed investments are considering shutting down before even trying to raise their next",
-        "isNew": false
-      },
-      {
-        "title": "Shipping 100+ PRs to production in a week",
-        "url": "https://lethain.com/passing-100-prs-in-a-week/",
-        "date": "2026-11-22",
-        "summary": "After pushing towards the goal for some time, I finally shipped 100+ pull requests to production in a week, reaching 115 the week of Novembe",
-        "isNew": false
-      },
-      {
-        "title": "The Explorer Pattern for product invention and development.",
-        "url": "https://lethain.com/explorer-pattern/",
-        "date": "2026-11-21",
-        "summary": "tl;dr: the Explorer Pattern is one individual or team building a functional implementation that minimizes cross-team and cross-functional im",
-        "isNew": false
-      },
-      {
-        "title": "Self-reinforcing quality / adopting verification pattern",
-        "url": "https://lethain.com/adopting-verification-pattern/",
-        "date": "2026-10-30",
-        "summary": "After implementing the small-change pattern, Imprint Engineering&rsquo;s next focus in improving our development loop has been implementing ",
-        "isNew": false
-      },
-      {
-        "title": "Speeding up code review with `small-change`",
-        "url": "https://lethain.com/small-changes/",
-        "date": "2026-10-17",
-        "summary": "Imprint&rsquo;s average engineer is merging 4x more PRs than 2 years ago. Yay. Aggregated behind the average is something even more interest",
-        "isNew": false
-      },
-      {
-        "title": "Trying the Software Factory pattern.",
-        "url": "https://lethain.com/software-factory-experiment/",
-        "date": "2026-09-20",
-        "summary": "One of the interesting challenges of the AI ecosystem in 2026 is that new, effective patterns emerge faster than I can adopt them. I&rsquo;l",
-        "isNew": false
-      }
-    ],
-    "pragmatic-engineer": [
-      {
-        "title": "One dev, a new language, three months: the story of Exact",
-        "url": "https://newsletter.pragmaticengineer.com/p/exact-deepdive",
-        "date": "2026-12-15",
-        "summary": "The creator of Expo built a new “AI-native” language and framework to address issues with React Native. A near-impossible project only last ",
-        "isNew": true
-      },
-      {
-        "title": "The Pulse: Anthropic & Microsoft teaming up to stop capable open models?",
-        "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft",
-        "date": "2026-12-10",
-        "summary": "Open models pose a threat to the business models of leading closed AI companies, which are now lobbying for tough regulation. Also: software",
-        "isNew": true
-      },
-      {
-        "title": "Building a bare-metal cloud provider with 48 people: Railway",
-        "url": "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider",
-        "date": "2026-12-09",
-        "summary": "Railway founder Jake Cooper explains how a team of fewer than 50 built a bare-metal cloud, runs it remotely, and gives engineers room to wor",
-        "isNew": true
-      },
-      {
-        "title": "What’s a “software factory” anyway?",
-        "url": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory",
-        "date": "2026-12-08",
-        "summary": "The term “software factory” is getting very popular – even though nobody’s building fully autonomous “factories”. Software factories were tr",
-        "isNew": true
-      },
-      {
-        "title": "The Pulse: new gig offers devs $150-$250p/h to train AI models",
-        "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150",
-        "date": "2026-12-03",
-        "summary": "Also: is it the end of the IDE as a mainstream dev tool? Google bans the account of a dev who just wanted to use Antigravity, and more",
-        "isNew": true
-      },
-      {
-        "title": "How Ramp builds with AI",
-        "url": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
-        "date": "2026-12-02",
-        "summary": "Ramp’s CTO and Head of Applied AI explain how the fintech built its own coding agent, automated code review, and turned internal AI tools in",
-        "isNew": true
-      },
-      {
-        "title": "Inside Ramp's AI Transformation",
-        "url": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
-        "date": "2026-12-01",
-        "summary": "Overview of seven key decisions that turned a finance company “AI-native” within two years. Could it be a blueprint for success in the AI er",
-        "isNew": true
-      },
-      {
-        "title": "How Anthropic builds software in 2026 with Katelyn Lesse",
-        "url": "https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in",
-        "date": "2026-11-25",
-        "summary": "Katelyn Lesse explains how Anthropic rewrote Claude’s API in Rust and how AI agents are changing engineering at the company.",
-        "isNew": false
-      }
-    ],
     "anthropic-research": [
       {
         "title": "The political economy of multi-agent governance",
@@ -413,7 +260,44 @@
         "url": "https://www.anthropic.com/research/how-researchers-use-claude",
         "date": "2026-11-05",
         "summary": "",
-        "isNew": true
+        "isNew": false
+      }
+    ],
+    "dario-amodei": [
+      {
+        "title": "We Must Pace the Frontier, Part 2",
+        "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+        "date": null,
+        "summary": "",
+        "isNew": false
+      },
+      {
+        "title": "We Must Pace the Frontier",
+        "url": "https://darioamodei.com/post/we-must-pace-the-frontier",
+        "date": null,
+        "summary": "",
+        "isNew": false
+      },
+      {
+        "title": "Policy on the AI Exponential",
+        "url": "https://darioamodei.com/post/policy-on-the-ai-exponential",
+        "date": null,
+        "summary": "",
+        "isNew": false
+      },
+      {
+        "title": "The Urgency of Interpretability",
+        "url": "https://darioamodei.com/post/the-urgency-of-interpretability",
+        "date": null,
+        "summary": "",
+        "isNew": false
+      },
+      {
+        "title": "On DeepSeek and Export Controls",
+        "url": "https://darioamodei.com/post/on-deepseek-and-export-controls",
+        "date": null,
+        "summary": "",
+        "isNew": false
       }
     ],
     "anthropic-engineering": [
@@ -471,6 +355,122 @@
         "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
         "date": "2026-01-09",
         "summary": "",
+        "isNew": false
+      }
+    ],
+    "pragmatic-engineer": [
+      {
+        "title": "One dev, a new language, three months: the story of Exact",
+        "url": "https://newsletter.pragmaticengineer.com/p/exact-deepdive",
+        "date": "2026-12-15",
+        "summary": "The creator of Expo built a new “AI-native” language and framework to address issues with React Native. A near-impossible project only last ",
+        "isNew": true
+      },
+      {
+        "title": "The Pulse: Anthropic & Microsoft teaming up to stop capable open models?",
+        "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft",
+        "date": "2026-12-10",
+        "summary": "Open models pose a threat to the business models of leading closed AI companies, which are now lobbying for tough regulation. Also: software",
+        "isNew": true
+      },
+      {
+        "title": "Building a bare-metal cloud provider with 48 people: Railway",
+        "url": "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider",
+        "date": "2026-12-09",
+        "summary": "Railway founder Jake Cooper explains how a team of fewer than 50 built a bare-metal cloud, runs it remotely, and gives engineers room to wor",
+        "isNew": true
+      },
+      {
+        "title": "What’s a “software factory” anyway?",
+        "url": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory",
+        "date": "2026-12-08",
+        "summary": "The term “software factory” is getting very popular – even though nobody’s building fully autonomous “factories”. Software factories were tr",
+        "isNew": true
+      },
+      {
+        "title": "The Pulse: new gig offers devs $150-$250p/h to train AI models",
+        "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150",
+        "date": "2026-12-03",
+        "summary": "Also: is it the end of the IDE as a mainstream dev tool? Google bans the account of a dev who just wanted to use Antigravity, and more",
+        "isNew": true
+      },
+      {
+        "title": "How Ramp builds with AI",
+        "url": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
+        "date": "2026-12-02",
+        "summary": "Ramp’s CTO and Head of Applied AI explain how the fintech built its own coding agent, automated code review, and turned internal AI tools in",
+        "isNew": true
+      },
+      {
+        "title": "Inside Ramp's AI Transformation",
+        "url": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+        "date": "2026-12-01",
+        "summary": "Overview of seven key decisions that turned a finance company “AI-native” within two years. Could it be a blueprint for success in the AI er",
+        "isNew": false
+      },
+      {
+        "title": "How Anthropic builds software in 2026 with Katelyn Lesse",
+        "url": "https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in",
+        "date": "2026-11-25",
+        "summary": "Katelyn Lesse explains how Anthropic rewrote Claude’s API in Rust and how AI agents are changing engineering at the company.",
+        "isNew": false
+      }
+    ],
+    "will-larson": [
+      {
+        "title": "Everything that hasn't changed",
+        "url": "https://lethain.com/everything-that-hasnt-changed/",
+        "date": "2026-12-12",
+        "summary": "Each time I log into Twitter X, I am bombarded by the idea that the world has changed. When I post on LinkedIn, the majority of replies give",
+        "isNew": true
+      },
+      {
+        "title": "Approaching security as risks accelerate.",
+        "url": "https://lethain.com/security-strategy/",
+        "date": "2026-12-06",
+        "summary": "As is often the case recently, it&rsquo;s been an interesting week on security with the NSA&rsquo;s advisory , rampant speculation on Twitte",
+        "isNew": true
+      },
+      {
+        "title": "Shaping the industry through independent reproduction of results within our companies",
+        "url": "https://lethain.com/independent-reproduction-of-results/",
+        "date": "2026-11-27",
+        "summary": "A friend who angel invests shared that some of his pre-seed investments are considering shutting down before even trying to raise their next",
+        "isNew": false
+      },
+      {
+        "title": "Shipping 100+ PRs to production in a week",
+        "url": "https://lethain.com/passing-100-prs-in-a-week/",
+        "date": "2026-11-22",
+        "summary": "After pushing towards the goal for some time, I finally shipped 100+ pull requests to production in a week, reaching 115 the week of Novembe",
+        "isNew": false
+      },
+      {
+        "title": "The Explorer Pattern for product invention and development.",
+        "url": "https://lethain.com/explorer-pattern/",
+        "date": "2026-11-21",
+        "summary": "tl;dr: the Explorer Pattern is one individual or team building a functional implementation that minimizes cross-team and cross-functional im",
+        "isNew": false
+      },
+      {
+        "title": "Self-reinforcing quality / adopting verification pattern",
+        "url": "https://lethain.com/adopting-verification-pattern/",
+        "date": "2026-10-30",
+        "summary": "After implementing the small-change pattern, Imprint Engineering&rsquo;s next focus in improving our development loop has been implementing ",
+        "isNew": false
+      },
+      {
+        "title": "Speeding up code review with `small-change`",
+        "url": "https://lethain.com/small-changes/",
+        "date": "2026-10-17",
+        "summary": "Imprint&rsquo;s average engineer is merging 4x more PRs than 2 years ago. Yay. Aggregated behind the average is something even more interest",
+        "isNew": false
+      },
+      {
+        "title": "Trying the Software Factory pattern.",
+        "url": "https://lethain.com/software-factory-experiment/",
+        "date": "2026-09-20",
+        "summary": "One of the interesting challenges of the AI ecosystem in 2026 is that new, effective patterns emerge faster than I can adopt them. I&rsquo;l",
         "isNew": false
       }
     ],
@@ -590,6 +590,122 @@
         "isNew": false
       }
     ],
+    "latent-space": [
+      {
+        "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+        "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+        "date": "2026-12-16",
+        "summary": "December 15, 2026 — Four documents in 20 minutes. What happens if you leave a few pieces out?",
+        "isNew": true
+      },
+      {
+        "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+        "url": "https://latent.space/p/harbor/",
+        "date": "2026-12-15",
+        "summary": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was ",
+        "isNew": true
+      },
+      {
+        "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+        "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+        "date": "2026-12-15",
+        "summary": "December 14, 2026 — What changes when you and the model can use the same Mac at the same time?",
+        "isNew": true
+      },
+      {
+        "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+        "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+        "date": "2026-12-12",
+        "summary": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
+        "isNew": true
+      },
+      {
+        "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+        "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+        "date": "2026-12-12",
+        "summary": "December 10, 2026 — The TRACE Act has different rules for the person who uploads the weights and the one who downloads them.",
+        "isNew": true
+      },
+      {
+        "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+        "url": "https://latent.space/p/lovable/",
+        "date": "2026-12-10",
+        "summary": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE,",
+        "isNew": true
+      },
+      {
+        "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+        "url": "https://latent.space/p/decision-models-security/",
+        "date": "2026-12-10",
+        "summary": "We ran tests on Gemini, Jev and Clef to see which decision model best blocks hijacked tool calls without getting in the way of legit ones.",
+        "isNew": true
+      },
+      {
+        "title": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
+        "url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
+        "date": "2026-12-10",
+        "summary": "December 9, 2026 — Muse leads on retention? The investor who shared the numbers had Instinct call the tow truck.",
+        "isNew": true
+      }
+    ],
+    "sam-altman": [
+      {
+        "title": "Here is a photo of my family. I love them more than anything. Images",
+        "url": "https://blog.samaltman.com/2279512",
+        "date": "2026-04-10",
+        "summary": "Here is a photo of my family. I love them more than anything. Images have power, I hope. Normally we try to be pretty private, but in this c",
+        "isNew": false
+      },
+      {
+        "title": "Sora update #1",
+        "url": "https://blog.samaltman.com/sora-update-number-1",
+        "date": "2025-10-04",
+        "summary": "We have been learning quickly from how people are using Sora and taking feedback from users, rightsholders, and other interested groups. We ",
+        "isNew": false
+      },
+      {
+        "title": "Sora 2",
+        "url": "https://blog.samaltman.com/sora-2",
+        "date": "2025-09-30",
+        "summary": "We are launching a new app called Sora. This is a combination of a new model called Sora 2, and a new product that makes it easy to create, ",
+        "isNew": false
+      },
+      {
+        "title": "Abundant Intelligence",
+        "url": "https://blog.samaltman.com/abundant-intelligence",
+        "date": "2025-09-23",
+        "summary": "Growth in the use of AI services has been astonishing; we expect it to be even more astonishing going forward. As AI gets smarter, access to",
+        "isNew": false
+      },
+      {
+        "title": "Jakub and Szymon",
+        "url": "https://blog.samaltman.com/jakub-and-szymon",
+        "date": "2025-09-09",
+        "summary": "AI has gotten remarkably better in recent years; ChatGPT can do amazing things that we take for granted. This is as it should be, and is the",
+        "isNew": false
+      },
+      {
+        "title": "The Gentle Singularity",
+        "url": "https://blog.samaltman.com/the-gentle-singularity",
+        "date": "2025-06-10",
+        "summary": "We are past the event horizon; the takeoff has started. Humanity is close to building digital superintelligence, and at least so far it’s mu",
+        "isNew": false
+      },
+      {
+        "title": "Three Observations",
+        "url": "https://blog.samaltman.com/three-observations",
+        "date": "2025-02-09",
+        "summary": "Our mission is to ensure that AGI (Artificial General Intelligence) benefits all of humanity. Systems that start to point to AGI* are coming",
+        "isNew": false
+      },
+      {
+        "title": "Reflections",
+        "url": "https://blog.samaltman.com/reflections",
+        "date": "2025-01-06",
+        "summary": "The second birthday of ChatGPT was only a little over a month ago, and now we have transitioned into the next paradigm of models that can do",
+        "isNew": false
+      }
+    ],
     "hamel-husain": [
       {
         "title": "How To Use Decision Models for Evals",
@@ -648,64 +764,6 @@
         "isNew": false
       }
     ],
-    "latent-space": [
-      {
-        "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
-        "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
-        "date": "2026-12-15",
-        "summary": "December 14, 2026 — What changes when you and the model can use the same Mac at the same time?",
-        "isNew": true
-      },
-      {
-        "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
-        "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
-        "date": "2026-12-12",
-        "summary": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
-        "isNew": true
-      },
-      {
-        "title": "[AINews] TRACE Act tracks Open Weights Downloads",
-        "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
-        "date": "2026-12-12",
-        "summary": "December 10, 2026 — The TRACE Act has different rules for the person who uploads the weights and the one who downloads them.",
-        "isNew": true
-      },
-      {
-        "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
-        "url": "https://latent.space/p/lovable/",
-        "date": "2026-12-10",
-        "summary": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE,",
-        "isNew": true
-      },
-      {
-        "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
-        "url": "https://latent.space/p/decision-models-security/",
-        "date": "2026-12-10",
-        "summary": "We ran tests on Gemini, Jev and Clef to see which decision model best blocks hijacked tool calls without getting in the way of legit ones.",
-        "isNew": true
-      },
-      {
-        "title": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
-        "url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
-        "date": "2026-12-10",
-        "summary": "December 9, 2026 — Muse leads on retention? The investor who shared the numbers had Instinct call the tow truck.",
-        "isNew": true
-      },
-      {
-        "title": "[AINews] Nano Banana 3: Editability is All You Need",
-        "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
-        "date": "2026-12-09",
-        "summary": "December 8, 2026 — Google's SOTA Image gen model gets its annual refresh and creeps ever closer to replacing Photoshop",
-        "isNew": true
-      },
-      {
-        "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
-        "url": "https://latent.space/p/apify/",
-        "date": "2026-12-08",
-        "summary": "What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by th",
-        "isNew": true
-      }
-    ],
     "paul-graham": [
       {
         "title": "Making Startups Powerful",
@@ -761,64 +819,6 @@
         "url": "https://paulgraham.com/do.html",
         "date": null,
         "summary": "",
-        "isNew": false
-      }
-    ],
-    "sam-altman": [
-      {
-        "title": "Here is a photo of my family. I love them more than anything. Images",
-        "url": "https://blog.samaltman.com/2279512",
-        "date": "2026-04-10",
-        "summary": "Here is a photo of my family. I love them more than anything. Images have power, I hope. Normally we try to be pretty private, but in this c",
-        "isNew": false
-      },
-      {
-        "title": "Sora update #1",
-        "url": "https://blog.samaltman.com/sora-update-number-1",
-        "date": "2025-10-04",
-        "summary": "We have been learning quickly from how people are using Sora and taking feedback from users, rightsholders, and other interested groups. We ",
-        "isNew": false
-      },
-      {
-        "title": "Sora 2",
-        "url": "https://blog.samaltman.com/sora-2",
-        "date": "2025-09-30",
-        "summary": "We are launching a new app called Sora. This is a combination of a new model called Sora 2, and a new product that makes it easy to create, ",
-        "isNew": false
-      },
-      {
-        "title": "Abundant Intelligence",
-        "url": "https://blog.samaltman.com/abundant-intelligence",
-        "date": "2025-09-23",
-        "summary": "Growth in the use of AI services has been astonishing; we expect it to be even more astonishing going forward. As AI gets smarter, access to",
-        "isNew": false
-      },
-      {
-        "title": "Jakub and Szymon",
-        "url": "https://blog.samaltman.com/jakub-and-szymon",
-        "date": "2025-09-09",
-        "summary": "AI has gotten remarkably better in recent years; ChatGPT can do amazing things that we take for granted. This is as it should be, and is the",
-        "isNew": false
-      },
-      {
-        "title": "The Gentle Singularity",
-        "url": "https://blog.samaltman.com/the-gentle-singularity",
-        "date": "2025-06-10",
-        "summary": "We are past the event horizon; the takeoff has started. Humanity is close to building digital superintelligence, and at least so far it’s mu",
-        "isNew": false
-      },
-      {
-        "title": "Three Observations",
-        "url": "https://blog.samaltman.com/three-observations",
-        "date": "2025-02-09",
-        "summary": "Our mission is to ensure that AGI (Artificial General Intelligence) benefits all of humanity. Systems that start to point to AGI* are coming",
-        "isNew": false
-      },
-      {
-        "title": "Reflections",
-        "url": "https://blog.samaltman.com/reflections",
-        "date": "2025-01-06",
-        "summary": "The second birthday of ChatGPT was only a little over a month ago, and now we have transitioned into the next paradigm of models that can do",
         "isNew": false
       }
     ]
