@@ -1,27 +1,15 @@
 {
-  "syncedAt": "2026-12-20T05:55:48.927Z",
+  "syncedAt": "2026-12-21T06:55:44.558Z",
   "statuses": {
-    "dario-amodei": {
-      "status": "ok",
-      "count": 5
-    },
-    "katelyn-lesse": {
-      "status": "ok",
-      "count": 4
-    },
-    "lilian-weng": {
-      "status": "ok",
-      "count": 8
-    },
-    "anthropic-engineering": {
-      "status": "ok",
-      "count": 8
-    },
     "openai-blog": {
       "status": "ok",
       "count": 8
     },
-    "sam-altman": {
+    "dario-amodei": {
+      "status": "ok",
+      "count": 5
+    },
+    "lilian-weng": {
       "status": "ok",
       "count": 8
     },
@@ -33,19 +21,19 @@
       "status": "ok",
       "count": 8
     },
-    "eugene-yan": {
-      "status": "ok",
-      "count": 8
-    },
     "a16z": {
       "status": "ok",
       "count": 8
+    },
+    "katelyn-lesse": {
+      "status": "ok",
+      "count": 4
     },
     "pragmatic-engineer": {
       "status": "ok",
       "count": 8
     },
-    "paul-graham": {
+    "eugene-yan": {
       "status": "ok",
       "count": 8
     },
@@ -56,192 +44,21 @@
     "latent-space": {
       "status": "ok",
       "count": 8
+    },
+    "sam-altman": {
+      "status": "ok",
+      "count": 8
+    },
+    "anthropic-engineering": {
+      "status": "ok",
+      "count": 8
+    },
+    "paul-graham": {
+      "status": "ok",
+      "count": 8
     }
   },
   "bySlug": {
-    "dario-amodei": [
-      {
-        "title": "We Must Pace the Frontier, Part 2",
-        "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-        "date": null,
-        "summary": "",
-        "isNew": false
-      },
-      {
-        "title": "We Must Pace the Frontier",
-        "url": "https://darioamodei.com/post/we-must-pace-the-frontier",
-        "date": null,
-        "summary": "",
-        "isNew": false
-      },
-      {
-        "title": "Policy on the AI Exponential",
-        "url": "https://darioamodei.com/post/policy-on-the-ai-exponential",
-        "date": null,
-        "summary": "",
-        "isNew": false
-      },
-      {
-        "title": "The Urgency of Interpretability",
-        "url": "https://darioamodei.com/post/the-urgency-of-interpretability",
-        "date": null,
-        "summary": "",
-        "isNew": false
-      },
-      {
-        "title": "On DeepSeek and Export Controls",
-        "url": "https://darioamodei.com/post/on-deepseek-and-export-controls",
-        "date": null,
-        "summary": "",
-        "isNew": false
-      }
-    ],
-    "katelyn-lesse": [
-      {
-        "title": "The new set of problems for engineers to solve",
-        "url": "https://www.katelynlesse.com/blog/new-problems-for-engineers-to-solve",
-        "date": "2026-10-25",
-        "summary": "AI just isn't going to be able to create the incredible outcomes it's capable of creating unless software engineers solve problems to make i",
-        "isNew": false
-      },
-      {
-        "title": "Secure agents: architecture and sandboxing",
-        "url": "https://www.katelynlesse.com/blog/secure-agents-architecture-and-sandboxing",
-        "date": "2026-09-13",
-        "summary": "Building secure agents is simpler than you might think. It mostly comes down to one major architecture decision and a couple important sandb",
-        "isNew": false
-      },
-      {
-        "title": "What the CPU shortage means for software teams",
-        "url": "https://www.katelynlesse.com/blog/cpu-shortage-software-teams",
-        "date": "2026-09-07",
-        "summary": "The tech industry now has a CPU shortage on our hands, and we've all got a shift to make as a result.",
-        "isNew": false
-      },
-      {
-        "title": "You can't avoid the hard part",
-        "url": "https://www.katelynlesse.com/blog/you-cant-avoid-the-hard-part",
-        "date": "2026-07-05",
-        "summary": "Can you avoid the hard part and still succeed? If the answer is no, the safe path is just delaying failure. You have to take the big swing.",
-        "isNew": false
-      }
-    ],
-    "lilian-weng": [
-      {
-        "title": "Harness Engineering for Self-Improvement",
-        "url": "https://lilianweng.github.io/posts/2026-07-04-harness/",
-        "date": "2026-07-04",
-        "summary": "The concept of recursive self-improvement (RSI) dates back to I. J. Good (1965) , where he defined an &ldquo;ultraintelligent machine&rdquo;",
-        "isNew": false
-      },
-      {
-        "title": "Scaling Laws, Carefully",
-        "url": "https://lilianweng.github.io/posts/2026-06-24-scaling-laws/",
-        "date": "2026-06-24",
-        "summary": "Scaling laws are one of the most critical empirical findings in deep learning. The observation is simple in form: the training loss $L$ decr",
-        "isNew": false
-      },
-      {
-        "title": "Why We Think",
-        "url": "https://lilianweng.github.io/posts/2025-05-01-thinking/",
-        "date": "2025-05-01",
-        "summary": "Special thanks to John Schulman for a lot of super valuable feedback and direct edits on this post. Test time compute ( Graves et al. 2016 ,",
-        "isNew": false
-      },
-      {
-        "title": "Reward Hacking in Reinforcement Learning",
-        "url": "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
-        "date": "2024-11-28",
-        "summary": "Reward hacking occurs when a reinforcement learning (RL) agent exploits flaws or ambiguities in the reward function to achieve high rewards,",
-        "isNew": false
-      },
-      {
-        "title": "Extrinsic Hallucinations in LLMs",
-        "url": "https://lilianweng.github.io/posts/2024-07-07-hallucination/",
-        "date": "2024-07-07",
-        "summary": "Hallucination in large language models usually refers to the model generating unfaithful, fabricated, inconsistent, or nonsensical content. ",
-        "isNew": false
-      },
-      {
-        "title": "Diffusion Models for Video Generation",
-        "url": "https://lilianweng.github.io/posts/2024-04-12-diffusion-video/",
-        "date": "2024-04-12",
-        "summary": "Diffusion models have demonstrated strong results on image synthesis in past years. Now the research community has started working on a hard",
-        "isNew": false
-      },
-      {
-        "title": "Thinking about High-Quality Human Data",
-        "url": "https://lilianweng.github.io/posts/2024-02-05-human-data-quality/",
-        "date": "2024-02-05",
-        "summary": "[Special thank you to Ian Kivlichan for many useful pointers (E.g. the 100+ year old Nature paper &ldquo;Vox populi&rdquo;) and nice feedbac",
-        "isNew": false
-      },
-      {
-        "title": "Adversarial Attacks on LLMs",
-        "url": "https://lilianweng.github.io/posts/2023-10-25-adv-attack-llm/",
-        "date": "2023-10-25",
-        "summary": "The use of large language models in the real world has strongly accelerated by the launch of ChatGPT. We (including my team at OpenAI, shout",
-        "isNew": false
-      }
-    ],
-    "anthropic-engineering": [
-      {
-        "title": "Migrating our Messages API to Rust",
-        "url": "https://www.anthropic.com/engineering/migrating-api-to-rust",
-        "date": "2026-11-25",
-        "summary": "",
-        "isNew": false
-      },
-      {
-        "title": "How we contain Claude across products",
-        "url": "https://www.anthropic.com/engineering/how-we-contain-claude",
-        "date": "2026-05-25",
-        "summary": "",
-        "isNew": false
-      },
-      {
-        "title": "Scaling Managed Agents: Decoupling the brain from the hands",
-        "url": "https://www.anthropic.com/engineering/managed-agents",
-        "date": "2026-04-08",
-        "summary": "",
-        "isNew": false
-      },
-      {
-        "title": "How we built Claude Code auto mode: a safer way to skip permissions",
-        "url": "https://www.anthropic.com/engineering/claude-code-auto-mode",
-        "date": "2026-03-25",
-        "summary": "",
-        "isNew": false
-      },
-      {
-        "title": "Harness design for long-running application development",
-        "url": "https://www.anthropic.com/engineering/harness-design-long-running-apps",
-        "date": "2026-03-24",
-        "summary": "",
-        "isNew": false
-      },
-      {
-        "title": "Building a C compiler with a team of parallel Claudes",
-        "url": "https://www.anthropic.com/engineering/building-c-compiler",
-        "date": "2026-02-05",
-        "summary": "",
-        "isNew": false
-      },
-      {
-        "title": "Quantifying infrastructure noise in agentic coding evals",
-        "url": "https://www.anthropic.com/engineering/infrastructure-noise",
-        "date": "2026-02-05",
-        "summary": "",
-        "isNew": false
-      },
-      {
-        "title": "Demystifying evals for AI agents",
-        "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
-        "date": "2026-01-09",
-        "summary": "",
-        "isNew": false
-      }
-    ],
     "openai-blog": [
       {
         "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -300,61 +117,98 @@
         "isNew": true
       }
     ],
-    "sam-altman": [
+    "dario-amodei": [
       {
-        "title": "Here is a photo of my family. I love them more than anything. Images",
-        "url": "https://blog.samaltman.com/2279512",
-        "date": "2026-04-10",
-        "summary": "Here is a photo of my family. I love them more than anything. Images have power, I hope. Normally we try to be pretty private, but in this c",
+        "title": "We Must Pace the Frontier, Part 2",
+        "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+        "date": null,
+        "summary": "",
         "isNew": false
       },
       {
-        "title": "Sora update #1",
-        "url": "https://blog.samaltman.com/sora-update-number-1",
-        "date": "2025-10-04",
-        "summary": "We have been learning quickly from how people are using Sora and taking feedback from users, rightsholders, and other interested groups. We ",
+        "title": "We Must Pace the Frontier",
+        "url": "https://darioamodei.com/post/we-must-pace-the-frontier",
+        "date": null,
+        "summary": "",
         "isNew": false
       },
       {
-        "title": "Sora 2",
-        "url": "https://blog.samaltman.com/sora-2",
-        "date": "2025-09-30",
-        "summary": "We are launching a new app called Sora. This is a combination of a new model called Sora 2, and a new product that makes it easy to create, ",
+        "title": "Policy on the AI Exponential",
+        "url": "https://darioamodei.com/post/policy-on-the-ai-exponential",
+        "date": null,
+        "summary": "",
         "isNew": false
       },
       {
-        "title": "Abundant Intelligence",
-        "url": "https://blog.samaltman.com/abundant-intelligence",
-        "date": "2025-09-23",
-        "summary": "Growth in the use of AI services has been astonishing; we expect it to be even more astonishing going forward. As AI gets smarter, access to",
+        "title": "The Urgency of Interpretability",
+        "url": "https://darioamodei.com/post/the-urgency-of-interpretability",
+        "date": null,
+        "summary": "",
         "isNew": false
       },
       {
-        "title": "Jakub and Szymon",
-        "url": "https://blog.samaltman.com/jakub-and-szymon",
-        "date": "2025-09-09",
-        "summary": "AI has gotten remarkably better in recent years; ChatGPT can do amazing things that we take for granted. This is as it should be, and is the",
+        "title": "On DeepSeek and Export Controls",
+        "url": "https://darioamodei.com/post/on-deepseek-and-export-controls",
+        "date": null,
+        "summary": "",
+        "isNew": false
+      }
+    ],
+    "lilian-weng": [
+      {
+        "title": "Harness Engineering for Self-Improvement",
+        "url": "https://lilianweng.github.io/posts/2026-07-04-harness/",
+        "date": "2026-07-04",
+        "summary": "The concept of recursive self-improvement (RSI) dates back to I. J. Good (1965) , where he defined an &ldquo;ultraintelligent machine&rdquo;",
         "isNew": false
       },
       {
-        "title": "The Gentle Singularity",
-        "url": "https://blog.samaltman.com/the-gentle-singularity",
-        "date": "2025-06-10",
-        "summary": "We are past the event horizon; the takeoff has started. Humanity is close to building digital superintelligence, and at least so far it’s mu",
+        "title": "Scaling Laws, Carefully",
+        "url": "https://lilianweng.github.io/posts/2026-06-24-scaling-laws/",
+        "date": "2026-06-24",
+        "summary": "Scaling laws are one of the most critical empirical findings in deep learning. The observation is simple in form: the training loss $L$ decr",
         "isNew": false
       },
       {
-        "title": "Three Observations",
-        "url": "https://blog.samaltman.com/three-observations",
-        "date": "2025-02-09",
-        "summary": "Our mission is to ensure that AGI (Artificial General Intelligence) benefits all of humanity. Systems that start to point to AGI* are coming",
+        "title": "Why We Think",
+        "url": "https://lilianweng.github.io/posts/2025-05-01-thinking/",
+        "date": "2025-05-01",
+        "summary": "Special thanks to John Schulman for a lot of super valuable feedback and direct edits on this post. Test time compute ( Graves et al. 2016 ,",
         "isNew": false
       },
       {
-        "title": "Reflections",
-        "url": "https://blog.samaltman.com/reflections",
-        "date": "2025-01-06",
-        "summary": "The second birthday of ChatGPT was only a little over a month ago, and now we have transitioned into the next paradigm of models that can do",
+        "title": "Reward Hacking in Reinforcement Learning",
+        "url": "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
+        "date": "2024-11-28",
+        "summary": "Reward hacking occurs when a reinforcement learning (RL) agent exploits flaws or ambiguities in the reward function to achieve high rewards,",
+        "isNew": false
+      },
+      {
+        "title": "Extrinsic Hallucinations in LLMs",
+        "url": "https://lilianweng.github.io/posts/2024-07-07-hallucination/",
+        "date": "2024-07-07",
+        "summary": "Hallucination in large language models usually refers to the model generating unfaithful, fabricated, inconsistent, or nonsensical content. ",
+        "isNew": false
+      },
+      {
+        "title": "Diffusion Models for Video Generation",
+        "url": "https://lilianweng.github.io/posts/2024-04-12-diffusion-video/",
+        "date": "2024-04-12",
+        "summary": "Diffusion models have demonstrated strong results on image synthesis in past years. Now the research community has started working on a hard",
+        "isNew": false
+      },
+      {
+        "title": "Thinking about High-Quality Human Data",
+        "url": "https://lilianweng.github.io/posts/2024-02-05-human-data-quality/",
+        "date": "2024-02-05",
+        "summary": "[Special thank you to Ian Kivlichan for many useful pointers (E.g. the 100+ year old Nature paper &ldquo;Vox populi&rdquo;) and nice feedbac",
+        "isNew": false
+      },
+      {
+        "title": "Adversarial Attacks on LLMs",
+        "url": "https://lilianweng.github.io/posts/2023-10-25-adv-attack-llm/",
+        "date": "2023-10-25",
+        "summary": "The use of large language models in the real world has strongly accelerated by the launch of ChatGPT. We (including my team at OpenAI, shout",
         "isNew": false
       }
     ],
@@ -418,6 +272,20 @@
     ],
     "will-larson": [
       {
+        "title": "2026 in review.",
+        "url": "https://lethain.com/2026-in-review/",
+        "date": "2026-12-20",
+        "summary": "This has been the most chaotic year professionally in recent memory for me, and I&rsquo;ve learned more this year than I have in some three-",
+        "isNew": true
+      },
+      {
+        "title": "Has evaluating engineering performance changed in 2026?",
+        "url": "https://lethain.com/eval-eng-perf-2026/",
+        "date": "2026-12-20",
+        "summary": "Part of my recent talk at Linear Orbit , about everything that hasn&rsquo;t changed in the past few years, focuses on the many times I&rsquo",
+        "isNew": true
+      },
+      {
         "title": "Everything that hasn't changed",
         "url": "https://lethain.com/everything-that-hasnt-changed/",
         "date": "2026-12-12",
@@ -429,7 +297,7 @@
         "url": "https://lethain.com/security-strategy/",
         "date": "2026-12-06",
         "summary": "As is often the case recently, it&rsquo;s been an interesting week on security with the NSA&rsquo;s advisory , rampant speculation on Twitte",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "Shaping the industry through independent reproduction of results within our companies",
@@ -457,78 +325,6 @@
         "url": "https://lethain.com/adopting-verification-pattern/",
         "date": "2026-10-30",
         "summary": "After implementing the small-change pattern, Imprint Engineering&rsquo;s next focus in improving our development loop has been implementing ",
-        "isNew": false
-      },
-      {
-        "title": "Speeding up code review with `small-change`",
-        "url": "https://lethain.com/small-changes/",
-        "date": "2026-10-17",
-        "summary": "Imprint&rsquo;s average engineer is merging 4x more PRs than 2 years ago. Yay. Aggregated behind the average is something even more interest",
-        "isNew": false
-      },
-      {
-        "title": "Trying the Software Factory pattern.",
-        "url": "https://lethain.com/software-factory-experiment/",
-        "date": "2026-09-20",
-        "summary": "One of the interesting challenges of the AI ecosystem in 2026 is that new, effective patterns emerge faster than I can adopt them. I&rsquo;l",
-        "isNew": false
-      }
-    ],
-    "eugene-yan": [
-      {
-        "title": "NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore",
-        "url": "https://eugeneyan.com/speaking/neurips-2026",
-        "date": "2026-12-12",
-        "summary": "The nuance behind an aggregated eval score, and where evals go next.",
-        "isNew": true
-      },
-      {
-        "title": "Lessons from 12 Evals: Where They Break and What to Measure Instead",
-        "url": "https://eugeneyan.com/writing/public-evals",
-        "date": "2026-11-22",
-        "summary": "How benchmarks are built, the bugs they have, and hot takes on what should change.",
-        "isNew": false
-      },
-      {
-        "title": "AI Engineer 2026 - Using LLMs to Secure Source Code",
-        "url": "https://eugeneyan.com/speaking/aie-2026",
-        "date": "2026-06-30",
-        "summary": "Sharing what we learned from Project Glasswing.",
-        "isNew": false
-      },
-      {
-        "title": "Patterns for Building Cybersecurity Evals",
-        "url": "https://eugeneyan.com/writing/cybersecurity-evals",
-        "date": "2026-06-21",
-        "summary": "A sandboxed target, inputs that influence task difficulty, tools, and a grader.",
-        "isNew": false
-      },
-      {
-        "title": "Using LLMs to Secure Source Code",
-        "url": "https://eugeneyan.com/writing/secure-source-code",
-        "date": "2026-05-27",
-        "summary": "Build a threat model, discover vulnerabilities, verify, triage, and patch.",
-        "isNew": false
-      },
-      {
-        "title": "How to Work and Compound with AI",
-        "url": "https://eugeneyan.com/writing/working-with-ai",
-        "date": "2026-05-03",
-        "summary": "Context as infra, taste as config, verify for autonomy, scale via delegation, close the loop.",
-        "isNew": false
-      },
-      {
-        "title": "2025 Year in Review",
-        "url": "https://eugeneyan.com/writing/2025-review",
-        "date": "2025-12-14",
-        "summary": "An eventful year of progress in health and career, while making time for travel and reflection.",
-        "isNew": false
-      },
-      {
-        "title": "Product Evals in Three Simple Steps",
-        "url": "https://eugeneyan.com/writing/product-evals",
-        "date": "2025-11-23",
-        "summary": "Label some data, align LLM-evaluators, and run the eval harness with each change.",
         "isNew": false
       }
     ],
@@ -590,6 +386,36 @@
         "isNew": true
       }
     ],
+    "katelyn-lesse": [
+      {
+        "title": "The new set of problems for engineers to solve",
+        "url": "https://www.katelynlesse.com/blog/new-problems-for-engineers-to-solve",
+        "date": "2026-10-25",
+        "summary": "AI just isn't going to be able to create the incredible outcomes it's capable of creating unless software engineers solve problems to make i",
+        "isNew": false
+      },
+      {
+        "title": "Secure agents: architecture and sandboxing",
+        "url": "https://www.katelynlesse.com/blog/secure-agents-architecture-and-sandboxing",
+        "date": "2026-09-13",
+        "summary": "Building secure agents is simpler than you might think. It mostly comes down to one major architecture decision and a couple important sandb",
+        "isNew": false
+      },
+      {
+        "title": "What the CPU shortage means for software teams",
+        "url": "https://www.katelynlesse.com/blog/cpu-shortage-software-teams",
+        "date": "2026-09-07",
+        "summary": "The tech industry now has a CPU shortage on our hands, and we've all got a shift to make as a result.",
+        "isNew": false
+      },
+      {
+        "title": "You can't avoid the hard part",
+        "url": "https://www.katelynlesse.com/blog/you-cant-avoid-the-hard-part",
+        "date": "2026-07-05",
+        "summary": "Can you avoid the hard part and still succeed? If the answer is no, the safe path is just delaying failure. You have to take the big swing.",
+        "isNew": false
+      }
+    ],
     "pragmatic-engineer": [
       {
         "title": "The Pulse: Why did Outlook Email go down for 24 hours?",
@@ -648,61 +474,61 @@
         "isNew": false
       }
     ],
-    "paul-graham": [
+    "eugene-yan": [
       {
-        "title": "Making Startups Powerful",
-        "url": "https://paulgraham.com/powerful.html",
-        "date": null,
-        "summary": "",
+        "title": "NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore",
+        "url": "https://eugeneyan.com/speaking/neurips-2026",
+        "date": "2026-12-12",
+        "summary": "The nuance behind an aggregated eval score, and where evals go next.",
+        "isNew": true
+      },
+      {
+        "title": "Lessons from 12 Evals: Where They Break and What to Measure Instead",
+        "url": "https://eugeneyan.com/writing/public-evals",
+        "date": "2026-11-22",
+        "summary": "How benchmarks are built, the bugs they have, and hot takes on what should change.",
         "isNew": false
       },
       {
-        "title": "How Universities Should Prepare Founders",
-        "url": "https://paulgraham.com/prepare.html",
-        "date": null,
-        "summary": "",
+        "title": "AI Engineer 2026 - Using LLMs to Secure Source Code",
+        "url": "https://eugeneyan.com/speaking/aie-2026",
+        "date": "2026-06-30",
+        "summary": "Sharing what we learned from Project Glasswing.",
         "isNew": false
       },
       {
-        "title": "How to Earn a Billion Dollars",
-        "url": "https://paulgraham.com/earn.html",
-        "date": null,
-        "summary": "",
+        "title": "Patterns for Building Cybersecurity Evals",
+        "url": "https://eugeneyan.com/writing/cybersecurity-evals",
+        "date": "2026-06-21",
+        "summary": "A sandboxed target, inputs that influence task difficulty, tools, and a grader.",
         "isNew": false
       },
       {
-        "title": "How to Convert Between Wealth and Income Tax",
-        "url": "https://paulgraham.com/winc.html",
-        "date": null,
-        "summary": "",
+        "title": "Using LLMs to Secure Source Code",
+        "url": "https://eugeneyan.com/writing/secure-source-code",
+        "date": "2026-05-27",
+        "summary": "Build a threat model, discover vulnerabilities, verify, triage, and patch.",
         "isNew": false
       },
       {
-        "title": "The Brand Age",
-        "url": "https://paulgraham.com/brandage.html",
-        "date": null,
-        "summary": "",
+        "title": "How to Work and Compound with AI",
+        "url": "https://eugeneyan.com/writing/working-with-ai",
+        "date": "2026-05-03",
+        "summary": "Context as infra, taste as config, verify for autonomy, scale via delegation, close the loop.",
         "isNew": false
       },
       {
-        "title": "The Shape of the Essay Field",
-        "url": "https://paulgraham.com/field.html",
-        "date": null,
-        "summary": "",
+        "title": "2025 Year in Review",
+        "url": "https://eugeneyan.com/writing/2025-review",
+        "date": "2025-12-14",
+        "summary": "An eventful year of progress in health and career, while making time for travel and reflection.",
         "isNew": false
       },
       {
-        "title": "Good Writing",
-        "url": "https://paulgraham.com/goodwriting.html",
-        "date": null,
-        "summary": "",
-        "isNew": false
-      },
-      {
-        "title": "What to Do",
-        "url": "https://paulgraham.com/do.html",
-        "date": null,
-        "summary": "",
+        "title": "Product Evals in Three Simple Steps",
+        "url": "https://eugeneyan.com/writing/product-evals",
+        "date": "2025-11-23",
+        "summary": "Label some data, align LLM-evaluators, and run the eval harness with each change.",
         "isNew": false
       }
     ],
@@ -820,6 +646,180 @@
         "date": "2026-12-17",
         "summary": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adri",
         "isNew": true
+      }
+    ],
+    "sam-altman": [
+      {
+        "title": "Here is a photo of my family. I love them more than anything. Images",
+        "url": "https://blog.samaltman.com/2279512",
+        "date": "2026-04-10",
+        "summary": "Here is a photo of my family. I love them more than anything. Images have power, I hope. Normally we try to be pretty private, but in this c",
+        "isNew": false
+      },
+      {
+        "title": "Sora update #1",
+        "url": "https://blog.samaltman.com/sora-update-number-1",
+        "date": "2025-10-04",
+        "summary": "We have been learning quickly from how people are using Sora and taking feedback from users, rightsholders, and other interested groups. We ",
+        "isNew": false
+      },
+      {
+        "title": "Sora 2",
+        "url": "https://blog.samaltman.com/sora-2",
+        "date": "2025-09-30",
+        "summary": "We are launching a new app called Sora. This is a combination of a new model called Sora 2, and a new product that makes it easy to create, ",
+        "isNew": false
+      },
+      {
+        "title": "Abundant Intelligence",
+        "url": "https://blog.samaltman.com/abundant-intelligence",
+        "date": "2025-09-23",
+        "summary": "Growth in the use of AI services has been astonishing; we expect it to be even more astonishing going forward. As AI gets smarter, access to",
+        "isNew": false
+      },
+      {
+        "title": "Jakub and Szymon",
+        "url": "https://blog.samaltman.com/jakub-and-szymon",
+        "date": "2025-09-09",
+        "summary": "AI has gotten remarkably better in recent years; ChatGPT can do amazing things that we take for granted. This is as it should be, and is the",
+        "isNew": false
+      },
+      {
+        "title": "The Gentle Singularity",
+        "url": "https://blog.samaltman.com/the-gentle-singularity",
+        "date": "2025-06-10",
+        "summary": "We are past the event horizon; the takeoff has started. Humanity is close to building digital superintelligence, and at least so far it’s mu",
+        "isNew": false
+      },
+      {
+        "title": "Three Observations",
+        "url": "https://blog.samaltman.com/three-observations",
+        "date": "2025-02-09",
+        "summary": "Our mission is to ensure that AGI (Artificial General Intelligence) benefits all of humanity. Systems that start to point to AGI* are coming",
+        "isNew": false
+      },
+      {
+        "title": "Reflections",
+        "url": "https://blog.samaltman.com/reflections",
+        "date": "2025-01-06",
+        "summary": "The second birthday of ChatGPT was only a little over a month ago, and now we have transitioned into the next paradigm of models that can do",
+        "isNew": false
+      }
+    ],
+    "anthropic-engineering": [
+      {
+        "title": "Migrating our Messages API to Rust",
+        "url": "https://www.anthropic.com/engineering/migrating-api-to-rust",
+        "date": "2026-11-25",
+        "summary": "",
+        "isNew": false
+      },
+      {
+        "title": "How we contain Claude across products",
+        "url": "https://www.anthropic.com/engineering/how-we-contain-claude",
+        "date": "2026-05-25",
+        "summary": "",
+        "isNew": false
+      },
+      {
+        "title": "Scaling Managed Agents: Decoupling the brain from the hands",
+        "url": "https://www.anthropic.com/engineering/managed-agents",
+        "date": "2026-04-08",
+        "summary": "",
+        "isNew": false
+      },
+      {
+        "title": "How we built Claude Code auto mode: a safer way to skip permissions",
+        "url": "https://www.anthropic.com/engineering/claude-code-auto-mode",
+        "date": "2026-03-25",
+        "summary": "",
+        "isNew": false
+      },
+      {
+        "title": "Harness design for long-running application development",
+        "url": "https://www.anthropic.com/engineering/harness-design-long-running-apps",
+        "date": "2026-03-24",
+        "summary": "",
+        "isNew": false
+      },
+      {
+        "title": "Building a C compiler with a team of parallel Claudes",
+        "url": "https://www.anthropic.com/engineering/building-c-compiler",
+        "date": "2026-02-05",
+        "summary": "",
+        "isNew": false
+      },
+      {
+        "title": "Quantifying infrastructure noise in agentic coding evals",
+        "url": "https://www.anthropic.com/engineering/infrastructure-noise",
+        "date": "2026-02-05",
+        "summary": "",
+        "isNew": false
+      },
+      {
+        "title": "Demystifying evals for AI agents",
+        "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+        "date": "2026-01-09",
+        "summary": "",
+        "isNew": false
+      }
+    ],
+    "paul-graham": [
+      {
+        "title": "Making Startups Powerful",
+        "url": "https://paulgraham.com/powerful.html",
+        "date": null,
+        "summary": "",
+        "isNew": false
+      },
+      {
+        "title": "How Universities Should Prepare Founders",
+        "url": "https://paulgraham.com/prepare.html",
+        "date": null,
+        "summary": "",
+        "isNew": false
+      },
+      {
+        "title": "How to Earn a Billion Dollars",
+        "url": "https://paulgraham.com/earn.html",
+        "date": null,
+        "summary": "",
+        "isNew": false
+      },
+      {
+        "title": "How to Convert Between Wealth and Income Tax",
+        "url": "https://paulgraham.com/winc.html",
+        "date": null,
+        "summary": "",
+        "isNew": false
+      },
+      {
+        "title": "The Brand Age",
+        "url": "https://paulgraham.com/brandage.html",
+        "date": null,
+        "summary": "",
+        "isNew": false
+      },
+      {
+        "title": "The Shape of the Essay Field",
+        "url": "https://paulgraham.com/field.html",
+        "date": null,
+        "summary": "",
+        "isNew": false
+      },
+      {
+        "title": "Good Writing",
+        "url": "https://paulgraham.com/goodwriting.html",
+        "date": null,
+        "summary": "",
+        "isNew": false
+      },
+      {
+        "title": "What to Do",
+        "url": "https://paulgraham.com/do.html",
+        "date": null,
+        "summary": "",
+        "isNew": false
       }
     ]
   }
