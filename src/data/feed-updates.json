@@ -1,10 +1,6 @@
 {
-  "syncedAt": "2026-12-22T07:20:10.538Z",
+  "syncedAt": "2026-12-23T06:54:12.682Z",
   "statuses": {
-    "lilian-weng": {
-      "status": "ok",
-      "count": 8
-    },
     "anthropic-engineering": {
       "status": "ok",
       "count": 8
@@ -12,10 +8,6 @@
     "dario-amodei": {
       "status": "ok",
       "count": 5
-    },
-    "katelyn-lesse": {
-      "status": "ok",
-      "count": 4
     },
     "anthropic-research": {
       "status": "ok",
@@ -25,9 +17,13 @@
       "status": "ok",
       "count": 8
     },
-    "sam-altman": {
+    "lilian-weng": {
       "status": "ok",
       "count": 8
+    },
+    "katelyn-lesse": {
+      "status": "ok",
+      "count": 4
     },
     "will-larson": {
       "status": "ok",
@@ -38,6 +34,10 @@
       "count": 8
     },
     "eugene-yan": {
+      "status": "ok",
+      "count": 8
+    },
+    "sam-altman": {
       "status": "ok",
       "count": 8
     },
@@ -59,64 +59,6 @@
     }
   },
   "bySlug": {
-    "lilian-weng": [
-      {
-        "title": "Harness Engineering for Self-Improvement",
-        "url": "https://lilianweng.github.io/posts/2026-07-04-harness/",
-        "date": "2026-07-04",
-        "summary": "The concept of recursive self-improvement (RSI) dates back to I. J. Good (1965) , where he defined an &ldquo;ultraintelligent machine&rdquo;",
-        "isNew": false
-      },
-      {
-        "title": "Scaling Laws, Carefully",
-        "url": "https://lilianweng.github.io/posts/2026-06-24-scaling-laws/",
-        "date": "2026-06-24",
-        "summary": "Scaling laws are one of the most critical empirical findings in deep learning. The observation is simple in form: the training loss $L$ decr",
-        "isNew": false
-      },
-      {
-        "title": "Why We Think",
-        "url": "https://lilianweng.github.io/posts/2025-05-01-thinking/",
-        "date": "2025-05-01",
-        "summary": "Special thanks to John Schulman for a lot of super valuable feedback and direct edits on this post. Test time compute ( Graves et al. 2016 ,",
-        "isNew": false
-      },
-      {
-        "title": "Reward Hacking in Reinforcement Learning",
-        "url": "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
-        "date": "2024-11-28",
-        "summary": "Reward hacking occurs when a reinforcement learning (RL) agent exploits flaws or ambiguities in the reward function to achieve high rewards,",
-        "isNew": false
-      },
-      {
-        "title": "Extrinsic Hallucinations in LLMs",
-        "url": "https://lilianweng.github.io/posts/2024-07-07-hallucination/",
-        "date": "2024-07-07",
-        "summary": "Hallucination in large language models usually refers to the model generating unfaithful, fabricated, inconsistent, or nonsensical content. ",
-        "isNew": false
-      },
-      {
-        "title": "Diffusion Models for Video Generation",
-        "url": "https://lilianweng.github.io/posts/2024-04-12-diffusion-video/",
-        "date": "2024-04-12",
-        "summary": "Diffusion models have demonstrated strong results on image synthesis in past years. Now the research community has started working on a hard",
-        "isNew": false
-      },
-      {
-        "title": "Thinking about High-Quality Human Data",
-        "url": "https://lilianweng.github.io/posts/2024-02-05-human-data-quality/",
-        "date": "2024-02-05",
-        "summary": "[Special thank you to Ian Kivlichan for many useful pointers (E.g. the 100+ year old Nature paper &ldquo;Vox populi&rdquo;) and nice feedbac",
-        "isNew": false
-      },
-      {
-        "title": "Adversarial Attacks on LLMs",
-        "url": "https://lilianweng.github.io/posts/2023-10-25-adv-attack-llm/",
-        "date": "2023-10-25",
-        "summary": "The use of large language models in the real world has strongly accelerated by the launch of ChatGPT. We (including my team at OpenAI, shout",
-        "isNew": false
-      }
-    ],
     "anthropic-engineering": [
       {
         "title": "Migrating our Messages API to Rust",
@@ -212,43 +154,27 @@
         "isNew": false
       }
     ],
-    "katelyn-lesse": [
-      {
-        "title": "The new set of problems for engineers to solve",
-        "url": "https://www.katelynlesse.com/blog/new-problems-for-engineers-to-solve",
-        "date": "2026-10-25",
-        "summary": "AI just isn't going to be able to create the incredible outcomes it's capable of creating unless software engineers solve problems to make i",
-        "isNew": false
-      },
-      {
-        "title": "Secure agents: architecture and sandboxing",
-        "url": "https://www.katelynlesse.com/blog/secure-agents-architecture-and-sandboxing",
-        "date": "2026-09-13",
-        "summary": "Building secure agents is simpler than you might think. It mostly comes down to one major architecture decision and a couple important sandb",
-        "isNew": false
-      },
-      {
-        "title": "What the CPU shortage means for software teams",
-        "url": "https://www.katelynlesse.com/blog/cpu-shortage-software-teams",
-        "date": "2026-09-07",
-        "summary": "The tech industry now has a CPU shortage on our hands, and we've all got a shift to make as a result.",
-        "isNew": false
-      },
-      {
-        "title": "You can't avoid the hard part",
-        "url": "https://www.katelynlesse.com/blog/you-cant-avoid-the-hard-part",
-        "date": "2026-07-05",
-        "summary": "Can you avoid the hard part and still succeed? If the answer is no, the safe path is just delaying failure. You have to take the big swing.",
-        "isNew": false
-      }
-    ],
     "anthropic-research": [
+      {
+        "title": "Will Claude discover dark matter? No, but it can help (a lot)",
+        "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+        "date": "2026-12-22",
+        "summary": "",
+        "isNew": true
+      },
+      {
+        "title": "OSS Scanner: Early results and updates",
+        "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+        "date": "2026-12-22",
+        "summary": "",
+        "isNew": true
+      },
       {
         "title": "A new dwarf planet, hidden in public data",
         "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
         "date": "2026-12-08",
         "summary": "",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "Wellbeing and AI use: A study of 2,000 Claude users",
@@ -284,23 +210,30 @@
         "date": "2026-11-05",
         "summary": "",
         "isNew": false
-      },
-      {
-        "title": "Investigating vault particles with Claude",
-        "url": "https://www.anthropic.com/research/investigating-vault-particles-with-claude",
-        "date": "2026-11-04",
-        "summary": "",
-        "isNew": false
-      },
-      {
-        "title": "Progress on provable inference for large language models",
-        "url": "https://www.anthropic.com/research/provable-inference",
-        "date": "2026-11-02",
-        "summary": "",
-        "isNew": true
       }
     ],
     "openai-blog": [
+      {
+        "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+        "url": "https://openai.com/index/chatgpt-financial-services-updates",
+        "date": "2026-12-22",
+        "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screenin",
+        "isNew": true
+      },
+      {
+        "title": "An update on OpenAI’s approach to safety cases",
+        "url": "https://openai.com/index/openai-safety-cases-update",
+        "date": "2026-12-22",
+        "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring",
+        "isNew": true
+      },
+      {
+        "title": "Opening an OpenAI Office in Canada",
+        "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+        "date": "2026-12-22",
+        "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial docume",
+        "isNew": true
+      },
       {
         "title": "Introducing OpenAI Voyager",
         "url": "https://openai.com/index/voyager",
@@ -335,84 +268,93 @@
         "date": "2026-12-21",
         "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through",
         "isNew": true
-      },
-      {
-        "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-        "url": "https://openai.com/index/human-oversight-of-ai-research",
-        "date": "2026-12-18",
-        "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can ",
-        "isNew": true
-      },
-      {
-        "title": "How we built Intelligent UI in ChatGPT",
-        "url": "https://openai.com/index/how-we-built-intelligent-ui",
-        "date": "2026-12-18",
-        "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native rend",
-        "isNew": true
-      },
-      {
-        "title": "Introducing GPT-Live-1.2 with full-duplex video",
-        "url": "https://openai.com/index/introducing-gpt-live-1-2",
-        "date": "2026-12-18",
-        "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real",
-        "isNew": true
       }
     ],
-    "sam-altman": [
+    "lilian-weng": [
       {
-        "title": "Here is a photo of my family. I love them more than anything. Images",
-        "url": "https://blog.samaltman.com/2279512",
-        "date": "2026-04-10",
-        "summary": "Here is a photo of my family. I love them more than anything. Images have power, I hope. Normally we try to be pretty private, but in this c",
+        "title": "Harness Engineering for Self-Improvement",
+        "url": "https://lilianweng.github.io/posts/2026-07-04-harness/",
+        "date": "2026-07-04",
+        "summary": "The concept of recursive self-improvement (RSI) dates back to I. J. Good (1965) , where he defined an &ldquo;ultraintelligent machine&rdquo;",
         "isNew": false
       },
       {
-        "title": "Sora update #1",
-        "url": "https://blog.samaltman.com/sora-update-number-1",
-        "date": "2025-10-04",
-        "summary": "We have been learning quickly from how people are using Sora and taking feedback from users, rightsholders, and other interested groups. We ",
+        "title": "Scaling Laws, Carefully",
+        "url": "https://lilianweng.github.io/posts/2026-06-24-scaling-laws/",
+        "date": "2026-06-24",
+        "summary": "Scaling laws are one of the most critical empirical findings in deep learning. The observation is simple in form: the training loss $L$ decr",
         "isNew": false
       },
       {
-        "title": "Sora 2",
-        "url": "https://blog.samaltman.com/sora-2",
-        "date": "2025-09-30",
-        "summary": "We are launching a new app called Sora. This is a combination of a new model called Sora 2, and a new product that makes it easy to create, ",
+        "title": "Why We Think",
+        "url": "https://lilianweng.github.io/posts/2025-05-01-thinking/",
+        "date": "2025-05-01",
+        "summary": "Special thanks to John Schulman for a lot of super valuable feedback and direct edits on this post. Test time compute ( Graves et al. 2016 ,",
         "isNew": false
       },
       {
-        "title": "Abundant Intelligence",
-        "url": "https://blog.samaltman.com/abundant-intelligence",
-        "date": "2025-09-23",
-        "summary": "Growth in the use of AI services has been astonishing; we expect it to be even more astonishing going forward. As AI gets smarter, access to",
+        "title": "Reward Hacking in Reinforcement Learning",
+        "url": "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
+        "date": "2024-11-28",
+        "summary": "Reward hacking occurs when a reinforcement learning (RL) agent exploits flaws or ambiguities in the reward function to achieve high rewards,",
         "isNew": false
       },
       {
-        "title": "Jakub and Szymon",
-        "url": "https://blog.samaltman.com/jakub-and-szymon",
-        "date": "2025-09-09",
-        "summary": "AI has gotten remarkably better in recent years; ChatGPT can do amazing things that we take for granted. This is as it should be, and is the",
+        "title": "Extrinsic Hallucinations in LLMs",
+        "url": "https://lilianweng.github.io/posts/2024-07-07-hallucination/",
+        "date": "2024-07-07",
+        "summary": "Hallucination in large language models usually refers to the model generating unfaithful, fabricated, inconsistent, or nonsensical content. ",
         "isNew": false
       },
       {
-        "title": "The Gentle Singularity",
-        "url": "https://blog.samaltman.com/the-gentle-singularity",
-        "date": "2025-06-10",
-        "summary": "We are past the event horizon; the takeoff has started. Humanity is close to building digital superintelligence, and at least so far it’s mu",
+        "title": "Diffusion Models for Video Generation",
+        "url": "https://lilianweng.github.io/posts/2024-04-12-diffusion-video/",
+        "date": "2024-04-12",
+        "summary": "Diffusion models have demonstrated strong results on image synthesis in past years. Now the research community has started working on a hard",
         "isNew": false
       },
       {
-        "title": "Three Observations",
-        "url": "https://blog.samaltman.com/three-observations",
-        "date": "2025-02-09",
-        "summary": "Our mission is to ensure that AGI (Artificial General Intelligence) benefits all of humanity. Systems that start to point to AGI* are coming",
+        "title": "Thinking about High-Quality Human Data",
+        "url": "https://lilianweng.github.io/posts/2024-02-05-human-data-quality/",
+        "date": "2024-02-05",
+        "summary": "[Special thank you to Ian Kivlichan for many useful pointers (E.g. the 100+ year old Nature paper &ldquo;Vox populi&rdquo;) and nice feedbac",
         "isNew": false
       },
       {
-        "title": "Reflections",
-        "url": "https://blog.samaltman.com/reflections",
-        "date": "2025-01-06",
-        "summary": "The second birthday of ChatGPT was only a little over a month ago, and now we have transitioned into the next paradigm of models that can do",
+        "title": "Adversarial Attacks on LLMs",
+        "url": "https://lilianweng.github.io/posts/2023-10-25-adv-attack-llm/",
+        "date": "2023-10-25",
+        "summary": "The use of large language models in the real world has strongly accelerated by the launch of ChatGPT. We (including my team at OpenAI, shout",
+        "isNew": false
+      }
+    ],
+    "katelyn-lesse": [
+      {
+        "title": "The new set of problems for engineers to solve",
+        "url": "https://www.katelynlesse.com/blog/new-problems-for-engineers-to-solve",
+        "date": "2026-10-25",
+        "summary": "AI just isn't going to be able to create the incredible outcomes it's capable of creating unless software engineers solve problems to make i",
+        "isNew": false
+      },
+      {
+        "title": "Secure agents: architecture and sandboxing",
+        "url": "https://www.katelynlesse.com/blog/secure-agents-architecture-and-sandboxing",
+        "date": "2026-09-13",
+        "summary": "Building secure agents is simpler than you might think. It mostly comes down to one major architecture decision and a couple important sandb",
+        "isNew": false
+      },
+      {
+        "title": "What the CPU shortage means for software teams",
+        "url": "https://www.katelynlesse.com/blog/cpu-shortage-software-teams",
+        "date": "2026-09-07",
+        "summary": "The tech industry now has a CPU shortage on our hands, and we've all got a shift to make as a result.",
+        "isNew": false
+      },
+      {
+        "title": "You can't avoid the hard part",
+        "url": "https://www.katelynlesse.com/blog/you-cant-avoid-the-hard-part",
+        "date": "2026-07-05",
+        "summary": "Can you avoid the hard part and still succeed? If the answer is no, the safe path is just delaying failure. You have to take the big swing.",
         "isNew": false
       }
     ],
@@ -476,6 +418,13 @@
     ],
     "pragmatic-engineer": [
       {
+        "title": "The Pragmatic Engineer essay challenge: category winners and essays worth reading (Part 2)",
+        "url": "https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2",
+        "date": "2026-12-22",
+        "summary": "Building software factories, organizational change from the inside, & reflections from veteran software engineers – plus links to 36 more es",
+        "isNew": true
+      },
+      {
         "title": "The Pulse: Why did Outlook Email go down for 24 hours?",
         "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go",
         "date": "2026-12-17",
@@ -515,20 +464,13 @@
         "url": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory",
         "date": "2026-12-08",
         "summary": "The term “software factory” is getting very popular – even though nobody’s building fully autonomous “factories”. Software factories were tr",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "The Pulse: new gig offers devs $150-$250p/h to train AI models",
         "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150",
         "date": "2026-12-03",
         "summary": "Also: is it the end of the IDE as a mainstream dev tool? Google bans the account of a dev who just wanted to use Antigravity, and more",
-        "isNew": false
-      },
-      {
-        "title": "How Ramp builds with AI",
-        "url": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
-        "date": "2026-12-02",
-        "summary": "Ramp’s CTO and Head of Applied AI explain how the fintech built its own coding agent, automated code review, and turned internal AI tools in",
         "isNew": false
       }
     ],
@@ -587,6 +529,64 @@
         "url": "https://eugeneyan.com/writing/product-evals",
         "date": "2025-11-23",
         "summary": "Label some data, align LLM-evaluators, and run the eval harness with each change.",
+        "isNew": false
+      }
+    ],
+    "sam-altman": [
+      {
+        "title": "Here is a photo of my family. I love them more than anything. Images",
+        "url": "https://blog.samaltman.com/2279512",
+        "date": "2026-04-10",
+        "summary": "Here is a photo of my family. I love them more than anything. Images have power, I hope. Normally we try to be pretty private, but in this c",
+        "isNew": false
+      },
+      {
+        "title": "Sora update #1",
+        "url": "https://blog.samaltman.com/sora-update-number-1",
+        "date": "2025-10-04",
+        "summary": "We have been learning quickly from how people are using Sora and taking feedback from users, rightsholders, and other interested groups. We ",
+        "isNew": false
+      },
+      {
+        "title": "Sora 2",
+        "url": "https://blog.samaltman.com/sora-2",
+        "date": "2025-09-30",
+        "summary": "We are launching a new app called Sora. This is a combination of a new model called Sora 2, and a new product that makes it easy to create, ",
+        "isNew": false
+      },
+      {
+        "title": "Abundant Intelligence",
+        "url": "https://blog.samaltman.com/abundant-intelligence",
+        "date": "2025-09-23",
+        "summary": "Growth in the use of AI services has been astonishing; we expect it to be even more astonishing going forward. As AI gets smarter, access to",
+        "isNew": false
+      },
+      {
+        "title": "Jakub and Szymon",
+        "url": "https://blog.samaltman.com/jakub-and-szymon",
+        "date": "2025-09-09",
+        "summary": "AI has gotten remarkably better in recent years; ChatGPT can do amazing things that we take for granted. This is as it should be, and is the",
+        "isNew": false
+      },
+      {
+        "title": "The Gentle Singularity",
+        "url": "https://blog.samaltman.com/the-gentle-singularity",
+        "date": "2025-06-10",
+        "summary": "We are past the event horizon; the takeoff has started. Humanity is close to building digital superintelligence, and at least so far it’s mu",
+        "isNew": false
+      },
+      {
+        "title": "Three Observations",
+        "url": "https://blog.samaltman.com/three-observations",
+        "date": "2025-02-09",
+        "summary": "Our mission is to ensure that AGI (Artificial General Intelligence) benefits all of humanity. Systems that start to point to AGI* are coming",
+        "isNew": false
+      },
+      {
+        "title": "Reflections",
+        "url": "https://blog.samaltman.com/reflections",
+        "date": "2025-01-06",
+        "summary": "The second birthday of ChatGPT was only a little over a month ago, and now we have transitioned into the next paradigm of models that can do",
         "isNew": false
       }
     ],
