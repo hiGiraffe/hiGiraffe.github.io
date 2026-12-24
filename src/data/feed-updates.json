@@ -1,7 +1,7 @@
 {
-  "syncedAt": "2026-12-23T06:54:12.682Z",
+  "syncedAt": "2026-12-24T07:03:54.383Z",
   "statuses": {
-    "anthropic-engineering": {
+    "openai-blog": {
       "status": "ok",
       "count": 8
     },
@@ -9,15 +9,11 @@
       "status": "ok",
       "count": 5
     },
+    "anthropic-engineering": {
+      "status": "ok",
+      "count": 8
+    },
     "anthropic-research": {
-      "status": "ok",
-      "count": 8
-    },
-    "openai-blog": {
-      "status": "ok",
-      "count": 8
-    },
-    "lilian-weng": {
       "status": "ok",
       "count": 8
     },
@@ -25,11 +21,19 @@
       "status": "ok",
       "count": 4
     },
-    "will-larson": {
+    "lilian-weng": {
       "status": "ok",
       "count": 8
     },
     "pragmatic-engineer": {
+      "status": "ok",
+      "count": 8
+    },
+    "a16z": {
+      "status": "ok",
+      "count": 8
+    },
+    "will-larson": {
       "status": "ok",
       "count": 8
     },
@@ -41,24 +45,115 @@
       "status": "ok",
       "count": 8
     },
-    "a16z": {
-      "status": "ok",
-      "count": 8
-    },
     "hamel-husain": {
-      "status": "ok",
-      "count": 8
-    },
-    "paul-graham": {
       "status": "ok",
       "count": 8
     },
     "latent-space": {
       "status": "ok",
       "count": 8
+    },
+    "paul-graham": {
+      "status": "ok",
+      "count": 8
     }
   },
   "bySlug": {
+    "openai-blog": [
+      {
+        "title": "Animating worlds",
+        "url": "https://openai.com/index/animating-worlds",
+        "date": "2026-12-23",
+        "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+        "isNew": true
+      },
+      {
+        "title": "A Sonnet for Another Machine",
+        "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+        "date": "2026-12-23",
+        "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+        "isNew": true
+      },
+      {
+        "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+        "url": "https://openai.com/index/chatgpt-financial-services-updates",
+        "date": "2026-12-22",
+        "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screenin",
+        "isNew": true
+      },
+      {
+        "title": "An update on OpenAI’s approach to safety cases",
+        "url": "https://openai.com/index/openai-safety-cases-update",
+        "date": "2026-12-22",
+        "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring",
+        "isNew": true
+      },
+      {
+        "title": "Opening an OpenAI Office in Canada",
+        "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+        "date": "2026-12-22",
+        "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial docume",
+        "isNew": true
+      },
+      {
+        "title": "Introducing OpenAI Voyager",
+        "url": "https://openai.com/index/voyager",
+        "date": "2026-12-21",
+        "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding pro",
+        "isNew": true
+      },
+      {
+        "title": "GPT-Ada helps physicists make progress on decades-old problems",
+        "url": "https://openai.com/index/gpt-ada-physics",
+        "date": "2026-12-21",
+        "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Mode",
+        "isNew": true
+      },
+      {
+        "title": "The next generation of game development",
+        "url": "https://openai.com/index/next-generation-game-development",
+        "date": "2026-12-21",
+        "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+        "isNew": true
+      }
+    ],
+    "dario-amodei": [
+      {
+        "title": "We Must Pace the Frontier, Part 2",
+        "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+        "date": null,
+        "summary": "",
+        "isNew": false
+      },
+      {
+        "title": "We Must Pace the Frontier",
+        "url": "https://darioamodei.com/post/we-must-pace-the-frontier",
+        "date": null,
+        "summary": "",
+        "isNew": false
+      },
+      {
+        "title": "Policy on the AI Exponential",
+        "url": "https://darioamodei.com/post/policy-on-the-ai-exponential",
+        "date": null,
+        "summary": "",
+        "isNew": false
+      },
+      {
+        "title": "The Urgency of Interpretability",
+        "url": "https://darioamodei.com/post/the-urgency-of-interpretability",
+        "date": null,
+        "summary": "",
+        "isNew": false
+      },
+      {
+        "title": "On DeepSeek and Export Controls",
+        "url": "https://darioamodei.com/post/on-deepseek-and-export-controls",
+        "date": null,
+        "summary": "",
+        "isNew": false
+      }
+    ],
     "anthropic-engineering": [
       {
         "title": "Migrating our Messages API to Rust",
@@ -113,43 +208,6 @@
         "title": "Demystifying evals for AI agents",
         "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
         "date": "2026-01-09",
-        "summary": "",
-        "isNew": false
-      }
-    ],
-    "dario-amodei": [
-      {
-        "title": "We Must Pace the Frontier, Part 2",
-        "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-        "date": null,
-        "summary": "",
-        "isNew": false
-      },
-      {
-        "title": "We Must Pace the Frontier",
-        "url": "https://darioamodei.com/post/we-must-pace-the-frontier",
-        "date": null,
-        "summary": "",
-        "isNew": false
-      },
-      {
-        "title": "Policy on the AI Exponential",
-        "url": "https://darioamodei.com/post/policy-on-the-ai-exponential",
-        "date": null,
-        "summary": "",
-        "isNew": false
-      },
-      {
-        "title": "The Urgency of Interpretability",
-        "url": "https://darioamodei.com/post/the-urgency-of-interpretability",
-        "date": null,
-        "summary": "",
-        "isNew": false
-      },
-      {
-        "title": "On DeepSeek and Export Controls",
-        "url": "https://darioamodei.com/post/on-deepseek-and-export-controls",
-        "date": null,
         "summary": "",
         "isNew": false
       }
@@ -212,62 +270,34 @@
         "isNew": false
       }
     ],
-    "openai-blog": [
+    "katelyn-lesse": [
       {
-        "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-        "url": "https://openai.com/index/chatgpt-financial-services-updates",
-        "date": "2026-12-22",
-        "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screenin",
-        "isNew": true
+        "title": "The new set of problems for engineers to solve",
+        "url": "https://www.katelynlesse.com/blog/new-problems-for-engineers-to-solve",
+        "date": "2026-10-25",
+        "summary": "AI just isn't going to be able to create the incredible outcomes it's capable of creating unless software engineers solve problems to make i",
+        "isNew": false
       },
       {
-        "title": "An update on OpenAI’s approach to safety cases",
-        "url": "https://openai.com/index/openai-safety-cases-update",
-        "date": "2026-12-22",
-        "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring",
-        "isNew": true
+        "title": "Secure agents: architecture and sandboxing",
+        "url": "https://www.katelynlesse.com/blog/secure-agents-architecture-and-sandboxing",
+        "date": "2026-09-13",
+        "summary": "Building secure agents is simpler than you might think. It mostly comes down to one major architecture decision and a couple important sandb",
+        "isNew": false
       },
       {
-        "title": "Opening an OpenAI Office in Canada",
-        "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-        "date": "2026-12-22",
-        "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial docume",
-        "isNew": true
+        "title": "What the CPU shortage means for software teams",
+        "url": "https://www.katelynlesse.com/blog/cpu-shortage-software-teams",
+        "date": "2026-09-07",
+        "summary": "The tech industry now has a CPU shortage on our hands, and we've all got a shift to make as a result.",
+        "isNew": false
       },
       {
-        "title": "Introducing OpenAI Voyager",
-        "url": "https://openai.com/index/voyager",
-        "date": "2026-12-21",
-        "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding pro",
-        "isNew": true
-      },
-      {
-        "title": "GPT-Ada helps physicists make progress on decades-old problems",
-        "url": "https://openai.com/index/gpt-ada-physics",
-        "date": "2026-12-21",
-        "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Mode",
-        "isNew": true
-      },
-      {
-        "title": "The next generation of game development",
-        "url": "https://openai.com/index/next-generation-game-development",
-        "date": "2026-12-21",
-        "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-        "isNew": true
-      },
-      {
-        "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-        "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-        "date": "2026-12-21",
-        "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-        "isNew": true
-      },
-      {
-        "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-        "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-        "date": "2026-12-21",
-        "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through",
-        "isNew": true
+        "title": "You can't avoid the hard part",
+        "url": "https://www.katelynlesse.com/blog/you-cant-avoid-the-hard-part",
+        "date": "2026-07-05",
+        "summary": "Can you avoid the hard part and still succeed? If the answer is no, the safe path is just delaying failure. You have to take the big swing.",
+        "isNew": false
       }
     ],
     "lilian-weng": [
@@ -328,34 +358,120 @@
         "isNew": false
       }
     ],
-    "katelyn-lesse": [
+    "pragmatic-engineer": [
       {
-        "title": "The new set of problems for engineers to solve",
-        "url": "https://www.katelynlesse.com/blog/new-problems-for-engineers-to-solve",
-        "date": "2026-10-25",
-        "summary": "AI just isn't going to be able to create the incredible outcomes it's capable of creating unless software engineers solve problems to make i",
+        "title": "The Pragmatic Engineer in 2026",
+        "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026",
+        "date": "2026-12-23",
+        "summary": "This year’s most popular articles and podcast episodes – plus some personal favorites. Also, reflections on 12 months in which A LOT changed",
+        "isNew": true
+      },
+      {
+        "title": "The Pragmatic Engineer essay challenge: category winners and essays worth reading (Part 2)",
+        "url": "https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2",
+        "date": "2026-12-22",
+        "summary": "Building software factories, organizational change from the inside, & reflections from veteran software engineers – plus links to 36 more es",
+        "isNew": true
+      },
+      {
+        "title": "The Pulse: Why did Outlook Email go down for 24 hours?",
+        "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go",
+        "date": "2026-12-17",
+        "summary": "Inside Microsoft’s largest-ever outage, the lobbying-fueled war against open models, IBM HashiCorp’s biggest-ever outage & security incident",
+        "isNew": true
+      },
+      {
+        "title": "Building AI agents with Angie Jones",
+        "url": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
+        "date": "2026-12-16",
+        "summary": "Agentic AI Foundation VP Angie Jones explains why roughly 95% AI adoption barely moved shipping speed at Block, and how engineers can build,",
+        "isNew": true
+      },
+      {
+        "title": "One dev, a new language, three months: the story of Exact",
+        "url": "https://newsletter.pragmaticengineer.com/p/exact-deepdive",
+        "date": "2026-12-15",
+        "summary": "The creator of Expo built a new “AI-native” language and framework to address issues with React Native. A near-impossible project only last ",
+        "isNew": true
+      },
+      {
+        "title": "The Pulse: Anthropic & Microsoft teaming up to stop capable open models?",
+        "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft",
+        "date": "2026-12-10",
+        "summary": "Open models pose a threat to the business models of leading closed AI companies, which are now lobbying for tough regulation. Also: software",
+        "isNew": true
+      },
+      {
+        "title": "Building a bare-metal cloud provider with 48 people: Railway",
+        "url": "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider",
+        "date": "2026-12-09",
+        "summary": "Railway founder Jake Cooper explains how a team of fewer than 50 built a bare-metal cloud, runs it remotely, and gives engineers room to wor",
         "isNew": false
       },
       {
-        "title": "Secure agents: architecture and sandboxing",
-        "url": "https://www.katelynlesse.com/blog/secure-agents-architecture-and-sandboxing",
-        "date": "2026-09-13",
-        "summary": "Building secure agents is simpler than you might think. It mostly comes down to one major architecture decision and a couple important sandb",
+        "title": "What’s a “software factory” anyway?",
+        "url": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory",
+        "date": "2026-12-08",
+        "summary": "The term “software factory” is getting very popular – even though nobody’s building fully autonomous “factories”. Software factories were tr",
         "isNew": false
+      }
+    ],
+    "a16z": [
+      {
+        "title": "Charts of the Break: Fresh Data On Paid Consumer AI",
+        "url": "https://www.a16z.news/p/charts-of-the-break-peering-into",
+        "date": "2026-12-18",
+        "summary": "Forecasting The Future Is Hard; DoorDash Says The SF Office Lunch Is So Back; He who dies with the most toys, wins",
+        "isNew": true
       },
       {
-        "title": "What the CPU shortage means for software teams",
-        "url": "https://www.katelynlesse.com/blog/cpu-shortage-software-teams",
-        "date": "2026-09-07",
-        "summary": "The tech industry now has a CPU shortage on our hands, and we've all got a shift to make as a result.",
-        "isNew": false
+        "title": "Stripe & the APIs of the Future",
+        "url": "https://www.a16z.news/p/stripe-and-the-apis-of-the-future",
+        "date": "2026-12-17",
+        "summary": "What people still misunderstand about Stripe",
+        "isNew": true
       },
       {
-        "title": "You can't avoid the hard part",
-        "url": "https://www.katelynlesse.com/blog/you-cant-avoid-the-hard-part",
-        "date": "2026-07-05",
-        "summary": "Can you avoid the hard part and still succeed? If the answer is no, the safe path is just delaying failure. You have to take the big swing.",
-        "isNew": false
+        "title": "Big Ideas 2027: Part 2",
+        "url": "https://www.a16z.news/p/big-ideas-2027-part-2",
+        "date": "2026-12-16",
+        "summary": "The biggest problems builders will tackle in 2027, according to our partners",
+        "isNew": true
+      },
+      {
+        "title": "Big Ideas 2027: Part 1",
+        "url": "https://www.a16z.news/p/big-ideas-2027-part-1",
+        "date": "2026-12-16",
+        "summary": "The biggest problems builders will tackle in 2027, according to our partners",
+        "isNew": true
+      },
+      {
+        "title": "Investing in Manifest",
+        "url": "https://www.a16z.news/p/investing-in-manifest",
+        "date": "2026-12-15",
+        "summary": "a16z co-leads Manifest’s seed round",
+        "isNew": true
+      },
+      {
+        "title": "Charts of the Week: Agents Pay In Cache",
+        "url": "https://www.a16z.news/p/charts-of-the-week-agents-take-cache",
+        "date": "2026-12-11",
+        "summary": "SMBs On AI Rocketfuel; Another Theory of Junior Hiring Malaise; Tepid hiring with rock-bottom unemployment…what does it mean?",
+        "isNew": true
+      },
+      {
+        "title": "Uncovering Hidden Giants in the Industrial Stack",
+        "url": "https://www.a16z.news/p/uncovering-hidden-giants-in-the-industrial",
+        "date": "2026-12-10",
+        "summary": "AI for Continuous Manufacturing",
+        "isNew": true
+      },
+      {
+        "title": "Daisy Wolf",
+        "url": "https://www.a16z.news/p/daisy-wolf",
+        "date": "2026-12-10",
+        "summary": "Daisy Wolf promoted to a16z General Partner",
+        "isNew": true
       }
     ],
     "will-larson": [
@@ -413,64 +529,6 @@
         "url": "https://lethain.com/adopting-verification-pattern/",
         "date": "2026-10-30",
         "summary": "After implementing the small-change pattern, Imprint Engineering&rsquo;s next focus in improving our development loop has been implementing ",
-        "isNew": false
-      }
-    ],
-    "pragmatic-engineer": [
-      {
-        "title": "The Pragmatic Engineer essay challenge: category winners and essays worth reading (Part 2)",
-        "url": "https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2",
-        "date": "2026-12-22",
-        "summary": "Building software factories, organizational change from the inside, & reflections from veteran software engineers – plus links to 36 more es",
-        "isNew": true
-      },
-      {
-        "title": "The Pulse: Why did Outlook Email go down for 24 hours?",
-        "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go",
-        "date": "2026-12-17",
-        "summary": "Inside Microsoft’s largest-ever outage, the lobbying-fueled war against open models, IBM HashiCorp’s biggest-ever outage & security incident",
-        "isNew": true
-      },
-      {
-        "title": "Building AI agents with Angie Jones",
-        "url": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
-        "date": "2026-12-16",
-        "summary": "Agentic AI Foundation VP Angie Jones explains why roughly 95% AI adoption barely moved shipping speed at Block, and how engineers can build,",
-        "isNew": true
-      },
-      {
-        "title": "One dev, a new language, three months: the story of Exact",
-        "url": "https://newsletter.pragmaticengineer.com/p/exact-deepdive",
-        "date": "2026-12-15",
-        "summary": "The creator of Expo built a new “AI-native” language and framework to address issues with React Native. A near-impossible project only last ",
-        "isNew": true
-      },
-      {
-        "title": "The Pulse: Anthropic & Microsoft teaming up to stop capable open models?",
-        "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft",
-        "date": "2026-12-10",
-        "summary": "Open models pose a threat to the business models of leading closed AI companies, which are now lobbying for tough regulation. Also: software",
-        "isNew": true
-      },
-      {
-        "title": "Building a bare-metal cloud provider with 48 people: Railway",
-        "url": "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider",
-        "date": "2026-12-09",
-        "summary": "Railway founder Jake Cooper explains how a team of fewer than 50 built a bare-metal cloud, runs it remotely, and gives engineers room to wor",
-        "isNew": true
-      },
-      {
-        "title": "What’s a “software factory” anyway?",
-        "url": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory",
-        "date": "2026-12-08",
-        "summary": "The term “software factory” is getting very popular – even though nobody’s building fully autonomous “factories”. Software factories were tr",
-        "isNew": false
-      },
-      {
-        "title": "The Pulse: new gig offers devs $150-$250p/h to train AI models",
-        "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150",
-        "date": "2026-12-03",
-        "summary": "Also: is it the end of the IDE as a mainstream dev tool? Google bans the account of a dev who just wanted to use Antigravity, and more",
         "isNew": false
       }
     ],
@@ -590,64 +648,6 @@
         "isNew": false
       }
     ],
-    "a16z": [
-      {
-        "title": "Charts of the Break: Fresh Data On Paid Consumer AI",
-        "url": "https://www.a16z.news/p/charts-of-the-break-peering-into",
-        "date": "2026-12-18",
-        "summary": "Forecasting The Future Is Hard; DoorDash Says The SF Office Lunch Is So Back; He who dies with the most toys, wins",
-        "isNew": true
-      },
-      {
-        "title": "Stripe & the APIs of the Future",
-        "url": "https://www.a16z.news/p/stripe-and-the-apis-of-the-future",
-        "date": "2026-12-17",
-        "summary": "What people still misunderstand about Stripe",
-        "isNew": true
-      },
-      {
-        "title": "Big Ideas 2027: Part 2",
-        "url": "https://www.a16z.news/p/big-ideas-2027-part-2",
-        "date": "2026-12-16",
-        "summary": "The biggest problems builders will tackle in 2027, according to our partners",
-        "isNew": true
-      },
-      {
-        "title": "Big Ideas 2027: Part 1",
-        "url": "https://www.a16z.news/p/big-ideas-2027-part-1",
-        "date": "2026-12-16",
-        "summary": "The biggest problems builders will tackle in 2027, according to our partners",
-        "isNew": true
-      },
-      {
-        "title": "Investing in Manifest",
-        "url": "https://www.a16z.news/p/investing-in-manifest",
-        "date": "2026-12-15",
-        "summary": "a16z co-leads Manifest’s seed round",
-        "isNew": true
-      },
-      {
-        "title": "Charts of the Week: Agents Pay In Cache",
-        "url": "https://www.a16z.news/p/charts-of-the-week-agents-take-cache",
-        "date": "2026-12-11",
-        "summary": "SMBs On AI Rocketfuel; Another Theory of Junior Hiring Malaise; Tepid hiring with rock-bottom unemployment…what does it mean?",
-        "isNew": true
-      },
-      {
-        "title": "Uncovering Hidden Giants in the Industrial Stack",
-        "url": "https://www.a16z.news/p/uncovering-hidden-giants-in-the-industrial",
-        "date": "2026-12-10",
-        "summary": "AI for Continuous Manufacturing",
-        "isNew": true
-      },
-      {
-        "title": "Daisy Wolf",
-        "url": "https://www.a16z.news/p/daisy-wolf",
-        "date": "2026-12-10",
-        "summary": "Daisy Wolf promoted to a16z General Partner",
-        "isNew": true
-      }
-    ],
     "hamel-husain": [
       {
         "title": "Lies, Damned Lies, and AI Benchmarks",
@@ -706,6 +706,64 @@
         "isNew": false
       }
     ],
+    "latent-space": [
+      {
+        "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+        "url": "https://latent.space/p/openai-agentic-modes/",
+        "date": "2026-12-23",
+        "summary": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
+        "isNew": true
+      },
+      {
+        "title": "[AINews] The $100M market for your company's data",
+        "url": "https://latent.space/p/ainews-openhands-micro1/",
+        "date": "2026-12-23",
+        "summary": "December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company.",
+        "isNew": true
+      },
+      {
+        "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+        "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+        "date": "2026-12-22",
+        "summary": "December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards.",
+        "isNew": true
+      },
+      {
+        "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+        "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+        "date": "2026-12-21",
+        "summary": "How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans",
+        "isNew": true
+      },
+      {
+        "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+        "url": "https://latent.space/p/yc-ai/",
+        "date": "2026-12-21",
+        "summary": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial",
+        "isNew": true
+      },
+      {
+        "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+        "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+        "date": "2026-12-19",
+        "summary": "December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days.",
+        "isNew": true
+      },
+      {
+        "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+        "url": "https://latent.space/p/databricks-unity-ontology/",
+        "date": "2026-12-18",
+        "summary": "Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.",
+        "isNew": true
+      },
+      {
+        "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+        "url": "https://latent.space/p/atlassian/",
+        "date": "2026-12-18",
+        "summary": "Watch the annotated episode on YouTube: 📺 When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly ",
+        "isNew": true
+      }
+    ],
     "paul-graham": [
       {
         "title": "Making Startups Powerful",
@@ -762,64 +820,6 @@
         "date": null,
         "summary": "",
         "isNew": false
-      }
-    ],
-    "latent-space": [
-      {
-        "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
-        "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
-        "date": "2026-12-22",
-        "summary": "December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards.",
-        "isNew": true
-      },
-      {
-        "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
-        "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
-        "date": "2026-12-21",
-        "summary": "How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans",
-        "isNew": true
-      },
-      {
-        "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
-        "url": "https://latent.space/p/yc-ai/",
-        "date": "2026-12-21",
-        "summary": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial",
-        "isNew": true
-      },
-      {
-        "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
-        "url": "https://latent.space/p/ainews-gpt-live-1-2/",
-        "date": "2026-12-19",
-        "summary": "December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days.",
-        "isNew": true
-      },
-      {
-        "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
-        "url": "https://latent.space/p/databricks-unity-ontology/",
-        "date": "2026-12-18",
-        "summary": "Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.",
-        "isNew": true
-      },
-      {
-        "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
-        "url": "https://latent.space/p/atlassian/",
-        "date": "2026-12-18",
-        "summary": "Watch the annotated episode on YouTube: 📺 When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly ",
-        "isNew": true
-      },
-      {
-        "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
-        "url": "https://latent.space/p/ainews-claude-conjectures/",
-        "date": "2026-12-18",
-        "summary": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.",
-        "isNew": true
-      },
-      {
-        "title": "Top 5 AI Software Development Trends of 2026",
-        "url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
-        "date": "2026-12-17",
-        "summary": "Our picks for the defining AI engineering trends of 2026, including dim factories, token-maxxing, rogue agents, and the SaaSpocalypse!",
-        "isNew": true
       }
     ]
   }
