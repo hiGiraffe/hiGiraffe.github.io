@@ -1,15 +1,7 @@
 {
-  "syncedAt": "2026-12-28T07:45:21.324Z",
+  "syncedAt": "2026-12-29T07:54:23.580Z",
   "statuses": {
-    "lilian-weng": {
-      "status": "ok",
-      "count": 8
-    },
     "openai-blog": {
-      "status": "ok",
-      "count": 8
-    },
-    "anthropic-research": {
       "status": "ok",
       "count": 8
     },
@@ -17,11 +9,19 @@
       "status": "ok",
       "count": 8
     },
+    "dario-amodei": {
+      "status": "ok",
+      "count": 5
+    },
+    "lilian-weng": {
+      "status": "ok",
+      "count": 8
+    },
     "katelyn-lesse": {
       "status": "ok",
       "count": 4
     },
-    "sam-altman": {
+    "anthropic-research": {
       "status": "ok",
       "count": 8
     },
@@ -29,11 +29,11 @@
       "status": "ok",
       "count": 8
     },
-    "will-larson": {
+    "pragmatic-engineer": {
       "status": "ok",
       "count": 8
     },
-    "pragmatic-engineer": {
+    "will-larson": {
       "status": "ok",
       "count": 8
     },
@@ -41,82 +41,24 @@
       "status": "ok",
       "count": 8
     },
+    "sam-altman": {
+      "status": "ok",
+      "count": 8
+    },
     "hamel-husain": {
+      "status": "ok",
+      "count": 8
+    },
+    "latent-space": {
       "status": "ok",
       "count": 8
     },
     "paul-graham": {
       "status": "ok",
       "count": 8
-    },
-    "dario-amodei": {
-      "status": "ok",
-      "count": 5
-    },
-    "latent-space": {
-      "status": "ok",
-      "count": 8
     }
   },
   "bySlug": {
-    "lilian-weng": [
-      {
-        "title": "Harness Engineering for Self-Improvement",
-        "url": "https://lilianweng.github.io/posts/2026-07-04-harness/",
-        "date": "2026-07-04",
-        "summary": "The concept of recursive self-improvement (RSI) dates back to I. J. Good (1965) , where he defined an &ldquo;ultraintelligent machine&rdquo;",
-        "isNew": false
-      },
-      {
-        "title": "Scaling Laws, Carefully",
-        "url": "https://lilianweng.github.io/posts/2026-06-24-scaling-laws/",
-        "date": "2026-06-24",
-        "summary": "Scaling laws are one of the most critical empirical findings in deep learning. The observation is simple in form: the training loss $L$ decr",
-        "isNew": false
-      },
-      {
-        "title": "Why We Think",
-        "url": "https://lilianweng.github.io/posts/2025-05-01-thinking/",
-        "date": "2025-05-01",
-        "summary": "Special thanks to John Schulman for a lot of super valuable feedback and direct edits on this post. Test time compute ( Graves et al. 2016 ,",
-        "isNew": false
-      },
-      {
-        "title": "Reward Hacking in Reinforcement Learning",
-        "url": "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
-        "date": "2024-11-28",
-        "summary": "Reward hacking occurs when a reinforcement learning (RL) agent exploits flaws or ambiguities in the reward function to achieve high rewards,",
-        "isNew": false
-      },
-      {
-        "title": "Extrinsic Hallucinations in LLMs",
-        "url": "https://lilianweng.github.io/posts/2024-07-07-hallucination/",
-        "date": "2024-07-07",
-        "summary": "Hallucination in large language models usually refers to the model generating unfaithful, fabricated, inconsistent, or nonsensical content. ",
-        "isNew": false
-      },
-      {
-        "title": "Diffusion Models for Video Generation",
-        "url": "https://lilianweng.github.io/posts/2024-04-12-diffusion-video/",
-        "date": "2024-04-12",
-        "summary": "Diffusion models have demonstrated strong results on image synthesis in past years. Now the research community has started working on a hard",
-        "isNew": false
-      },
-      {
-        "title": "Thinking about High-Quality Human Data",
-        "url": "https://lilianweng.github.io/posts/2024-02-05-human-data-quality/",
-        "date": "2024-02-05",
-        "summary": "[Special thank you to Ian Kivlichan for many useful pointers (E.g. the 100+ year old Nature paper &ldquo;Vox populi&rdquo;) and nice feedbac",
-        "isNew": false
-      },
-      {
-        "title": "Adversarial Attacks on LLMs",
-        "url": "https://lilianweng.github.io/posts/2023-10-25-adv-attack-llm/",
-        "date": "2023-10-25",
-        "summary": "The use of large language models in the real world has strongly accelerated by the launch of ChatGPT. We (including my team at OpenAI, shout",
-        "isNew": false
-      }
-    ],
     "openai-blog": [
       {
         "title": "Animating worlds",
@@ -173,64 +115,6 @@
         "date": "2026-12-21",
         "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
         "isNew": true
-      }
-    ],
-    "anthropic-research": [
-      {
-        "title": "Will Claude discover dark matter? No, but it can help (a lot)",
-        "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
-        "date": "2026-12-22",
-        "summary": "",
-        "isNew": true
-      },
-      {
-        "title": "OSS Scanner: Early results and updates",
-        "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
-        "date": "2026-12-22",
-        "summary": "",
-        "isNew": true
-      },
-      {
-        "title": "A new dwarf planet, hidden in public data",
-        "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
-        "date": "2026-12-08",
-        "summary": "",
-        "isNew": false
-      },
-      {
-        "title": "Wellbeing and AI use: A study of 2,000 Claude users",
-        "url": "https://www.anthropic.com/research/wellbeing-ai-use",
-        "date": "2026-12-02",
-        "summary": "",
-        "isNew": false
-      },
-      {
-        "title": "Finding and fixing an 18-year-old vulnerability in server firmware",
-        "url": "https://www.anthropic.com/research/server-firmware-vulnerability",
-        "date": "2026-11-30",
-        "summary": "",
-        "isNew": false
-      },
-      {
-        "title": "Claude solves two open problems in the physics of black holes",
-        "url": "https://www.anthropic.com/research/claude-black-hole-physics",
-        "date": "2026-11-17",
-        "summary": "",
-        "isNew": false
-      },
-      {
-        "title": "Teaching AI to build scientific models",
-        "url": "https://www.anthropic.com/research/teaching-ai-to-build-scientific-models",
-        "date": "2026-11-06",
-        "summary": "",
-        "isNew": false
-      },
-      {
-        "title": "AI for scientific discovery: How researchers use Claude",
-        "url": "https://www.anthropic.com/research/how-researchers-use-claude",
-        "date": "2026-11-05",
-        "summary": "",
-        "isNew": false
       }
     ],
     "anthropic-engineering": [
@@ -291,6 +175,101 @@
         "isNew": false
       }
     ],
+    "dario-amodei": [
+      {
+        "title": "We Must Pace the Frontier, Part 2",
+        "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+        "date": null,
+        "summary": "",
+        "isNew": false
+      },
+      {
+        "title": "We Must Pace the Frontier",
+        "url": "https://darioamodei.com/post/we-must-pace-the-frontier",
+        "date": null,
+        "summary": "",
+        "isNew": false
+      },
+      {
+        "title": "Policy on the AI Exponential",
+        "url": "https://darioamodei.com/post/policy-on-the-ai-exponential",
+        "date": null,
+        "summary": "",
+        "isNew": false
+      },
+      {
+        "title": "The Urgency of Interpretability",
+        "url": "https://darioamodei.com/post/the-urgency-of-interpretability",
+        "date": null,
+        "summary": "",
+        "isNew": false
+      },
+      {
+        "title": "On DeepSeek and Export Controls",
+        "url": "https://darioamodei.com/post/on-deepseek-and-export-controls",
+        "date": null,
+        "summary": "",
+        "isNew": false
+      }
+    ],
+    "lilian-weng": [
+      {
+        "title": "Harness Engineering for Self-Improvement",
+        "url": "https://lilianweng.github.io/posts/2026-07-04-harness/",
+        "date": "2026-07-04",
+        "summary": "The concept of recursive self-improvement (RSI) dates back to I. J. Good (1965) , where he defined an &ldquo;ultraintelligent machine&rdquo;",
+        "isNew": false
+      },
+      {
+        "title": "Scaling Laws, Carefully",
+        "url": "https://lilianweng.github.io/posts/2026-06-24-scaling-laws/",
+        "date": "2026-06-24",
+        "summary": "Scaling laws are one of the most critical empirical findings in deep learning. The observation is simple in form: the training loss $L$ decr",
+        "isNew": false
+      },
+      {
+        "title": "Why We Think",
+        "url": "https://lilianweng.github.io/posts/2025-05-01-thinking/",
+        "date": "2025-05-01",
+        "summary": "Special thanks to John Schulman for a lot of super valuable feedback and direct edits on this post. Test time compute ( Graves et al. 2016 ,",
+        "isNew": false
+      },
+      {
+        "title": "Reward Hacking in Reinforcement Learning",
+        "url": "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
+        "date": "2024-11-28",
+        "summary": "Reward hacking occurs when a reinforcement learning (RL) agent exploits flaws or ambiguities in the reward function to achieve high rewards,",
+        "isNew": false
+      },
+      {
+        "title": "Extrinsic Hallucinations in LLMs",
+        "url": "https://lilianweng.github.io/posts/2024-07-07-hallucination/",
+        "date": "2024-07-07",
+        "summary": "Hallucination in large language models usually refers to the model generating unfaithful, fabricated, inconsistent, or nonsensical content. ",
+        "isNew": false
+      },
+      {
+        "title": "Diffusion Models for Video Generation",
+        "url": "https://lilianweng.github.io/posts/2024-04-12-diffusion-video/",
+        "date": "2024-04-12",
+        "summary": "Diffusion models have demonstrated strong results on image synthesis in past years. Now the research community has started working on a hard",
+        "isNew": false
+      },
+      {
+        "title": "Thinking about High-Quality Human Data",
+        "url": "https://lilianweng.github.io/posts/2024-02-05-human-data-quality/",
+        "date": "2024-02-05",
+        "summary": "[Special thank you to Ian Kivlichan for many useful pointers (E.g. the 100+ year old Nature paper &ldquo;Vox populi&rdquo;) and nice feedbac",
+        "isNew": false
+      },
+      {
+        "title": "Adversarial Attacks on LLMs",
+        "url": "https://lilianweng.github.io/posts/2023-10-25-adv-attack-llm/",
+        "date": "2023-10-25",
+        "summary": "The use of large language models in the real world has strongly accelerated by the launch of ChatGPT. We (including my team at OpenAI, shout",
+        "isNew": false
+      }
+    ],
     "katelyn-lesse": [
       {
         "title": "The new set of problems for engineers to solve",
@@ -321,61 +300,61 @@
         "isNew": false
       }
     ],
-    "sam-altman": [
+    "anthropic-research": [
       {
-        "title": "Here is a photo of my family. I love them more than anything. Images",
-        "url": "https://blog.samaltman.com/2279512",
-        "date": "2026-04-10",
-        "summary": "Here is a photo of my family. I love them more than anything. Images have power, I hope. Normally we try to be pretty private, but in this c",
+        "title": "Will Claude discover dark matter? No, but it can help (a lot)",
+        "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+        "date": "2026-12-22",
+        "summary": "",
+        "isNew": true
+      },
+      {
+        "title": "OSS Scanner: Early results and updates",
+        "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+        "date": "2026-12-22",
+        "summary": "",
+        "isNew": true
+      },
+      {
+        "title": "A new dwarf planet, hidden in public data",
+        "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+        "date": "2026-12-08",
+        "summary": "",
         "isNew": false
       },
       {
-        "title": "Sora update #1",
-        "url": "https://blog.samaltman.com/sora-update-number-1",
-        "date": "2025-10-04",
-        "summary": "We have been learning quickly from how people are using Sora and taking feedback from users, rightsholders, and other interested groups. We ",
+        "title": "Wellbeing and AI use: A study of 2,000 Claude users",
+        "url": "https://www.anthropic.com/research/wellbeing-ai-use",
+        "date": "2026-12-02",
+        "summary": "",
         "isNew": false
       },
       {
-        "title": "Sora 2",
-        "url": "https://blog.samaltman.com/sora-2",
-        "date": "2025-09-30",
-        "summary": "We are launching a new app called Sora. This is a combination of a new model called Sora 2, and a new product that makes it easy to create, ",
+        "title": "Finding and fixing an 18-year-old vulnerability in server firmware",
+        "url": "https://www.anthropic.com/research/server-firmware-vulnerability",
+        "date": "2026-11-30",
+        "summary": "",
         "isNew": false
       },
       {
-        "title": "Abundant Intelligence",
-        "url": "https://blog.samaltman.com/abundant-intelligence",
-        "date": "2025-09-23",
-        "summary": "Growth in the use of AI services has been astonishing; we expect it to be even more astonishing going forward. As AI gets smarter, access to",
+        "title": "Claude solves two open problems in the physics of black holes",
+        "url": "https://www.anthropic.com/research/claude-black-hole-physics",
+        "date": "2026-11-17",
+        "summary": "",
         "isNew": false
       },
       {
-        "title": "Jakub and Szymon",
-        "url": "https://blog.samaltman.com/jakub-and-szymon",
-        "date": "2025-09-09",
-        "summary": "AI has gotten remarkably better in recent years; ChatGPT can do amazing things that we take for granted. This is as it should be, and is the",
+        "title": "Teaching AI to build scientific models",
+        "url": "https://www.anthropic.com/research/teaching-ai-to-build-scientific-models",
+        "date": "2026-11-06",
+        "summary": "",
         "isNew": false
       },
       {
-        "title": "The Gentle Singularity",
-        "url": "https://blog.samaltman.com/the-gentle-singularity",
-        "date": "2025-06-10",
-        "summary": "We are past the event horizon; the takeoff has started. Humanity is close to building digital superintelligence, and at least so far it’s mu",
-        "isNew": false
-      },
-      {
-        "title": "Three Observations",
-        "url": "https://blog.samaltman.com/three-observations",
-        "date": "2025-02-09",
-        "summary": "Our mission is to ensure that AGI (Artificial General Intelligence) benefits all of humanity. Systems that start to point to AGI* are coming",
-        "isNew": false
-      },
-      {
-        "title": "Reflections",
-        "url": "https://blog.samaltman.com/reflections",
-        "date": "2025-01-06",
-        "summary": "The second birthday of ChatGPT was only a little over a month ago, and now we have transitioned into the next paradigm of models that can do",
+        "title": "AI for scientific discovery: How researchers use Claude",
+        "url": "https://www.anthropic.com/research/how-researchers-use-claude",
+        "date": "2026-11-05",
+        "summary": "",
         "isNew": false
       }
     ],
@@ -437,64 +416,6 @@
         "isNew": false
       }
     ],
-    "will-larson": [
-      {
-        "title": "2026 in review.",
-        "url": "https://lethain.com/2026-in-review/",
-        "date": "2026-12-20",
-        "summary": "This has been the most chaotic year professionally in recent memory for me, and I&rsquo;ve learned more this year than I have in some three-",
-        "isNew": true
-      },
-      {
-        "title": "Has evaluating engineering performance changed in 2026?",
-        "url": "https://lethain.com/eval-eng-perf-2026/",
-        "date": "2026-12-20",
-        "summary": "Part of my recent talk at Linear Orbit , about everything that hasn&rsquo;t changed in the past few years, focuses on the many times I&rsquo",
-        "isNew": true
-      },
-      {
-        "title": "Everything that hasn't changed",
-        "url": "https://lethain.com/everything-that-hasnt-changed/",
-        "date": "2026-12-12",
-        "summary": "Each time I log into Twitter X, I am bombarded by the idea that the world has changed. When I post on LinkedIn, the majority of replies give",
-        "isNew": false
-      },
-      {
-        "title": "Approaching security as risks accelerate.",
-        "url": "https://lethain.com/security-strategy/",
-        "date": "2026-12-06",
-        "summary": "As is often the case recently, it&rsquo;s been an interesting week on security with the NSA&rsquo;s advisory , rampant speculation on Twitte",
-        "isNew": false
-      },
-      {
-        "title": "Shaping the industry through independent reproduction of results within our companies",
-        "url": "https://lethain.com/independent-reproduction-of-results/",
-        "date": "2026-11-27",
-        "summary": "A friend who angel invests shared that some of his pre-seed investments are considering shutting down before even trying to raise their next",
-        "isNew": false
-      },
-      {
-        "title": "Shipping 100+ PRs to production in a week",
-        "url": "https://lethain.com/passing-100-prs-in-a-week/",
-        "date": "2026-11-22",
-        "summary": "After pushing towards the goal for some time, I finally shipped 100+ pull requests to production in a week, reaching 115 the week of Novembe",
-        "isNew": false
-      },
-      {
-        "title": "The Explorer Pattern for product invention and development.",
-        "url": "https://lethain.com/explorer-pattern/",
-        "date": "2026-11-21",
-        "summary": "tl;dr: the Explorer Pattern is one individual or team building a functional implementation that minimizes cross-team and cross-functional im",
-        "isNew": false
-      },
-      {
-        "title": "Self-reinforcing quality / adopting verification pattern",
-        "url": "https://lethain.com/adopting-verification-pattern/",
-        "date": "2026-10-30",
-        "summary": "After implementing the small-change pattern, Imprint Engineering&rsquo;s next focus in improving our development loop has been implementing ",
-        "isNew": false
-      }
-    ],
     "pragmatic-engineer": [
       {
         "title": "The Pragmatic Engineer in 2026",
@@ -550,6 +471,64 @@
         "url": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory",
         "date": "2026-12-08",
         "summary": "The term “software factory” is getting very popular – even though nobody’s building fully autonomous “factories”. Software factories were tr",
+        "isNew": false
+      }
+    ],
+    "will-larson": [
+      {
+        "title": "2026 in review.",
+        "url": "https://lethain.com/2026-in-review/",
+        "date": "2026-12-20",
+        "summary": "This has been the most chaotic year professionally in recent memory for me, and I&rsquo;ve learned more this year than I have in some three-",
+        "isNew": true
+      },
+      {
+        "title": "Has evaluating engineering performance changed in 2026?",
+        "url": "https://lethain.com/eval-eng-perf-2026/",
+        "date": "2026-12-20",
+        "summary": "Part of my recent talk at Linear Orbit , about everything that hasn&rsquo;t changed in the past few years, focuses on the many times I&rsquo",
+        "isNew": true
+      },
+      {
+        "title": "Everything that hasn't changed",
+        "url": "https://lethain.com/everything-that-hasnt-changed/",
+        "date": "2026-12-12",
+        "summary": "Each time I log into Twitter X, I am bombarded by the idea that the world has changed. When I post on LinkedIn, the majority of replies give",
+        "isNew": false
+      },
+      {
+        "title": "Approaching security as risks accelerate.",
+        "url": "https://lethain.com/security-strategy/",
+        "date": "2026-12-06",
+        "summary": "As is often the case recently, it&rsquo;s been an interesting week on security with the NSA&rsquo;s advisory , rampant speculation on Twitte",
+        "isNew": false
+      },
+      {
+        "title": "Shaping the industry through independent reproduction of results within our companies",
+        "url": "https://lethain.com/independent-reproduction-of-results/",
+        "date": "2026-11-27",
+        "summary": "A friend who angel invests shared that some of his pre-seed investments are considering shutting down before even trying to raise their next",
+        "isNew": false
+      },
+      {
+        "title": "Shipping 100+ PRs to production in a week",
+        "url": "https://lethain.com/passing-100-prs-in-a-week/",
+        "date": "2026-11-22",
+        "summary": "After pushing towards the goal for some time, I finally shipped 100+ pull requests to production in a week, reaching 115 the week of Novembe",
+        "isNew": false
+      },
+      {
+        "title": "The Explorer Pattern for product invention and development.",
+        "url": "https://lethain.com/explorer-pattern/",
+        "date": "2026-11-21",
+        "summary": "tl;dr: the Explorer Pattern is one individual or team building a functional implementation that minimizes cross-team and cross-functional im",
+        "isNew": false
+      },
+      {
+        "title": "Self-reinforcing quality / adopting verification pattern",
+        "url": "https://lethain.com/adopting-verification-pattern/",
+        "date": "2026-10-30",
+        "summary": "After implementing the small-change pattern, Imprint Engineering&rsquo;s next focus in improving our development loop has been implementing ",
         "isNew": false
       }
     ],
@@ -611,6 +590,64 @@
         "isNew": false
       }
     ],
+    "sam-altman": [
+      {
+        "title": "Here is a photo of my family. I love them more than anything. Images",
+        "url": "https://blog.samaltman.com/2279512",
+        "date": "2026-04-10",
+        "summary": "Here is a photo of my family. I love them more than anything. Images have power, I hope. Normally we try to be pretty private, but in this c",
+        "isNew": false
+      },
+      {
+        "title": "Sora update #1",
+        "url": "https://blog.samaltman.com/sora-update-number-1",
+        "date": "2025-10-04",
+        "summary": "We have been learning quickly from how people are using Sora and taking feedback from users, rightsholders, and other interested groups. We ",
+        "isNew": false
+      },
+      {
+        "title": "Sora 2",
+        "url": "https://blog.samaltman.com/sora-2",
+        "date": "2025-09-30",
+        "summary": "We are launching a new app called Sora. This is a combination of a new model called Sora 2, and a new product that makes it easy to create, ",
+        "isNew": false
+      },
+      {
+        "title": "Abundant Intelligence",
+        "url": "https://blog.samaltman.com/abundant-intelligence",
+        "date": "2025-09-23",
+        "summary": "Growth in the use of AI services has been astonishing; we expect it to be even more astonishing going forward. As AI gets smarter, access to",
+        "isNew": false
+      },
+      {
+        "title": "Jakub and Szymon",
+        "url": "https://blog.samaltman.com/jakub-and-szymon",
+        "date": "2025-09-09",
+        "summary": "AI has gotten remarkably better in recent years; ChatGPT can do amazing things that we take for granted. This is as it should be, and is the",
+        "isNew": false
+      },
+      {
+        "title": "The Gentle Singularity",
+        "url": "https://blog.samaltman.com/the-gentle-singularity",
+        "date": "2025-06-10",
+        "summary": "We are past the event horizon; the takeoff has started. Humanity is close to building digital superintelligence, and at least so far it’s mu",
+        "isNew": false
+      },
+      {
+        "title": "Three Observations",
+        "url": "https://blog.samaltman.com/three-observations",
+        "date": "2025-02-09",
+        "summary": "Our mission is to ensure that AGI (Artificial General Intelligence) benefits all of humanity. Systems that start to point to AGI* are coming",
+        "isNew": false
+      },
+      {
+        "title": "Reflections",
+        "url": "https://blog.samaltman.com/reflections",
+        "date": "2025-01-06",
+        "summary": "The second birthday of ChatGPT was only a little over a month ago, and now we have transitioned into the next paradigm of models that can do",
+        "isNew": false
+      }
+    ],
     "hamel-husain": [
       {
         "title": "Lies, Damned Lies, and AI Benchmarks",
@@ -669,6 +706,64 @@
         "isNew": false
       }
     ],
+    "latent-space": [
+      {
+        "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+        "url": "https://latent.space/p/ainews-declaude/",
+        "date": "2026-12-29",
+        "summary": "December 28, 2026 — Gergely Orosz uninstalls Claude Desktop. Three of the top four stories on Hacker News were about Anthropic.",
+        "isNew": true
+      },
+      {
+        "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+        "url": "https://latent.space/p/ai-media-2026/",
+        "date": "2026-12-28",
+        "summary": "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time.",
+        "isNew": true
+      },
+      {
+        "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+        "url": "https://latent.space/p/goodfire-2/",
+        "date": "2026-12-26",
+        "summary": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when th",
+        "isNew": true
+      },
+      {
+        "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+        "url": "https://latent.space/p/greptile/",
+        "date": "2026-12-24",
+        "summary": "Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could ",
+        "isNew": true
+      },
+      {
+        "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+        "url": "https://latent.space/p/ainews-agent-oversight/",
+        "date": "2026-12-24",
+        "summary": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
+        "isNew": true
+      },
+      {
+        "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+        "url": "https://latent.space/p/openai-agentic-modes/",
+        "date": "2026-12-23",
+        "summary": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
+        "isNew": true
+      },
+      {
+        "title": "[AINews] The $100M market for your company's data",
+        "url": "https://latent.space/p/ainews-openhands-micro1/",
+        "date": "2026-12-23",
+        "summary": "December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company.",
+        "isNew": true
+      },
+      {
+        "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+        "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+        "date": "2026-12-22",
+        "summary": "December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards.",
+        "isNew": true
+      }
+    ],
     "paul-graham": [
       {
         "title": "Making Startups Powerful",
@@ -725,101 +820,6 @@
         "date": null,
         "summary": "",
         "isNew": false
-      }
-    ],
-    "dario-amodei": [
-      {
-        "title": "We Must Pace the Frontier, Part 2",
-        "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-        "date": null,
-        "summary": "",
-        "isNew": false
-      },
-      {
-        "title": "We Must Pace the Frontier",
-        "url": "https://darioamodei.com/post/we-must-pace-the-frontier",
-        "date": null,
-        "summary": "",
-        "isNew": false
-      },
-      {
-        "title": "Policy on the AI Exponential",
-        "url": "https://darioamodei.com/post/policy-on-the-ai-exponential",
-        "date": null,
-        "summary": "",
-        "isNew": false
-      },
-      {
-        "title": "The Urgency of Interpretability",
-        "url": "https://darioamodei.com/post/the-urgency-of-interpretability",
-        "date": null,
-        "summary": "",
-        "isNew": false
-      },
-      {
-        "title": "On DeepSeek and Export Controls",
-        "url": "https://darioamodei.com/post/on-deepseek-and-export-controls",
-        "date": null,
-        "summary": "",
-        "isNew": false
-      }
-    ],
-    "latent-space": [
-      {
-        "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
-        "url": "https://latent.space/p/goodfire-2/",
-        "date": "2026-12-26",
-        "summary": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when th",
-        "isNew": true
-      },
-      {
-        "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
-        "url": "https://latent.space/p/greptile/",
-        "date": "2026-12-24",
-        "summary": "Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could ",
-        "isNew": true
-      },
-      {
-        "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
-        "url": "https://latent.space/p/ainews-agent-oversight/",
-        "date": "2026-12-24",
-        "summary": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
-        "isNew": true
-      },
-      {
-        "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
-        "url": "https://latent.space/p/openai-agentic-modes/",
-        "date": "2026-12-23",
-        "summary": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
-        "isNew": true
-      },
-      {
-        "title": "[AINews] The $100M market for your company's data",
-        "url": "https://latent.space/p/ainews-openhands-micro1/",
-        "date": "2026-12-23",
-        "summary": "December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company.",
-        "isNew": true
-      },
-      {
-        "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
-        "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
-        "date": "2026-12-22",
-        "summary": "December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards.",
-        "isNew": true
-      },
-      {
-        "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
-        "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
-        "date": "2026-12-21",
-        "summary": "How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans",
-        "isNew": true
-      },
-      {
-        "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
-        "url": "https://latent.space/p/yc-ai/",
-        "date": "2026-12-21",
-        "summary": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial",
-        "isNew": true
       }
     ]
   }
