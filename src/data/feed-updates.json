@@ -1,17 +1,21 @@
 {
-  "syncedAt": "2026-12-29T07:54:23.580Z",
+  "syncedAt": "2026-12-30T07:38:42.136Z",
   "statuses": {
     "openai-blog": {
-      "status": "ok",
-      "count": 8
-    },
-    "anthropic-engineering": {
       "status": "ok",
       "count": 8
     },
     "dario-amodei": {
       "status": "ok",
       "count": 5
+    },
+    "anthropic-engineering": {
+      "status": "ok",
+      "count": 8
+    },
+    "anthropic-research": {
+      "status": "ok",
+      "count": 8
     },
     "lilian-weng": {
       "status": "ok",
@@ -20,14 +24,6 @@
     "katelyn-lesse": {
       "status": "ok",
       "count": 4
-    },
-    "anthropic-research": {
-      "status": "ok",
-      "count": 8
-    },
-    "a16z": {
-      "status": "ok",
-      "count": 8
     },
     "pragmatic-engineer": {
       "status": "ok",
@@ -38,6 +34,10 @@
       "count": 8
     },
     "eugene-yan": {
+      "status": "ok",
+      "count": 8
+    },
+    "a16z": {
       "status": "ok",
       "count": 8
     },
@@ -117,6 +117,43 @@
         "isNew": true
       }
     ],
+    "dario-amodei": [
+      {
+        "title": "We Must Pace the Frontier, Part 2",
+        "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+        "date": null,
+        "summary": "",
+        "isNew": false
+      },
+      {
+        "title": "We Must Pace the Frontier",
+        "url": "https://darioamodei.com/post/we-must-pace-the-frontier",
+        "date": null,
+        "summary": "",
+        "isNew": false
+      },
+      {
+        "title": "Policy on the AI Exponential",
+        "url": "https://darioamodei.com/post/policy-on-the-ai-exponential",
+        "date": null,
+        "summary": "",
+        "isNew": false
+      },
+      {
+        "title": "The Urgency of Interpretability",
+        "url": "https://darioamodei.com/post/the-urgency-of-interpretability",
+        "date": null,
+        "summary": "",
+        "isNew": false
+      },
+      {
+        "title": "On DeepSeek and Export Controls",
+        "url": "https://darioamodei.com/post/on-deepseek-and-export-controls",
+        "date": null,
+        "summary": "",
+        "isNew": false
+      }
+    ],
     "anthropic-engineering": [
       {
         "title": "Migrating our Messages API to Rust",
@@ -175,39 +212,60 @@
         "isNew": false
       }
     ],
-    "dario-amodei": [
+    "anthropic-research": [
       {
-        "title": "We Must Pace the Frontier, Part 2",
-        "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-        "date": null,
+        "title": "Will Claude discover dark matter? No, but it can help (a lot)",
+        "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+        "date": "2026-12-22",
+        "summary": "",
+        "isNew": true
+      },
+      {
+        "title": "OSS Scanner: Early results and updates",
+        "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+        "date": "2026-12-22",
+        "summary": "",
+        "isNew": true
+      },
+      {
+        "title": "A new dwarf planet, hidden in public data",
+        "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+        "date": "2026-12-08",
         "summary": "",
         "isNew": false
       },
       {
-        "title": "We Must Pace the Frontier",
-        "url": "https://darioamodei.com/post/we-must-pace-the-frontier",
-        "date": null,
+        "title": "Wellbeing and AI use: A study of 2,000 Claude users",
+        "url": "https://www.anthropic.com/research/wellbeing-ai-use",
+        "date": "2026-12-02",
         "summary": "",
         "isNew": false
       },
       {
-        "title": "Policy on the AI Exponential",
-        "url": "https://darioamodei.com/post/policy-on-the-ai-exponential",
-        "date": null,
+        "title": "Finding and fixing an 18-year-old vulnerability in server firmware",
+        "url": "https://www.anthropic.com/research/server-firmware-vulnerability",
+        "date": "2026-11-30",
         "summary": "",
         "isNew": false
       },
       {
-        "title": "The Urgency of Interpretability",
-        "url": "https://darioamodei.com/post/the-urgency-of-interpretability",
-        "date": null,
+        "title": "Claude solves two open problems in the physics of black holes",
+        "url": "https://www.anthropic.com/research/claude-black-hole-physics",
+        "date": "2026-11-17",
         "summary": "",
         "isNew": false
       },
       {
-        "title": "On DeepSeek and Export Controls",
-        "url": "https://darioamodei.com/post/on-deepseek-and-export-controls",
-        "date": null,
+        "title": "Teaching AI to build scientific models",
+        "url": "https://www.anthropic.com/research/teaching-ai-to-build-scientific-models",
+        "date": "2026-11-06",
+        "summary": "",
+        "isNew": false
+      },
+      {
+        "title": "AI for scientific discovery: How researchers use Claude",
+        "url": "https://www.anthropic.com/research/how-researchers-use-claude",
+        "date": "2026-11-05",
         "summary": "",
         "isNew": false
       }
@@ -300,122 +358,6 @@
         "isNew": false
       }
     ],
-    "anthropic-research": [
-      {
-        "title": "Will Claude discover dark matter? No, but it can help (a lot)",
-        "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
-        "date": "2026-12-22",
-        "summary": "",
-        "isNew": true
-      },
-      {
-        "title": "OSS Scanner: Early results and updates",
-        "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
-        "date": "2026-12-22",
-        "summary": "",
-        "isNew": true
-      },
-      {
-        "title": "A new dwarf planet, hidden in public data",
-        "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
-        "date": "2026-12-08",
-        "summary": "",
-        "isNew": false
-      },
-      {
-        "title": "Wellbeing and AI use: A study of 2,000 Claude users",
-        "url": "https://www.anthropic.com/research/wellbeing-ai-use",
-        "date": "2026-12-02",
-        "summary": "",
-        "isNew": false
-      },
-      {
-        "title": "Finding and fixing an 18-year-old vulnerability in server firmware",
-        "url": "https://www.anthropic.com/research/server-firmware-vulnerability",
-        "date": "2026-11-30",
-        "summary": "",
-        "isNew": false
-      },
-      {
-        "title": "Claude solves two open problems in the physics of black holes",
-        "url": "https://www.anthropic.com/research/claude-black-hole-physics",
-        "date": "2026-11-17",
-        "summary": "",
-        "isNew": false
-      },
-      {
-        "title": "Teaching AI to build scientific models",
-        "url": "https://www.anthropic.com/research/teaching-ai-to-build-scientific-models",
-        "date": "2026-11-06",
-        "summary": "",
-        "isNew": false
-      },
-      {
-        "title": "AI for scientific discovery: How researchers use Claude",
-        "url": "https://www.anthropic.com/research/how-researchers-use-claude",
-        "date": "2026-11-05",
-        "summary": "",
-        "isNew": false
-      }
-    ],
-    "a16z": [
-      {
-        "title": "Charts of the Break: Fresh Data On Paid Consumer AI",
-        "url": "https://www.a16z.news/p/charts-of-the-break-peering-into",
-        "date": "2026-12-18",
-        "summary": "Forecasting The Future Is Hard; DoorDash Says The SF Office Lunch Is So Back; He who dies with the most toys, wins",
-        "isNew": true
-      },
-      {
-        "title": "Stripe & the APIs of the Future",
-        "url": "https://www.a16z.news/p/stripe-and-the-apis-of-the-future",
-        "date": "2026-12-17",
-        "summary": "What people still misunderstand about Stripe",
-        "isNew": true
-      },
-      {
-        "title": "Big Ideas 2027: Part 2",
-        "url": "https://www.a16z.news/p/big-ideas-2027-part-2",
-        "date": "2026-12-16",
-        "summary": "The biggest problems builders will tackle in 2027, according to our partners",
-        "isNew": true
-      },
-      {
-        "title": "Big Ideas 2027: Part 1",
-        "url": "https://www.a16z.news/p/big-ideas-2027-part-1",
-        "date": "2026-12-16",
-        "summary": "The biggest problems builders will tackle in 2027, according to our partners",
-        "isNew": true
-      },
-      {
-        "title": "Investing in Manifest",
-        "url": "https://www.a16z.news/p/investing-in-manifest",
-        "date": "2026-12-15",
-        "summary": "a16z co-leads Manifest’s seed round",
-        "isNew": true
-      },
-      {
-        "title": "Charts of the Week: Agents Pay In Cache",
-        "url": "https://www.a16z.news/p/charts-of-the-week-agents-take-cache",
-        "date": "2026-12-11",
-        "summary": "SMBs On AI Rocketfuel; Another Theory of Junior Hiring Malaise; Tepid hiring with rock-bottom unemployment…what does it mean?",
-        "isNew": false
-      },
-      {
-        "title": "Uncovering Hidden Giants in the Industrial Stack",
-        "url": "https://www.a16z.news/p/uncovering-hidden-giants-in-the-industrial",
-        "date": "2026-12-10",
-        "summary": "AI for Continuous Manufacturing",
-        "isNew": false
-      },
-      {
-        "title": "Daisy Wolf",
-        "url": "https://www.a16z.news/p/daisy-wolf",
-        "date": "2026-12-10",
-        "summary": "Daisy Wolf promoted to a16z General Partner",
-        "isNew": false
-      }
-    ],
     "pragmatic-engineer": [
       {
         "title": "The Pragmatic Engineer in 2026",
@@ -450,7 +392,7 @@
         "url": "https://newsletter.pragmaticengineer.com/p/exact-deepdive",
         "date": "2026-12-15",
         "summary": "The creator of Expo built a new “AI-native” language and framework to address issues with React Native. A near-impossible project only last ",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "The Pulse: Anthropic & Microsoft teaming up to stop capable open models?",
@@ -590,6 +532,64 @@
         "isNew": false
       }
     ],
+    "a16z": [
+      {
+        "title": "Charts of the Break: Fresh Data On Paid Consumer AI",
+        "url": "https://www.a16z.news/p/charts-of-the-break-peering-into",
+        "date": "2026-12-18",
+        "summary": "Forecasting The Future Is Hard; DoorDash Says The SF Office Lunch Is So Back; He who dies with the most toys, wins",
+        "isNew": true
+      },
+      {
+        "title": "Stripe & the APIs of the Future",
+        "url": "https://www.a16z.news/p/stripe-and-the-apis-of-the-future",
+        "date": "2026-12-17",
+        "summary": "What people still misunderstand about Stripe",
+        "isNew": true
+      },
+      {
+        "title": "Big Ideas 2027: Part 2",
+        "url": "https://www.a16z.news/p/big-ideas-2027-part-2",
+        "date": "2026-12-16",
+        "summary": "The biggest problems builders will tackle in 2027, according to our partners",
+        "isNew": true
+      },
+      {
+        "title": "Big Ideas 2027: Part 1",
+        "url": "https://www.a16z.news/p/big-ideas-2027-part-1",
+        "date": "2026-12-16",
+        "summary": "The biggest problems builders will tackle in 2027, according to our partners",
+        "isNew": true
+      },
+      {
+        "title": "Investing in Manifest",
+        "url": "https://www.a16z.news/p/investing-in-manifest",
+        "date": "2026-12-15",
+        "summary": "a16z co-leads Manifest’s seed round",
+        "isNew": false
+      },
+      {
+        "title": "Charts of the Week: Agents Pay In Cache",
+        "url": "https://www.a16z.news/p/charts-of-the-week-agents-take-cache",
+        "date": "2026-12-11",
+        "summary": "SMBs On AI Rocketfuel; Another Theory of Junior Hiring Malaise; Tepid hiring with rock-bottom unemployment…what does it mean?",
+        "isNew": false
+      },
+      {
+        "title": "Uncovering Hidden Giants in the Industrial Stack",
+        "url": "https://www.a16z.news/p/uncovering-hidden-giants-in-the-industrial",
+        "date": "2026-12-10",
+        "summary": "AI for Continuous Manufacturing",
+        "isNew": false
+      },
+      {
+        "title": "Daisy Wolf",
+        "url": "https://www.a16z.news/p/daisy-wolf",
+        "date": "2026-12-10",
+        "summary": "Daisy Wolf promoted to a16z General Partner",
+        "isNew": false
+      }
+    ],
     "sam-altman": [
       {
         "title": "Here is a photo of my family. I love them more than anything. Images",
@@ -708,6 +708,13 @@
     ],
     "latent-space": [
       {
+        "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+        "url": "https://latent.space/p/dailygram/",
+        "date": "2026-12-29",
+        "summary": "You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you sp",
+        "isNew": true
+      },
+      {
         "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
         "url": "https://latent.space/p/ainews-declaude/",
         "date": "2026-12-29",
@@ -754,13 +761,6 @@
         "url": "https://latent.space/p/ainews-openhands-micro1/",
         "date": "2026-12-23",
         "summary": "December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company.",
-        "isNew": true
-      },
-      {
-        "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
-        "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
-        "date": "2026-12-22",
-        "summary": "December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards.",
         "isNew": true
       }
     ],
