@@ -1,7 +1,11 @@
 {
-  "syncedAt": "2026-12-30T07:38:42.136Z",
+  "syncedAt": "2026-12-31T07:43:01.191Z",
   "statuses": {
     "openai-blog": {
+      "status": "ok",
+      "count": 8
+    },
+    "anthropic-research": {
       "status": "ok",
       "count": 8
     },
@@ -13,27 +17,11 @@
       "status": "ok",
       "count": 8
     },
-    "anthropic-research": {
-      "status": "ok",
-      "count": 8
-    },
-    "lilian-weng": {
-      "status": "ok",
-      "count": 8
-    },
     "katelyn-lesse": {
       "status": "ok",
       "count": 4
     },
-    "pragmatic-engineer": {
-      "status": "ok",
-      "count": 8
-    },
-    "will-larson": {
-      "status": "ok",
-      "count": 8
-    },
-    "eugene-yan": {
+    "lilian-weng": {
       "status": "ok",
       "count": 8
     },
@@ -41,7 +29,15 @@
       "status": "ok",
       "count": 8
     },
-    "sam-altman": {
+    "pragmatic-engineer": {
+      "status": "ok",
+      "count": 8
+    },
+    "eugene-yan": {
+      "status": "ok",
+      "count": 8
+    },
+    "will-larson": {
       "status": "ok",
       "count": 8
     },
@@ -49,11 +45,15 @@
       "status": "ok",
       "count": 8
     },
-    "latent-space": {
+    "sam-altman": {
       "status": "ok",
       "count": 8
     },
     "paul-graham": {
+      "status": "ok",
+      "count": 8
+    },
+    "latent-space": {
       "status": "ok",
       "count": 8
     }
@@ -115,6 +115,64 @@
         "date": "2026-12-21",
         "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
         "isNew": true
+      }
+    ],
+    "anthropic-research": [
+      {
+        "title": "Will Claude discover dark matter? No, but it can help (a lot)",
+        "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+        "date": "2026-12-22",
+        "summary": "",
+        "isNew": true
+      },
+      {
+        "title": "OSS Scanner: Early results and updates",
+        "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+        "date": "2026-12-22",
+        "summary": "",
+        "isNew": true
+      },
+      {
+        "title": "A new dwarf planet, hidden in public data",
+        "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+        "date": "2026-12-08",
+        "summary": "",
+        "isNew": false
+      },
+      {
+        "title": "Wellbeing and AI use: A study of 2,000 Claude users",
+        "url": "https://www.anthropic.com/research/wellbeing-ai-use",
+        "date": "2026-12-02",
+        "summary": "",
+        "isNew": false
+      },
+      {
+        "title": "Finding and fixing an 18-year-old vulnerability in server firmware",
+        "url": "https://www.anthropic.com/research/server-firmware-vulnerability",
+        "date": "2026-11-30",
+        "summary": "",
+        "isNew": false
+      },
+      {
+        "title": "Claude solves two open problems in the physics of black holes",
+        "url": "https://www.anthropic.com/research/claude-black-hole-physics",
+        "date": "2026-11-17",
+        "summary": "",
+        "isNew": false
+      },
+      {
+        "title": "Teaching AI to build scientific models",
+        "url": "https://www.anthropic.com/research/teaching-ai-to-build-scientific-models",
+        "date": "2026-11-06",
+        "summary": "",
+        "isNew": false
+      },
+      {
+        "title": "AI for scientific discovery: How researchers use Claude",
+        "url": "https://www.anthropic.com/research/how-researchers-use-claude",
+        "date": "2026-11-05",
+        "summary": "",
+        "isNew": false
       }
     ],
     "dario-amodei": [
@@ -212,61 +270,33 @@
         "isNew": false
       }
     ],
-    "anthropic-research": [
+    "katelyn-lesse": [
       {
-        "title": "Will Claude discover dark matter? No, but it can help (a lot)",
-        "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
-        "date": "2026-12-22",
-        "summary": "",
-        "isNew": true
-      },
-      {
-        "title": "OSS Scanner: Early results and updates",
-        "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
-        "date": "2026-12-22",
-        "summary": "",
-        "isNew": true
-      },
-      {
-        "title": "A new dwarf planet, hidden in public data",
-        "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
-        "date": "2026-12-08",
-        "summary": "",
+        "title": "The new set of problems for engineers to solve",
+        "url": "https://www.katelynlesse.com/blog/new-problems-for-engineers-to-solve",
+        "date": "2026-10-25",
+        "summary": "AI just isn't going to be able to create the incredible outcomes it's capable of creating unless software engineers solve problems to make i",
         "isNew": false
       },
       {
-        "title": "Wellbeing and AI use: A study of 2,000 Claude users",
-        "url": "https://www.anthropic.com/research/wellbeing-ai-use",
-        "date": "2026-12-02",
-        "summary": "",
+        "title": "Secure agents: architecture and sandboxing",
+        "url": "https://www.katelynlesse.com/blog/secure-agents-architecture-and-sandboxing",
+        "date": "2026-09-13",
+        "summary": "Building secure agents is simpler than you might think. It mostly comes down to one major architecture decision and a couple important sandb",
         "isNew": false
       },
       {
-        "title": "Finding and fixing an 18-year-old vulnerability in server firmware",
-        "url": "https://www.anthropic.com/research/server-firmware-vulnerability",
-        "date": "2026-11-30",
-        "summary": "",
+        "title": "What the CPU shortage means for software teams",
+        "url": "https://www.katelynlesse.com/blog/cpu-shortage-software-teams",
+        "date": "2026-09-07",
+        "summary": "The tech industry now has a CPU shortage on our hands, and we've all got a shift to make as a result.",
         "isNew": false
       },
       {
-        "title": "Claude solves two open problems in the physics of black holes",
-        "url": "https://www.anthropic.com/research/claude-black-hole-physics",
-        "date": "2026-11-17",
-        "summary": "",
-        "isNew": false
-      },
-      {
-        "title": "Teaching AI to build scientific models",
-        "url": "https://www.anthropic.com/research/teaching-ai-to-build-scientific-models",
-        "date": "2026-11-06",
-        "summary": "",
-        "isNew": false
-      },
-      {
-        "title": "AI for scientific discovery: How researchers use Claude",
-        "url": "https://www.anthropic.com/research/how-researchers-use-claude",
-        "date": "2026-11-05",
-        "summary": "",
+        "title": "You can't avoid the hard part",
+        "url": "https://www.katelynlesse.com/blog/you-cant-avoid-the-hard-part",
+        "date": "2026-07-05",
+        "summary": "Can you avoid the hard part and still succeed? If the answer is no, the safe path is just delaying failure. You have to take the big swing.",
         "isNew": false
       }
     ],
@@ -328,37 +358,72 @@
         "isNew": false
       }
     ],
-    "katelyn-lesse": [
+    "a16z": [
       {
-        "title": "The new set of problems for engineers to solve",
-        "url": "https://www.katelynlesse.com/blog/new-problems-for-engineers-to-solve",
-        "date": "2026-10-25",
-        "summary": "AI just isn't going to be able to create the incredible outcomes it's capable of creating unless software engineers solve problems to make i",
+        "title": "Charts of the Break: Fresh Data On Paid Consumer AI",
+        "url": "https://www.a16z.news/p/charts-of-the-break-peering-into",
+        "date": "2026-12-18",
+        "summary": "Forecasting The Future Is Hard; DoorDash Says The SF Office Lunch Is So Back; He who dies with the most toys, wins",
+        "isNew": true
+      },
+      {
+        "title": "Stripe & the APIs of the Future",
+        "url": "https://www.a16z.news/p/stripe-and-the-apis-of-the-future",
+        "date": "2026-12-17",
+        "summary": "What people still misunderstand about Stripe",
+        "isNew": true
+      },
+      {
+        "title": "Big Ideas 2027: Part 2",
+        "url": "https://www.a16z.news/p/big-ideas-2027-part-2",
+        "date": "2026-12-16",
+        "summary": "The biggest problems builders will tackle in 2027, according to our partners",
         "isNew": false
       },
       {
-        "title": "Secure agents: architecture and sandboxing",
-        "url": "https://www.katelynlesse.com/blog/secure-agents-architecture-and-sandboxing",
-        "date": "2026-09-13",
-        "summary": "Building secure agents is simpler than you might think. It mostly comes down to one major architecture decision and a couple important sandb",
+        "title": "Big Ideas 2027: Part 1",
+        "url": "https://www.a16z.news/p/big-ideas-2027-part-1",
+        "date": "2026-12-16",
+        "summary": "The biggest problems builders will tackle in 2027, according to our partners",
         "isNew": false
       },
       {
-        "title": "What the CPU shortage means for software teams",
-        "url": "https://www.katelynlesse.com/blog/cpu-shortage-software-teams",
-        "date": "2026-09-07",
-        "summary": "The tech industry now has a CPU shortage on our hands, and we've all got a shift to make as a result.",
+        "title": "Investing in Manifest",
+        "url": "https://www.a16z.news/p/investing-in-manifest",
+        "date": "2026-12-15",
+        "summary": "a16z co-leads Manifest’s seed round",
         "isNew": false
       },
       {
-        "title": "You can't avoid the hard part",
-        "url": "https://www.katelynlesse.com/blog/you-cant-avoid-the-hard-part",
-        "date": "2026-07-05",
-        "summary": "Can you avoid the hard part and still succeed? If the answer is no, the safe path is just delaying failure. You have to take the big swing.",
+        "title": "Charts of the Week: Agents Pay In Cache",
+        "url": "https://www.a16z.news/p/charts-of-the-week-agents-take-cache",
+        "date": "2026-12-11",
+        "summary": "SMBs On AI Rocketfuel; Another Theory of Junior Hiring Malaise; Tepid hiring with rock-bottom unemployment…what does it mean?",
+        "isNew": false
+      },
+      {
+        "title": "Uncovering Hidden Giants in the Industrial Stack",
+        "url": "https://www.a16z.news/p/uncovering-hidden-giants-in-the-industrial",
+        "date": "2026-12-10",
+        "summary": "AI for Continuous Manufacturing",
+        "isNew": false
+      },
+      {
+        "title": "Daisy Wolf",
+        "url": "https://www.a16z.news/p/daisy-wolf",
+        "date": "2026-12-10",
+        "summary": "Daisy Wolf promoted to a16z General Partner",
         "isNew": false
       }
     ],
     "pragmatic-engineer": [
+      {
+        "title": "Creating your own luck in the tech industry with swyx",
+        "url": "https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech",
+        "date": "2026-12-30",
+        "summary": "Shawn “swyx” Wang shares how learning in public helped him break into software engineering at 30, why he bet early on AI engineering, and wh",
+        "isNew": true
+      },
       {
         "title": "The Pragmatic Engineer in 2026",
         "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026",
@@ -385,7 +450,7 @@
         "url": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
         "date": "2026-12-16",
         "summary": "Agentic AI Foundation VP Angie Jones explains why roughly 95% AI adoption barely moved shipping speed at Block, and how engineers can build,",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "One dev, a new language, three months: the story of Exact",
@@ -406,71 +471,6 @@
         "url": "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider",
         "date": "2026-12-09",
         "summary": "Railway founder Jake Cooper explains how a team of fewer than 50 built a bare-metal cloud, runs it remotely, and gives engineers room to wor",
-        "isNew": false
-      },
-      {
-        "title": "What’s a “software factory” anyway?",
-        "url": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory",
-        "date": "2026-12-08",
-        "summary": "The term “software factory” is getting very popular – even though nobody’s building fully autonomous “factories”. Software factories were tr",
-        "isNew": false
-      }
-    ],
-    "will-larson": [
-      {
-        "title": "2026 in review.",
-        "url": "https://lethain.com/2026-in-review/",
-        "date": "2026-12-20",
-        "summary": "This has been the most chaotic year professionally in recent memory for me, and I&rsquo;ve learned more this year than I have in some three-",
-        "isNew": true
-      },
-      {
-        "title": "Has evaluating engineering performance changed in 2026?",
-        "url": "https://lethain.com/eval-eng-perf-2026/",
-        "date": "2026-12-20",
-        "summary": "Part of my recent talk at Linear Orbit , about everything that hasn&rsquo;t changed in the past few years, focuses on the many times I&rsquo",
-        "isNew": true
-      },
-      {
-        "title": "Everything that hasn't changed",
-        "url": "https://lethain.com/everything-that-hasnt-changed/",
-        "date": "2026-12-12",
-        "summary": "Each time I log into Twitter X, I am bombarded by the idea that the world has changed. When I post on LinkedIn, the majority of replies give",
-        "isNew": false
-      },
-      {
-        "title": "Approaching security as risks accelerate.",
-        "url": "https://lethain.com/security-strategy/",
-        "date": "2026-12-06",
-        "summary": "As is often the case recently, it&rsquo;s been an interesting week on security with the NSA&rsquo;s advisory , rampant speculation on Twitte",
-        "isNew": false
-      },
-      {
-        "title": "Shaping the industry through independent reproduction of results within our companies",
-        "url": "https://lethain.com/independent-reproduction-of-results/",
-        "date": "2026-11-27",
-        "summary": "A friend who angel invests shared that some of his pre-seed investments are considering shutting down before even trying to raise their next",
-        "isNew": false
-      },
-      {
-        "title": "Shipping 100+ PRs to production in a week",
-        "url": "https://lethain.com/passing-100-prs-in-a-week/",
-        "date": "2026-11-22",
-        "summary": "After pushing towards the goal for some time, I finally shipped 100+ pull requests to production in a week, reaching 115 the week of Novembe",
-        "isNew": false
-      },
-      {
-        "title": "The Explorer Pattern for product invention and development.",
-        "url": "https://lethain.com/explorer-pattern/",
-        "date": "2026-11-21",
-        "summary": "tl;dr: the Explorer Pattern is one individual or team building a functional implementation that minimizes cross-team and cross-functional im",
-        "isNew": false
-      },
-      {
-        "title": "Self-reinforcing quality / adopting verification pattern",
-        "url": "https://lethain.com/adopting-verification-pattern/",
-        "date": "2026-10-30",
-        "summary": "After implementing the small-change pattern, Imprint Engineering&rsquo;s next focus in improving our development loop has been implementing ",
         "isNew": false
       }
     ],
@@ -532,119 +532,61 @@
         "isNew": false
       }
     ],
-    "a16z": [
+    "will-larson": [
       {
-        "title": "Charts of the Break: Fresh Data On Paid Consumer AI",
-        "url": "https://www.a16z.news/p/charts-of-the-break-peering-into",
-        "date": "2026-12-18",
-        "summary": "Forecasting The Future Is Hard; DoorDash Says The SF Office Lunch Is So Back; He who dies with the most toys, wins",
+        "title": "2026 in review.",
+        "url": "https://lethain.com/2026-in-review/",
+        "date": "2026-12-20",
+        "summary": "This has been the most chaotic year professionally in recent memory for me, and I&rsquo;ve learned more this year than I have in some three-",
         "isNew": true
       },
       {
-        "title": "Stripe & the APIs of the Future",
-        "url": "https://www.a16z.news/p/stripe-and-the-apis-of-the-future",
-        "date": "2026-12-17",
-        "summary": "What people still misunderstand about Stripe",
+        "title": "Has evaluating engineering performance changed in 2026?",
+        "url": "https://lethain.com/eval-eng-perf-2026/",
+        "date": "2026-12-20",
+        "summary": "Part of my recent talk at Linear Orbit , about everything that hasn&rsquo;t changed in the past few years, focuses on the many times I&rsquo",
         "isNew": true
       },
       {
-        "title": "Big Ideas 2027: Part 2",
-        "url": "https://www.a16z.news/p/big-ideas-2027-part-2",
-        "date": "2026-12-16",
-        "summary": "The biggest problems builders will tackle in 2027, according to our partners",
-        "isNew": true
-      },
-      {
-        "title": "Big Ideas 2027: Part 1",
-        "url": "https://www.a16z.news/p/big-ideas-2027-part-1",
-        "date": "2026-12-16",
-        "summary": "The biggest problems builders will tackle in 2027, according to our partners",
-        "isNew": true
-      },
-      {
-        "title": "Investing in Manifest",
-        "url": "https://www.a16z.news/p/investing-in-manifest",
-        "date": "2026-12-15",
-        "summary": "a16z co-leads Manifest’s seed round",
+        "title": "Everything that hasn't changed",
+        "url": "https://lethain.com/everything-that-hasnt-changed/",
+        "date": "2026-12-12",
+        "summary": "Each time I log into Twitter X, I am bombarded by the idea that the world has changed. When I post on LinkedIn, the majority of replies give",
         "isNew": false
       },
       {
-        "title": "Charts of the Week: Agents Pay In Cache",
-        "url": "https://www.a16z.news/p/charts-of-the-week-agents-take-cache",
-        "date": "2026-12-11",
-        "summary": "SMBs On AI Rocketfuel; Another Theory of Junior Hiring Malaise; Tepid hiring with rock-bottom unemployment…what does it mean?",
+        "title": "Approaching security as risks accelerate.",
+        "url": "https://lethain.com/security-strategy/",
+        "date": "2026-12-06",
+        "summary": "As is often the case recently, it&rsquo;s been an interesting week on security with the NSA&rsquo;s advisory , rampant speculation on Twitte",
         "isNew": false
       },
       {
-        "title": "Uncovering Hidden Giants in the Industrial Stack",
-        "url": "https://www.a16z.news/p/uncovering-hidden-giants-in-the-industrial",
-        "date": "2026-12-10",
-        "summary": "AI for Continuous Manufacturing",
+        "title": "Shaping the industry through independent reproduction of results within our companies",
+        "url": "https://lethain.com/independent-reproduction-of-results/",
+        "date": "2026-11-27",
+        "summary": "A friend who angel invests shared that some of his pre-seed investments are considering shutting down before even trying to raise their next",
         "isNew": false
       },
       {
-        "title": "Daisy Wolf",
-        "url": "https://www.a16z.news/p/daisy-wolf",
-        "date": "2026-12-10",
-        "summary": "Daisy Wolf promoted to a16z General Partner",
-        "isNew": false
-      }
-    ],
-    "sam-altman": [
-      {
-        "title": "Here is a photo of my family. I love them more than anything. Images",
-        "url": "https://blog.samaltman.com/2279512",
-        "date": "2026-04-10",
-        "summary": "Here is a photo of my family. I love them more than anything. Images have power, I hope. Normally we try to be pretty private, but in this c",
+        "title": "Shipping 100+ PRs to production in a week",
+        "url": "https://lethain.com/passing-100-prs-in-a-week/",
+        "date": "2026-11-22",
+        "summary": "After pushing towards the goal for some time, I finally shipped 100+ pull requests to production in a week, reaching 115 the week of Novembe",
         "isNew": false
       },
       {
-        "title": "Sora update #1",
-        "url": "https://blog.samaltman.com/sora-update-number-1",
-        "date": "2025-10-04",
-        "summary": "We have been learning quickly from how people are using Sora and taking feedback from users, rightsholders, and other interested groups. We ",
+        "title": "The Explorer Pattern for product invention and development.",
+        "url": "https://lethain.com/explorer-pattern/",
+        "date": "2026-11-21",
+        "summary": "tl;dr: the Explorer Pattern is one individual or team building a functional implementation that minimizes cross-team and cross-functional im",
         "isNew": false
       },
       {
-        "title": "Sora 2",
-        "url": "https://blog.samaltman.com/sora-2",
-        "date": "2025-09-30",
-        "summary": "We are launching a new app called Sora. This is a combination of a new model called Sora 2, and a new product that makes it easy to create, ",
-        "isNew": false
-      },
-      {
-        "title": "Abundant Intelligence",
-        "url": "https://blog.samaltman.com/abundant-intelligence",
-        "date": "2025-09-23",
-        "summary": "Growth in the use of AI services has been astonishing; we expect it to be even more astonishing going forward. As AI gets smarter, access to",
-        "isNew": false
-      },
-      {
-        "title": "Jakub and Szymon",
-        "url": "https://blog.samaltman.com/jakub-and-szymon",
-        "date": "2025-09-09",
-        "summary": "AI has gotten remarkably better in recent years; ChatGPT can do amazing things that we take for granted. This is as it should be, and is the",
-        "isNew": false
-      },
-      {
-        "title": "The Gentle Singularity",
-        "url": "https://blog.samaltman.com/the-gentle-singularity",
-        "date": "2025-06-10",
-        "summary": "We are past the event horizon; the takeoff has started. Humanity is close to building digital superintelligence, and at least so far it’s mu",
-        "isNew": false
-      },
-      {
-        "title": "Three Observations",
-        "url": "https://blog.samaltman.com/three-observations",
-        "date": "2025-02-09",
-        "summary": "Our mission is to ensure that AGI (Artificial General Intelligence) benefits all of humanity. Systems that start to point to AGI* are coming",
-        "isNew": false
-      },
-      {
-        "title": "Reflections",
-        "url": "https://blog.samaltman.com/reflections",
-        "date": "2025-01-06",
-        "summary": "The second birthday of ChatGPT was only a little over a month ago, and now we have transitioned into the next paradigm of models that can do",
+        "title": "Self-reinforcing quality / adopting verification pattern",
+        "url": "https://lethain.com/adopting-verification-pattern/",
+        "date": "2026-10-30",
+        "summary": "After implementing the small-change pattern, Imprint Engineering&rsquo;s next focus in improving our development loop has been implementing ",
         "isNew": false
       }
     ],
@@ -706,62 +648,62 @@
         "isNew": false
       }
     ],
-    "latent-space": [
+    "sam-altman": [
       {
-        "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
-        "url": "https://latent.space/p/dailygram/",
-        "date": "2026-12-29",
-        "summary": "You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you sp",
-        "isNew": true
+        "title": "Here is a photo of my family. I love them more than anything. Images",
+        "url": "https://blog.samaltman.com/2279512",
+        "date": "2026-04-10",
+        "summary": "Here is a photo of my family. I love them more than anything. Images have power, I hope. Normally we try to be pretty private, but in this c",
+        "isNew": false
       },
       {
-        "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
-        "url": "https://latent.space/p/ainews-declaude/",
-        "date": "2026-12-29",
-        "summary": "December 28, 2026 — Gergely Orosz uninstalls Claude Desktop. Three of the top four stories on Hacker News were about Anthropic.",
-        "isNew": true
+        "title": "Sora update #1",
+        "url": "https://blog.samaltman.com/sora-update-number-1",
+        "date": "2025-10-04",
+        "summary": "We have been learning quickly from how people are using Sora and taking feedback from users, rightsholders, and other interested groups. We ",
+        "isNew": false
       },
       {
-        "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
-        "url": "https://latent.space/p/ai-media-2026/",
-        "date": "2026-12-28",
-        "summary": "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time.",
-        "isNew": true
+        "title": "Sora 2",
+        "url": "https://blog.samaltman.com/sora-2",
+        "date": "2025-09-30",
+        "summary": "We are launching a new app called Sora. This is a combination of a new model called Sora 2, and a new product that makes it easy to create, ",
+        "isNew": false
       },
       {
-        "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
-        "url": "https://latent.space/p/goodfire-2/",
-        "date": "2026-12-26",
-        "summary": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when th",
-        "isNew": true
+        "title": "Abundant Intelligence",
+        "url": "https://blog.samaltman.com/abundant-intelligence",
+        "date": "2025-09-23",
+        "summary": "Growth in the use of AI services has been astonishing; we expect it to be even more astonishing going forward. As AI gets smarter, access to",
+        "isNew": false
       },
       {
-        "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
-        "url": "https://latent.space/p/greptile/",
-        "date": "2026-12-24",
-        "summary": "Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could ",
-        "isNew": true
+        "title": "Jakub and Szymon",
+        "url": "https://blog.samaltman.com/jakub-and-szymon",
+        "date": "2025-09-09",
+        "summary": "AI has gotten remarkably better in recent years; ChatGPT can do amazing things that we take for granted. This is as it should be, and is the",
+        "isNew": false
       },
       {
-        "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
-        "url": "https://latent.space/p/ainews-agent-oversight/",
-        "date": "2026-12-24",
-        "summary": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
-        "isNew": true
+        "title": "The Gentle Singularity",
+        "url": "https://blog.samaltman.com/the-gentle-singularity",
+        "date": "2025-06-10",
+        "summary": "We are past the event horizon; the takeoff has started. Humanity is close to building digital superintelligence, and at least so far it’s mu",
+        "isNew": false
       },
       {
-        "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
-        "url": "https://latent.space/p/openai-agentic-modes/",
-        "date": "2026-12-23",
-        "summary": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
-        "isNew": true
+        "title": "Three Observations",
+        "url": "https://blog.samaltman.com/three-observations",
+        "date": "2025-02-09",
+        "summary": "Our mission is to ensure that AGI (Artificial General Intelligence) benefits all of humanity. Systems that start to point to AGI* are coming",
+        "isNew": false
       },
       {
-        "title": "[AINews] The $100M market for your company's data",
-        "url": "https://latent.space/p/ainews-openhands-micro1/",
-        "date": "2026-12-23",
-        "summary": "December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company.",
-        "isNew": true
+        "title": "Reflections",
+        "url": "https://blog.samaltman.com/reflections",
+        "date": "2025-01-06",
+        "summary": "The second birthday of ChatGPT was only a little over a month ago, and now we have transitioned into the next paradigm of models that can do",
+        "isNew": false
       }
     ],
     "paul-graham": [
@@ -820,6 +762,64 @@
         "date": null,
         "summary": "",
         "isNew": false
+      }
+    ],
+    "latent-space": [
+      {
+        "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+        "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+        "date": "2026-12-31",
+        "summary": "December 30, 2026 — Qwen Image 3.5 and Audio 4 TTS",
+        "isNew": true
+      },
+      {
+        "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+        "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+        "date": "2026-12-30",
+        "summary": "Why General Catalyst bought a $515M hospital system as a test bed, how AI agents are taking over healthcare billing, and why insurance compa",
+        "isNew": true
+      },
+      {
+        "title": "[AINews] AI Engineer Europe: the Major Themes of 2027",
+        "url": "https://latent.space/p/ainews-gemini-4-breach/",
+        "date": "2026-12-30",
+        "summary": "December 29, 2026 — CFP closes tomorrow!",
+        "isNew": true
+      },
+      {
+        "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+        "url": "https://latent.space/p/dailygram/",
+        "date": "2026-12-29",
+        "summary": "You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you sp",
+        "isNew": true
+      },
+      {
+        "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+        "url": "https://latent.space/p/ainews-declaude/",
+        "date": "2026-12-29",
+        "summary": "December 28, 2026 — Gergely Orosz uninstalls Claude Desktop. Three of the top four stories on Hacker News were about Anthropic.",
+        "isNew": true
+      },
+      {
+        "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+        "url": "https://latent.space/p/ai-media-2026/",
+        "date": "2026-12-28",
+        "summary": "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time.",
+        "isNew": true
+      },
+      {
+        "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+        "url": "https://latent.space/p/goodfire-2/",
+        "date": "2026-12-26",
+        "summary": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when th",
+        "isNew": true
+      },
+      {
+        "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+        "url": "https://latent.space/p/greptile/",
+        "date": "2026-12-24",
+        "summary": "Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could ",
+        "isNew": true
       }
     ]
   }
